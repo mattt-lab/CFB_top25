@@ -1,6 +1,14 @@
 {
  "promptKey": "769284c8174095f6",
  "items": {
+  "games:2026-wk13-usc-ucla": {
+   "hash": "bbfb3bc4b509d47d",
+   "blurb": "USC scored on its first four possessions and never looked back, hammering No. 9 UCLA 45-10 at the Rose Bowl behind three Waymond Jordan touchdown runs and two Jayden Maiava scoring passes. The Bruins coughed it up five times to USC's one and still back into the Big Ten title game, but a four-point spread turned into a 35-point statement from Lincoln Riley's team."
+  },
+  "games:2026-wk13-oklahoma-missouri": {
+   "hash": "8f8b43bcf325c45f",
+   "blurb": "Down 20-0 in the first half, Oklahoma reeled off 34 of the game's next 45 points to stun No. 23 Missouri 34-31, with John Mateer throwing for 258 yards and running for two scores. Tate Sandell's 30-yard field goal with 1:49 left provided the margin, and Omarion Robertson's strip at the Missouri 27 sealed the Sooners' fourth straight win; Austin Simmons threw for 385 and three TDs but was picked twice by Santana Banner."
+  },
   "games:2026-wk13-nebraska-iowa": {
    "hash": "d73adacd4d778653",
    "blurb": "Hank Brown ran for three touchdowns and threw a 9-yard scoring pass to DJ Vonnahme as No. 13 Iowa rolled Nebraska 31-7 in Iowa City. Jamal Rule's 21-yard run was all the Cornhuskers managed, and their two turnovers helped the Hawkeyes pull away with 14 unanswered in the fourth quarter."
@@ -13,53 +21,9 @@
    "hash": "22d70da778e8d821",
    "blurb": "No. 3 Texas ground out a 16-6 win at Texas A&M to punch its ticket to the SEC title game against Georgia. Arch Manning's early 3-yard touchdown pass to Cam Coleman was the only trip to the end zone either side managed, and Gianni Spetic added three field goals in a messy but decisive road win Steve Sarkisian called a testament to his team's resilience."
   },
-  "rankedNextGames:2026-wk13-tcu-texas-tech": {
-   "hash": "fa1814ac798a9ae5",
-   "blurb": "TCU jumped out 10-0, then Texas Tech answered with 41 straight points in a 48-27 win that locks up a Big 12 title game date with No. 2 Utah. Thomas Castellanos threw three touchdown passes, Malcolm Simmons added a 79-yard punt return score in a wild second quarter, and the Horned Frogs' two turnovers helped bury any comeback."
-  },
-  "rankedNextGames:2026-wk13-mississippi-state-ole-miss": {
-   "hash": "ca5b95698c4af198",
-   "blurb": "No. 22 Ole Miss trailed the upset bid before exploding after halftime to beat Mississippi State 41-17. Blake Purchase's interception return to the 1 set up Trinidad Chambliss' go-ahead cushion, and Chambliss finished with three total touchdowns while Joshua Dye added a pair of scoring runs in a 35-7 second half."
-  },
-  "rankedNextGames:2026-wk13-west-virginia-utah": {
-   "hash": "0592cf99bae828b2",
-   "blurb": "No. 2 Utah finished the regular season 12-0 by hammering West Virginia 52-28, with Devon Dampier throwing five touchdowns for a career-high 393 yards on 17-of-21 passing. His 75-yard strike to Braden Pegan on the first snap of the second half drew Heisman chants in Rice-Eccles, and Creed Whittemore's 92-yard punt return had already blown the game open before halftime."
-  },
-  "predictions:florida": {
-   "hash": "feecf216c860f2a2",
-   "blurb": "Florida moved up four spots to No. 20 after the win in Tallahassee, but the advanced numbers lag behind at 47th in SP+ and 21st in FPI."
-  },
-  "bubbleNotes:iowa": {
-   "hash": "2704223884085262",
-   "blurb": "Iowa is the first team out at No. 13, up two spots and just one away from the field, with No. 25 Nebraska next on the schedule."
-  },
-  "games:2026-wk13-usc-ucla": {
-   "hash": "bbfb3bc4b509d47d",
-   "blurb": "USC scored on its first four possessions and never looked back, hammering No. 9 UCLA 45-10 at the Rose Bowl behind three Waymond Jordan touchdown runs and two Jayden Maiava scoring passes. The Bruins coughed it up five times to USC's one and still back into the Big Ten title game, but a four-point spread turned into a 35-point statement from Lincoln Riley's team."
-  },
-  "games:2026-wk13-oklahoma-missouri": {
-   "hash": "8f8b43bcf325c45f",
-   "blurb": "Down 20-0 in the first half, Oklahoma reeled off 34 of the game's next 45 points to stun No. 23 Missouri 34-31, with John Mateer throwing for 258 yards and running for two scores. Tate Sandell's 30-yard field goal with 1:49 left provided the margin, and Omarion Robertson's strip at the Missouri 27 sealed the Sooners' fourth straight win; Austin Simmons threw for 385 and three TDs but was picked twice by Santana Banner."
-  },
-  "games:2026-wk13-arizona-state-arizona": {
-   "hash": "9f52246c9ef1a744",
-   "blurb": "Arizona State visits No. 16 Arizona in the Territorial Cup with the Wildcats favored by 8.5 and a 52.5 total hinting at points. Arizona is up to 16th and playing for its spot in the bigger picture, making this a rivalry night with real stakes on one sideline."
-  },
-  "games:2026-wk13-washington-oregon": {
-   "hash": "833d826bf3f773c7",
-   "blurb": "Washington went into Eugene as a 13.5-point underdog and walked out with a 33-27 double-overtime win, knocking No. 12 Oregon out of the Big Ten title game. Demond Williams Jr. threw three touchdown passes and ran for another, hitting Decker DeGraaf in the second OT before the Huskies' defense got the final stop; Oregon's Gage Hurych missed the tying extra point in regulation and had his overtime field goal blocked by Drew Azzopardi."
-  },
-  "rankedNextGames:2026-wk13-michigan-ohio-state": {
-   "hash": "97a7b31a5a7f1256",
-   "blurb": "With their playoff hopes already gone, No. 21 Ohio State took it out on Michigan in a 45-0 wipeout, the largest margin in the 122 meetings of The Game and their first shutout of the rivalry since 1962. Jeremiah Smith scored three times and set the Big Ten single-season touchdown record, while Bo Jackson ran for 170 yards and three scores of his own."
-  },
   "rankedNextGames:2026-wk13-louisville-kentucky": {
    "hash": "25e9b1e652e6bd68",
    "blurb": "Adam Zouagui drilled a 50-yarder as time expired to give Kentucky a 24-21 win over No. 19 Louisville and reclaim the Governor's Cup. The Cardinals, favored by three, dug out of an early 14-0 hole and outgained the Wildcats 353-278 but saw their six-game winning streak end; Mikkel Skinner's 121 rushing yards carried Kentucky, and both teams finish 8-4."
-  },
-  "rankedNextGames:2026-wk13-baylor-houston": {
-   "hash": "679c5a34ed41d1d5",
-   "blurb": "Baylor heads to No. 18 Houston with the Cougars laying 3.5 and the total up at 57.5, pointing to a shootout. Houston's ranking is on the line in a game that should come down to whoever has the ball last."
   },
   "rankedNextGames:2026-wk13-auburn-alabama": {
    "hash": "044a08203737a113",
@@ -73,17 +37,29 @@
    "hash": "39fe47b835c786c1",
    "blurb": "George MacIntyre threw for 165 yards and two touchdowns and Cooper Ranvier knocked through four field goals as No. 5 Tennessee handled Vanderbilt 26-12. The Vols finish the regular season 10-2 and in position to host a College Football Playoff game at Neyland Stadium."
   },
-  "rankedNextGames:2026-wk13-cincinnati-byu": {
-   "hash": "b7c6fa3d2058b619",
-   "blurb": "Bear Bachmeier threw for a season-high 332 yards and three scores and ran for another as No. 10 BYU buried Cincinnati 42-10 to stay in the playoff conversation. Legend Glasker went for a career-high 161 yards and two touchdowns, including a 77-yard screen-and-go on the Cougars' first snap, and Tommy Prassas capped it with a 42-yard pick-six."
+  "rankedNextGames:2026-wk13-tcu-texas-tech": {
+   "hash": "fa1814ac798a9ae5",
+   "blurb": "TCU jumped out 10-0, then Texas Tech answered with 41 straight points in a 48-27 win that locks up a Big 12 title game date with No. 2 Utah. Thomas Castellanos threw three touchdown passes, Malcolm Simmons added a 79-yard punt return score in a wild second quarter, and the Horned Frogs' two turnovers helped bury any comeback."
+  },
+  "rankedNextGames:2026-wk13-mississippi-state-ole-miss": {
+   "hash": "ca5b95698c4af198",
+   "blurb": "No. 22 Ole Miss trailed the upset bid before exploding after halftime to beat Mississippi State 41-17. Blake Purchase's interception return to the 1 set up Trinidad Chambliss' go-ahead cushion, and Chambliss finished with three total touchdowns while Joshua Dye added a pair of scoring runs in a 35-7 second half."
   },
   "rankedNextGames:2026-wk13-notre-dame-syracuse": {
    "hash": "c5060057098ec3a4",
    "blurb": "CJ Carr accounted for four touchdowns and No. 4 Notre Dame turned four Syracuse giveaways into a 52-17 romp, its fifth straight win. Jonaz Walton scored twice, including a 100-yard kickoff return to open the second half, as the Irish strengthened their playoff standing at 11-1."
   },
+  "rankedNextGames:2026-wk13-cincinnati-byu": {
+   "hash": "b7c6fa3d2058b619",
+   "blurb": "Bear Bachmeier threw for a season-high 332 yards and three scores and ran for another as No. 10 BYU buried Cincinnati 42-10 to stay in the playoff conversation. Legend Glasker went for a career-high 161 yards and two touchdowns, including a 77-yard screen-and-go on the Cougars' first snap, and Tommy Prassas capped it with a 42-yard pick-six."
+  },
   "rankedNextGames:2026-wk13-georgia-tech-georgia": {
    "hash": "2417263fd9795e1f",
    "blurb": "Gunner Stockton threw four touchdown passes and ran for a fifth score as No. 1 Georgia scored on each of its first four possessions and crushed Georgia Tech 63-0, the most lopsided result in the history of the series. Up 35-0 at the break, the Bulldogs added two touchdowns in each of the final two quarters before turning their attention to the SEC championship game against Texas."
+  },
+  "rankedNextGames:2026-wk13-west-virginia-utah": {
+   "hash": "0592cf99bae828b2",
+   "blurb": "No. 2 Utah finished the regular season 12-0 by hammering West Virginia 52-28, with Devon Dampier throwing five touchdowns for a career-high 393 yards on 17-of-21 passing. His 75-yard strike to Braden Pegan on the first snap of the second half drew Heisman chants in Rice-Eccles, and Creed Whittemore's 92-yard punt return had already blown the game open before halftime."
   },
   "rankedNextGames:2026-wk13-duke-wake-forest": {
    "hash": "9ced20e4e6bdf285",
@@ -97,17 +73,9 @@
    "hash": "1adf583535bc2523",
    "blurb": "Oklahoma climbs to No. 17 from 22nd after the comeback in Columbia, though the advanced numbers still see the Sooners as a solid-but-not-elite outfit (41st in SP+, 19th in FPI)."
   },
-  "predictions:ohio-state": {
-   "hash": "d5cd33908a38cad9",
-   "blurb": "The 45-0 beatdown of Michigan didn't stop Ohio State's slide from 14th to 21st in the rankings, but the metrics remain bullish: fourth in SP+ and sixth in FPI, far ahead of the committee's read."
-  },
-  "predictions:indiana": {
-   "hash": "8ca0692af387088c",
-   "blurb": "Indiana drops from eighth to 14th despite rolling Purdue, and the models think that's harsh -- fifth in SP+ and eighth in FPI, with a Big Ten title game in Indianapolis still ahead."
-  },
-  "predictions:arizona": {
-   "hash": "961ebbee8c9b03cb",
-   "blurb": "Arizona moves up to No. 16 from 19th, though SP+ (20th) and FPI (24th) both grade the Wildcats a notch below their ranking heading into the Territorial Cup."
+  "predictions:florida": {
+   "hash": "feecf216c860f2a2",
+   "blurb": "Florida moved up four spots to No. 20 after the win in Tallahassee, but the advanced numbers lag behind at 47th in SP+ and 21st in FPI."
   },
   "fieldStorylines:conf-race-acc": {
    "hash": "946d3fb61cc597b7",
@@ -116,10 +84,6 @@
   "fieldStorylines:conf-race-sec": {
    "hash": "fb959ab5048ebe1b",
    "blurb": "No. 1 Georgia leads the SEC with No. 3 Texas two spots back -- a two-team race where the title game winner should be in comfortable shape and the loser still has a case."
-  },
-  "fieldStorylines:conf-race-big-ten": {
-   "hash": "ea1f407b90ea3e3d",
-   "blurb": "No. 9 UCLA sits atop the Big Ten with No. 12 Oregon three spots behind, but the Ducks' loss to Washington took the league's bid out of their hands."
   },
   "fieldStorylines:conf-race-big-12": {
    "hash": "0cc841989d79eb7f",
@@ -133,9 +97,45 @@
    "hash": "10382aff87bbd530",
    "blurb": "USC jumped three spots to the 15 seed on the strength of the rout in Pasadena, but the Trojans remain three places from the field. Next up: a top-10 opponent, ranked ninth."
   },
+  "bubbleNotes:iowa": {
+   "hash": "2704223884085262",
+   "blurb": "Iowa is the first team out at No. 13, up two spots and just one away from the field, with No. 25 Nebraska next on the schedule."
+  },
+  "games:2026-wk13-arizona-state-arizona": {
+   "hash": "e855456a3c341732",
+   "blurb": "Noah Fifita accounted for four touchdowns in his final home game and No. 16 Arizona pulled away from Arizona State 42-21 in the 100th Territorial Cup. The Wildcats' 28-point second quarter did the damage without the offense needing to be on the field — Taye Brown returned a fumble 50 yards and Gavin Hunter took an interception back 32 yards, two of the Sun Devils' two giveaways turned directly into points."
+  },
+  "games:2026-wk13-michigan-ohio-state": {
+   "hash": "97a7b31a5a7f1256",
+   "blurb": "Ohio State turned a lost season into a statement, shutting out Michigan 45-0 for its largest margin in 122 meetings in The Game and its first blanking of the rivalry since 1962. Jeremiah Smith caught three touchdown passes from Luke Fahey and set the Big Ten single-season TD record, while Bo Jackson ran for 170 yards and three scores of his own."
+  },
+  "rankedNextGames:2026-wk13-washington-oregon": {
+   "hash": "593f7f57cf93c299",
+   "blurb": "No. 24 Washington went into Eugene a 13.5-point underdog and walked out with a 33-27 double-overtime win, Demond Williams Jr. throwing three touchdown passes and running for a fourth. His 3-yard strike to Decker DeGraaf in the second OT held up when the Huskies got a defensive stop, knocking No. 12 Oregon out of the Big Ten title game and likely out of the playoff picture."
+  },
+  "rankedNextGames:2026-wk13-baylor-houston": {
+   "hash": "96f56ed5d6fb0b7e",
+   "blurb": "Jonathan Dimas drilled a 50-yarder as time expired — after a replay review put one second back on the clock — to lift No. 18 Houston past Baylor 30-27. The Cougars scored 10 points in the final minute to erase a deficit, with Keisean Henderson (265 yards passing, 93 rushing) hitting Koby Young from 42 yards out before Dimas finished it."
+  },
+  "predictions:ohio-state": {
+   "hash": "c7f1403312e9e9b5",
+   "blurb": "Ohio State slid from 14th to 21st in the committee's eyes, but the analytics still love the Buckeyes: both SP+ and FPI slot them fourth in the country."
+  },
+  "predictions:ucla": {
+   "hash": "f9aa595565c7e6d7",
+   "blurb": "UCLA is the Big Ten's top-ranked team at No. 9 after falling from No. 4, and the models can't agree on the Bruins — SP+ has them 12th while FPI buries them at 33rd."
+  },
+  "predictions:indiana": {
+   "hash": "2ff815a960f85dd3",
+   "blurb": "Indiana dropped six spots to No. 14 in the rankings, though SP+ (5th) and FPI (7th) still treat the Hoosiers as a genuine top-10 outfit."
+  },
+  "fieldStorylines:conf-race-big-ten": {
+   "hash": "60ff683513a9678c",
+   "blurb": "The Big Ten's automatic bid runs through No. 9 UCLA, with No. 12 Oregon the closest pursuer just three spots back — a narrow enough gap that the league's race is still live."
+  },
   "bubbleNotes:arizona": {
-   "hash": "978fc8640d1fb842",
-   "blurb": "Arizona climbed three spots to the 16 seed, the last team on the bubble and four places from the cut line. The Wildcats need help and more wins to climb any further."
+   "hash": "06dac047295a67d4",
+   "blurb": "Arizona is trending the right way, climbing three spots to the 16 seed, but the Wildcats still sit four places outside the field with no next opponent set."
   }
  }
 }
