@@ -2,8 +2,8 @@
   "meta": {
     "season": 2026,
     "currentWeek": 14,
-    "currentPrimarySource": "ap",
-    "lastUpdated": "2026-12-01T09:01:00.436Z",
+    "currentPrimarySource": "cfp",
+    "lastUpdated": "2026-12-02T11:42:04.165Z",
     "weeksAvailable": [
       1,
       2,
@@ -1287,35 +1287,61 @@
         "kentucky",
         "auburn"
       ],
-      "cfp": [],
+      "cfp": [
+        "georgia",
+        "utah",
+        "texas",
+        "notre-dame",
+        "tennessee",
+        "miami",
+        "wake-forest",
+        "byu",
+        "texas-tech",
+        "iowa",
+        "indiana",
+        "usc",
+        "alabama",
+        "ucla",
+        "oklahoma",
+        "arizona",
+        "oregon",
+        "houston",
+        "florida",
+        "ohio-state",
+        "ole-miss",
+        "washington",
+        "auburn",
+        "kentucky",
+        "wisconsin"
+      ],
       "primary": [
         "georgia",
         "utah",
-        "notre-dame",
-        "miami",
         "texas",
+        "notre-dame",
         "tennessee",
+        "miami",
         "wake-forest",
-        "texas-tech",
         "byu",
-        "indiana",
+        "texas-tech",
         "iowa",
+        "indiana",
         "usc",
         "alabama",
-        "arizona",
         "ucla",
-        "houston",
         "oklahoma",
-        "florida",
-        "washington",
-        "ohio-state",
+        "arizona",
         "oregon",
-        "liberty",
-        "boise-state",
+        "houston",
+        "florida",
+        "ohio-state",
         "ole-miss",
-        "auburn"
+        "washington",
+        "auburn",
+        "kentucky",
+        "wisconsin"
       ],
-      "primarySource": "ap"
+      "primarySource": "cfp"
     }
   },
   "teams": {
@@ -1374,7 +1400,7 @@
         20,
         14,
         21,
-        null
+        20
       ],
       "games": [
         {
@@ -1592,7 +1618,7 @@
         16,
         13,
         12,
-        null
+        17
       ],
       "games": [
         {
@@ -1810,7 +1836,7 @@
         1,
         1,
         1,
-        null
+        1
       ],
       "games": [
         {
@@ -1974,7 +2000,7 @@
           "opp": "Texas",
           "oppId": "texas",
           "oppConf": "SEC",
-          "oppRank": 5,
+          "oppRank": 3,
           "homeAway": "home",
           "when": "2026-12-05T21:00:00.000Z",
           "res": null,
@@ -1986,7 +2012,7 @@
       "nextGame": {
         "opponent": "Texas",
         "opponentId": "texas",
-        "opponentRank": 5,
+        "opponentRank": 3,
         "homeAway": "home",
         "when": "2026-12-05T21:00:00.000Z",
         "network": "ABC",
@@ -1994,7 +2020,7 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "No. 1 Georgia hosts No. 5 Texas as a 9.5-point favorite with the SEC's automatic bid on the line, and a 44.5 total that says both sides expect this to be decided in the trenches. ESPN gives the Bulldogs a 66.5% shot, leaving Texas to prove it can win a rock fight on the road.",
+        "blurb": "No. 3 Texas heads to No. 1 Georgia as a 9.5-point underdog, with ESPN's model giving the Bulldogs a 66.5% shot in a game that sits right on the bye line. A total of 44.5 says both sides expect this to be decided in the trenches, not a shootout.",
         "blurbSource": "llm"
       },
       "bubbleNote": null
@@ -2054,7 +2080,7 @@
         5,
         6,
         4,
-        null
+        4
       ],
       "games": [
         {
@@ -2272,7 +2298,7 @@
         6,
         5,
         3,
-        null
+        3
       ],
       "games": [
         {
@@ -2456,7 +2482,7 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "No. 1 Georgia hosts No. 5 Texas as a 9.5-point favorite with the SEC's automatic bid on the line, and a 44.5 total that says both sides expect this to be decided in the trenches. ESPN gives the Bulldogs a 66.5% shot, leaving Texas to prove it can win a rock fight on the road.",
+        "blurb": "No. 3 Texas heads to No. 1 Georgia as a 9.5-point underdog, with ESPN's model giving the Bulldogs a 66.5% shot in a game that sits right on the bye line. A total of 44.5 says both sides expect this to be decided in the trenches, not a shootout.",
         "blurbSource": "llm"
       },
       "bubbleNote": null
@@ -2516,7 +2542,7 @@
         9,
         8,
         14,
-        null
+        11
       ],
       "games": [
         {
@@ -2680,8 +2706,8 @@
           "opp": "UCLA",
           "oppId": "ucla",
           "oppConf": "Big Ten",
-          "oppRank": 15,
-          "homeAway": "away",
+          "oppRank": 14,
+          "homeAway": "home",
           "when": "2026-12-06T01:00:00.000Z",
           "res": null,
           "tag": null,
@@ -2692,15 +2718,15 @@
       "nextGame": {
         "opponent": "UCLA",
         "opponentId": "ucla",
-        "opponentRank": 15,
-        "homeAway": "away",
+        "opponentRank": 14,
+        "homeAway": "home",
         "when": "2026-12-06T01:00:00.000Z",
         "network": "Fox",
         "cfbdId": 401869534,
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "No. 10 Indiana heads west a two-touchdown favorite at No. 15 UCLA, with ESPN giving the Hoosiers an 83% shot. The 38.5 total says this one could be a grind, and the Bruins need a signature win far more than Indiana needs the style points.",
+        "blurb": "Oddsmakers and ESPN's model disagree in a big way here: No. 14 UCLA is listed as a 14-point favorite at No. 11 Indiana, yet ESPN gives the Hoosiers an 83.4% win probability. With a 38.5 total, points should be at a premium either way.",
         "blurbSource": "llm"
       },
       "bubbleNote": null
@@ -2760,7 +2786,7 @@
         7,
         7,
         7,
-        null
+        6
       ],
       "games": [
         {
@@ -2944,7 +2970,7 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "The ACC's top two meet with the league's automatic bid on the line: No. 4 Miami is a 3.5-point home favorite over No. 7 Wake Forest, and ESPN's model gives the Hurricanes a 58% edge. With a 57.5 total, there should be enough points to decide it.",
+        "blurb": "No. 7 Wake Forest visits No. 6 Miami in the ACC's defining matchup, with the Hurricanes favored by 3.5 and ESPN giving them a 58.4% edge. One spot separates these two in the rankings, and the winner controls the league race.",
         "blurbSource": "llm"
       },
       "bubbleNote": null
@@ -3222,7 +3248,7 @@
         19,
         25,
         22,
-        null
+        21
       ],
       "games": [
         {
@@ -3440,7 +3466,7 @@
         null,
         22,
         17,
-        null
+        15
       ],
       "games": [
         {
@@ -3601,7 +3627,15 @@
         }
       ],
       "nextGame": null,
-      "bubbleNote": null
+      "bubbleNote": {
+        "seed": 15,
+        "spotsFromField": 3,
+        "movedUp": 2,
+        "trendScore": 4.45,
+        "nextOpponentRank": null,
+        "blurb": "Oklahoma is trending the right way, moving up two spots to the 15 seed, but it's still three spots out of the field.",
+        "blurbSource": "llm"
+      }
     },
     "lsu": {
       "name": "LSU",
@@ -3876,7 +3910,7 @@
         12,
         12,
         11,
-        null
+        9
       ],
       "games": [
         {
@@ -4060,7 +4094,7 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "The Big 12's two best meet with No. 2 Utah laying just 2.5 to No. 8 Texas Tech, essentially a pick'em at 53.8% in ESPN's model. A 61.5 total hints at a shootout, and the winner walks off with the league's playoff bid.",
+        "blurb": "No. 9 Texas Tech at No. 2 Utah is the closest matchup on the board -- Utah is laying just 2.5 and ESPN has it at a near-coin-flip 53.8%. The 61.5 total points to plenty of scoring, and the loser's résumé takes a real hit.",
         "blurbSource": "llm"
       },
       "bubbleNote": null
@@ -4120,7 +4154,7 @@
         3,
         3,
         6,
-        null
+        13
       ],
       "games": [
         {
@@ -4282,12 +4316,12 @@
       ],
       "nextGame": null,
       "bubbleNote": {
-        "seed": 14,
-        "spotsFromField": 2,
+        "seed": 13,
+        "spotsFromField": 1,
         "movedUp": -7,
         "trendScore": 5.15,
         "nextOpponentRank": null,
-        "blurb": "Alabama sits at the 14 seed, two spots outside the field after a seven-spot fall — the sharpest drop of anyone on the bubble.",
+        "blurb": "Alabama tumbled seven spots to the 13 seed and now sits just one spot outside the field -- close enough to get back in, but falling fast.",
         "blurbSource": "llm"
       }
     },
@@ -4346,7 +4380,7 @@
         18,
         18,
         15,
-        null
+        12
       ],
       "games": [
         {
@@ -4507,15 +4541,7 @@
         }
       ],
       "nextGame": null,
-      "bubbleNote": {
-        "seed": 13,
-        "spotsFromField": 1,
-        "movedUp": 3,
-        "trendScore": 3.3,
-        "nextOpponentRank": null,
-        "blurb": "USC is the first team out at the 13 seed, just one spot from the field and trending up three places.",
-        "blurbSource": "llm"
-      }
+      "bubbleNote": null
     },
     "byu": {
       "name": "BYU",
@@ -4572,7 +4598,7 @@
         10,
         10,
         10,
-        null
+        8
       ],
       "games": [
         {
@@ -5008,7 +5034,7 @@
         null,
         null,
         24,
-        null
+        22
       ],
       "games": [
         {
@@ -5662,7 +5688,7 @@
         8,
         9,
         5,
-        null
+        5
       ],
       "games": [
         {
@@ -5880,7 +5906,7 @@
         2,
         2,
         2,
-        null
+        2
       ],
       "games": [
         {
@@ -6044,7 +6070,7 @@
           "opp": "Texas Tech",
           "oppId": "texas-tech",
           "oppConf": "Big 12",
-          "oppRank": 8,
+          "oppRank": 9,
           "homeAway": "home",
           "when": "2026-12-05T01:00:00.000Z",
           "res": null,
@@ -6056,7 +6082,7 @@
       "nextGame": {
         "opponent": "Texas Tech",
         "opponentId": "texas-tech",
-        "opponentRank": 8,
+        "opponentRank": 9,
         "homeAway": "home",
         "when": "2026-12-05T01:00:00.000Z",
         "network": "ABC",
@@ -6064,7 +6090,7 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "The Big 12's two best meet with No. 2 Utah laying just 2.5 to No. 8 Texas Tech, essentially a pick'em at 53.8% in ESPN's model. A 61.5 total hints at a shootout, and the winner walks off with the league's playoff bid.",
+        "blurb": "No. 9 Texas Tech at No. 2 Utah is the closest matchup on the board -- Utah is laying just 2.5 and ESPN has it at a near-coin-flip 53.8%. The 61.5 total points to plenty of scoring, and the loser's résumé takes a real hit.",
         "blurbSource": "llm"
       },
       "bubbleNote": null
@@ -6124,7 +6150,7 @@
         15,
         15,
         13,
-        null
+        10
       ],
       "games": [
         {
@@ -6342,7 +6368,7 @@
         14,
         20,
         18,
-        null
+        18
       ],
       "games": [
         {
@@ -7432,7 +7458,7 @@
         null,
         24,
         20,
-        null
+        19
       ],
       "games": [
         {
@@ -8270,8 +8296,8 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "No. 23 Boise State is a 16.5-point home favorite over San Diego State, with ESPN pegging the Broncos at 90.9%. Anything less than a comfortable win would be a problem for a team trying to protect its spot.",
-        "blurbSource": "llm"
+        "blurb": null,
+        "blurbSource": null
       },
       "bubbleNote": null
     },
@@ -8330,7 +8356,7 @@
         4,
         4,
         9,
-        null
+        14
       ],
       "games": [
         {
@@ -8494,8 +8520,8 @@
           "opp": "Indiana",
           "oppId": "indiana",
           "oppConf": "Big Ten",
-          "oppRank": 10,
-          "homeAway": "home",
+          "oppRank": 11,
+          "homeAway": "away",
           "when": "2026-12-06T01:00:00.000Z",
           "res": null,
           "tag": null,
@@ -8506,24 +8532,24 @@
       "nextGame": {
         "opponent": "Indiana",
         "opponentId": "indiana",
-        "opponentRank": 10,
-        "homeAway": "home",
+        "opponentRank": 11,
+        "homeAway": "away",
         "when": "2026-12-06T01:00:00.000Z",
         "network": "Fox",
         "cfbdId": 401869534,
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "No. 10 Indiana heads west a two-touchdown favorite at No. 15 UCLA, with ESPN giving the Hoosiers an 83% shot. The 38.5 total says this one could be a grind, and the Bruins need a signature win far more than Indiana needs the style points.",
+        "blurb": "Oddsmakers and ESPN's model disagree in a big way here: No. 14 UCLA is listed as a 14-point favorite at No. 11 Indiana, yet ESPN gives the Hoosiers an 83.4% win probability. With a 38.5 total, points should be at a premium either way.",
         "blurbSource": "llm"
       },
       "bubbleNote": {
-        "seed": 16,
-        "spotsFromField": 4,
-        "movedUp": -6,
-        "trendScore": 6.45,
-        "nextOpponentRank": 10,
-        "blurb": "UCLA sits 16th, four spots outside the field and down six in the latest look — and the schedule offers no relief, with No. 10 Indiana coming to town.",
+        "seed": 14,
+        "spotsFromField": 2,
+        "movedUp": -5,
+        "trendScore": 6.25,
+        "nextOpponentRank": 11,
+        "blurb": "UCLA dropped five spots to the 14 seed, two away from the field, and next up is a date with No. 11 Indiana.",
         "blurbSource": "llm"
       }
     },
@@ -8582,7 +8608,7 @@
         11,
         16,
         null,
-        null
+        24
       ],
       "games": [
         {
@@ -9236,7 +9262,7 @@
         13,
         11,
         8,
-        null
+        7
       ],
       "games": [
         {
@@ -9400,7 +9426,7 @@
           "opp": "Miami",
           "oppId": "miami",
           "oppConf": "ACC",
-          "oppRank": 4,
+          "oppRank": 6,
           "homeAway": "away",
           "when": "2026-12-05T17:00:00.000Z",
           "res": null,
@@ -9412,7 +9438,7 @@
       "nextGame": {
         "opponent": "Miami",
         "opponentId": "miami",
-        "opponentRank": 4,
+        "opponentRank": 6,
         "homeAway": "away",
         "when": "2026-12-05T17:00:00.000Z",
         "network": "ABC",
@@ -9420,7 +9446,7 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "The ACC's top two meet with the league's automatic bid on the line: No. 4 Miami is a 3.5-point home favorite over No. 7 Wake Forest, and ESPN's model gives the Hurricanes a 58% edge. With a 57.5 total, there should be enough points to decide it.",
+        "blurb": "No. 7 Wake Forest visits No. 6 Miami in the ACC's defining matchup, with the Hurricanes favored by 3.5 and ESPN giving them a 58.4% edge. One spot separates these two in the rankings, and the winner controls the league race.",
         "blurbSource": "llm"
       },
       "bubbleNote": null
@@ -9698,7 +9724,7 @@
         23,
         19,
         16,
-        null
+        16
       ],
       "games": [
         {
@@ -9860,12 +9886,12 @@
       ],
       "nextGame": null,
       "bubbleNote": {
-        "seed": 15,
-        "spotsFromField": 3,
-        "movedUp": 2,
-        "trendScore": 2.65,
+        "seed": 16,
+        "spotsFromField": 4,
+        "movedUp": 0,
+        "trendScore": 1.05,
         "nextOpponentRank": null,
-        "blurb": "Arizona has climbed two spots to the 15 seed, still three away from the field but moving in the right direction.",
+        "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help.",
         "blurbSource": "llm"
       }
     },
@@ -9924,7 +9950,7 @@
         null,
         null,
         null,
-        null
+        25
       ],
       "games": [
         {
@@ -10788,7 +10814,7 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "No. 22 Liberty hosts Jacksonville State as a 13.5-point favorite with an 81% win probability per ESPN. The Flames are the clear side here, but a ranked team with a 51.5 total has little margin for a sleepy start.",
+        "blurb": "Liberty hosts Jacksonville State as a 13.5-point favorite with an 81.3% win probability from ESPN's model. The 50.5 total suggests the Flames should have room to cover if the offense shows up.",
         "blurbSource": "llm"
       },
       "bubbleNote": null
@@ -11066,7 +11092,7 @@
         null,
         null,
         null,
-        null
+        23
       ],
       "games": [
         {
@@ -11666,7 +11692,7 @@
           "opp": "Liberty",
           "oppId": "liberty",
           "oppConf": "Conference USA",
-          "oppRank": 22,
+          "oppRank": null,
           "homeAway": "away",
           "when": "2026-12-04T23:00:00.000Z",
           "res": null,
@@ -11678,7 +11704,7 @@
       "nextGame": {
         "opponent": "Liberty",
         "opponentId": "liberty",
-        "opponentRank": 22,
+        "opponentRank": null,
         "homeAway": "away",
         "when": "2026-12-04T23:00:00.000Z",
         "network": "CBSSN",
@@ -11686,7 +11712,7 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "No. 22 Liberty hosts Jacksonville State as a 13.5-point favorite with an 81% win probability per ESPN. The Flames are the clear side here, but a ranked team with a 51.5 total has little margin for a sleepy start.",
+        "blurb": "Liberty hosts Jacksonville State as a 13.5-point favorite with an 81.3% win probability from ESPN's model. The 50.5 total suggests the Flames should have room to cover if the offense shows up.",
         "blurbSource": "llm"
       },
       "bubbleNote": null
@@ -11930,8 +11956,8 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": null,
-        "blurbSource": null
+        "blurb": "Georgia Southern is a 2.5-point home favorite over Louisiana Tech, though ESPN's model likes the Eagles a bit more at 65.3%. A 52.5 total hints at a tight, back-and-forth afternoon.",
+        "blurbSource": "llm"
       },
       "bubbleNote": null
     },
@@ -12174,8 +12200,8 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": null,
-        "blurbSource": null
+        "blurb": "Georgia Southern is a 2.5-point home favorite over Louisiana Tech, though ESPN's model likes the Eagles a bit more at 65.3%. A 52.5 total hints at a tight, back-and-forth afternoon.",
+        "blurbSource": "llm"
       },
       "bubbleNote": null
     },
@@ -12398,7 +12424,7 @@
           "opp": "Boise State",
           "oppId": "boise-state",
           "oppConf": "Pac-12",
-          "oppRank": 23,
+          "oppRank": null,
           "homeAway": "away",
           "when": "2026-12-05T01:00:00.000Z",
           "res": null,
@@ -12410,7 +12436,7 @@
       "nextGame": {
         "opponent": "Boise State",
         "opponentId": "boise-state",
-        "opponentRank": 23,
+        "opponentRank": null,
         "homeAway": "away",
         "when": "2026-12-05T01:00:00.000Z",
         "network": "CBS",
@@ -12418,8 +12444,8 @@
         "status": "scheduled",
         "awayScore": null,
         "homeScore": null,
-        "blurb": "No. 23 Boise State is a 16.5-point home favorite over San Diego State, with ESPN pegging the Broncos at 90.9%. Anything less than a comfortable win would be a problem for a team trying to protect its spot.",
-        "blurbSource": "llm"
+        "blurb": null,
+        "blurbSource": null
       },
       "bubbleNote": null
     },
@@ -15169,6 +15195,224 @@
       "nextGame": null,
       "bubbleNote": null
     },
+    "minnesota": {
+      "name": "Minnesota",
+      "conf": "Big Ten",
+      "wins": 6,
+      "losses": 6,
+      "sp": 82,
+      "fpi": 68,
+      "elo": 83,
+      "hasLogo": true,
+      "ap": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coaches": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cfp": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "games": [
+        {
+          "wk": 1,
+          "opp": "Eastern Illinois",
+          "oppId": "eastern-illinois",
+          "oppConf": "OVC",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-04T00:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 7,
+          "homeScore": 59
+        },
+        {
+          "wk": 2,
+          "opp": "Mississippi State",
+          "oppId": "mississippi-state",
+          "oppConf": "SEC",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-12T19:30:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 38,
+          "homeScore": 13
+        },
+        {
+          "wk": 3,
+          "opp": "Akron",
+          "oppId": "akron",
+          "oppConf": "Mid-American",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-19T16:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 7,
+          "homeScore": 41
+        },
+        {
+          "wk": 4,
+          "opp": "Washington",
+          "oppId": "washington",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-09-27T03:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 27,
+          "homeScore": 24
+        },
+        {
+          "wk": 5,
+          "opp": "Michigan",
+          "oppId": "michigan",
+          "oppConf": "Big Ten",
+          "oppRank": 24,
+          "homeAway": "home",
+          "when": "2026-10-03T16:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 14,
+          "homeScore": 20
+        },
+        {
+          "wk": 6,
+          "opp": "Purdue",
+          "oppId": "purdue",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-11T00:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 13,
+          "homeScore": 41
+        },
+        {
+          "wk": 8,
+          "opp": "Iowa",
+          "oppId": "iowa",
+          "oppConf": "Big Ten",
+          "oppRank": 15,
+          "homeAway": "home",
+          "when": "2026-10-24T19:30:00.000Z",
+          "res": "W",
+          "tag": "quality",
+          "awayScore": 10,
+          "homeScore": 13
+        },
+        {
+          "wk": 9,
+          "opp": "Indiana",
+          "oppId": "indiana",
+          "oppConf": "Big Ten",
+          "oppRank": 4,
+          "homeAway": "away",
+          "when": "2026-10-31T19:30:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 16,
+          "homeScore": 23
+        },
+        {
+          "wk": 10,
+          "opp": "UCLA",
+          "oppId": "ucla",
+          "oppConf": "Big Ten",
+          "oppRank": 5,
+          "homeAway": "home",
+          "when": "2026-11-07T17:00:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 34,
+          "homeScore": 20
+        },
+        {
+          "wk": 11,
+          "opp": "Penn State",
+          "oppId": "penn-state",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-15T00:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 14,
+          "homeScore": 42
+        },
+        {
+          "wk": 12,
+          "opp": "Northwestern",
+          "oppId": "northwestern",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-11-21T17:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 17,
+          "homeScore": 20
+        },
+        {
+          "wk": 13,
+          "opp": "Wisconsin",
+          "oppId": "wisconsin",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-28T00:30:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 5,
+          "homeScore": 28
+        }
+      ],
+      "nextGame": null,
+      "bubbleNote": null
+    },
     "georgia-tech": {
       "name": "Georgia Tech",
       "conf": "ACC",
@@ -15600,224 +15844,6 @@
           "tag": "",
           "awayScore": 28,
           "homeScore": 47
-        }
-      ],
-      "nextGame": null,
-      "bubbleNote": null
-    },
-    "minnesota": {
-      "name": "Minnesota",
-      "conf": "Big Ten",
-      "wins": 6,
-      "losses": 6,
-      "sp": 82,
-      "fpi": 68,
-      "elo": 83,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Eastern Illinois",
-          "oppId": "eastern-illinois",
-          "oppConf": "OVC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-04T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 59
-        },
-        {
-          "wk": 2,
-          "opp": "Mississippi State",
-          "oppId": "mississippi-state",
-          "oppConf": "SEC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-12T19:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 38,
-          "homeScore": 13
-        },
-        {
-          "wk": 3,
-          "opp": "Akron",
-          "oppId": "akron",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-19T16:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 41
-        },
-        {
-          "wk": 4,
-          "opp": "Washington",
-          "oppId": "washington",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-27T03:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 27,
-          "homeScore": 24
-        },
-        {
-          "wk": 5,
-          "opp": "Michigan",
-          "oppId": "michigan",
-          "oppConf": "Big Ten",
-          "oppRank": 24,
-          "homeAway": "home",
-          "when": "2026-10-03T16:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 14,
-          "homeScore": 20
-        },
-        {
-          "wk": 6,
-          "opp": "Purdue",
-          "oppId": "purdue",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-11T00:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 13,
-          "homeScore": 41
-        },
-        {
-          "wk": 8,
-          "opp": "Iowa",
-          "oppId": "iowa",
-          "oppConf": "Big Ten",
-          "oppRank": 15,
-          "homeAway": "home",
-          "when": "2026-10-24T19:30:00.000Z",
-          "res": "W",
-          "tag": "quality",
-          "awayScore": 10,
-          "homeScore": 13
-        },
-        {
-          "wk": 9,
-          "opp": "Indiana",
-          "oppId": "indiana",
-          "oppConf": "Big Ten",
-          "oppRank": 4,
-          "homeAway": "away",
-          "when": "2026-10-31T19:30:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 16,
-          "homeScore": 23
-        },
-        {
-          "wk": 10,
-          "opp": "UCLA",
-          "oppId": "ucla",
-          "oppConf": "Big Ten",
-          "oppRank": 5,
-          "homeAway": "home",
-          "when": "2026-11-07T17:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 34,
-          "homeScore": 20
-        },
-        {
-          "wk": 11,
-          "opp": "Penn State",
-          "oppId": "penn-state",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-15T00:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 14,
-          "homeScore": 42
-        },
-        {
-          "wk": 12,
-          "opp": "Northwestern",
-          "oppId": "northwestern",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-21T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 17,
-          "homeScore": 20
-        },
-        {
-          "wk": 13,
-          "opp": "Wisconsin",
-          "oppId": "wisconsin",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-28T00:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 5,
-          "homeScore": 28
         }
       ],
       "nextGame": null,
@@ -17349,224 +17375,6 @@
       "nextGame": null,
       "bubbleNote": null
     },
-    "baylor": {
-      "name": "Baylor",
-      "conf": "Big 12",
-      "wins": 6,
-      "losses": 6,
-      "sp": 37,
-      "fpi": 32,
-      "elo": 39,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Auburn",
-          "oppId": "auburn",
-          "oppConf": "SEC",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-05T19:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 16,
-          "homeScore": 17
-        },
-        {
-          "wk": 2,
-          "opp": "Prairie View A&M",
-          "oppId": "prairie-view-a-m",
-          "oppConf": "SWAC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-13T00:08:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 3,
-          "homeScore": 44
-        },
-        {
-          "wk": 3,
-          "opp": "Louisiana Tech",
-          "oppId": "louisiana-tech",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-19T20:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 19,
-          "homeScore": 36
-        },
-        {
-          "wk": 4,
-          "opp": "Colorado",
-          "oppId": "colorado",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-26T16:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 13,
-          "homeScore": 23
-        },
-        {
-          "wk": 5,
-          "opp": "Arizona State",
-          "oppId": "arizona-state",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-04T02:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 55,
-          "homeScore": 19
-        },
-        {
-          "wk": 7,
-          "opp": "TCU",
-          "oppId": "tcu",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-17T23:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 17,
-          "homeScore": 6
-        },
-        {
-          "wk": 8,
-          "opp": "Kansas",
-          "oppId": "kansas",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-24T17:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 24,
-          "homeScore": 25
-        },
-        {
-          "wk": 9,
-          "opp": "UCF",
-          "oppId": "ucf",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-30T23:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 41,
-          "homeScore": 9
-        },
-        {
-          "wk": 10,
-          "opp": "Iowa State",
-          "oppId": "iowa-state",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-07T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 31,
-          "homeScore": 42
-        },
-        {
-          "wk": 11,
-          "opp": "BYU",
-          "oppId": "byu",
-          "oppConf": "Big 12",
-          "oppRank": 12,
-          "homeAway": "away",
-          "when": "2026-11-15T00:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 28
-        },
-        {
-          "wk": 12,
-          "opp": "Texas Tech",
-          "oppId": "texas-tech",
-          "oppConf": "Big 12",
-          "oppRank": 11,
-          "homeAway": "home",
-          "when": "2026-11-21T20:30:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 20,
-          "homeScore": 10
-        },
-        {
-          "wk": 13,
-          "opp": "Houston",
-          "oppId": "houston",
-          "oppConf": "Big 12",
-          "oppRank": 17,
-          "homeAway": "away",
-          "when": "2026-11-29T02:30:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 27,
-          "homeScore": 30
-        }
-      ],
-      "nextGame": null,
-      "bubbleNote": null
-    },
     "cincinnati": {
       "name": "Cincinnati",
       "conf": "Big 12",
@@ -17998,6 +17806,224 @@
           "tag": "",
           "awayScore": 11,
           "homeScore": 45
+        }
+      ],
+      "nextGame": null,
+      "bubbleNote": null
+    },
+    "baylor": {
+      "name": "Baylor",
+      "conf": "Big 12",
+      "wins": 6,
+      "losses": 6,
+      "sp": 37,
+      "fpi": 32,
+      "elo": 39,
+      "hasLogo": true,
+      "ap": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coaches": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cfp": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "games": [
+        {
+          "wk": 1,
+          "opp": "Auburn",
+          "oppId": "auburn",
+          "oppConf": "SEC",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-09-05T19:30:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 16,
+          "homeScore": 17
+        },
+        {
+          "wk": 2,
+          "opp": "Prairie View A&M",
+          "oppId": "prairie-view-a-m",
+          "oppConf": "SWAC",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-13T00:08:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 3,
+          "homeScore": 44
+        },
+        {
+          "wk": 3,
+          "opp": "Louisiana Tech",
+          "oppId": "louisiana-tech",
+          "oppConf": "Sun Belt",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-19T20:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 19,
+          "homeScore": 36
+        },
+        {
+          "wk": 4,
+          "opp": "Colorado",
+          "oppId": "colorado",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-26T16:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 13,
+          "homeScore": 23
+        },
+        {
+          "wk": 5,
+          "opp": "Arizona State",
+          "oppId": "arizona-state",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-04T02:30:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 55,
+          "homeScore": 19
+        },
+        {
+          "wk": 7,
+          "opp": "TCU",
+          "oppId": "tcu",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-10-17T23:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 17,
+          "homeScore": 6
+        },
+        {
+          "wk": 8,
+          "opp": "Kansas",
+          "oppId": "kansas",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-24T17:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 24,
+          "homeScore": 25
+        },
+        {
+          "wk": 9,
+          "opp": "UCF",
+          "oppId": "ucf",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-30T23:30:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 41,
+          "homeScore": 9
+        },
+        {
+          "wk": 10,
+          "opp": "Iowa State",
+          "oppId": "iowa-state",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-11-07T17:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 31,
+          "homeScore": 42
+        },
+        {
+          "wk": 11,
+          "opp": "BYU",
+          "oppId": "byu",
+          "oppConf": "Big 12",
+          "oppRank": 12,
+          "homeAway": "away",
+          "when": "2026-11-15T00:00:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 7,
+          "homeScore": 28
+        },
+        {
+          "wk": 12,
+          "opp": "Texas Tech",
+          "oppId": "texas-tech",
+          "oppConf": "Big 12",
+          "oppRank": 11,
+          "homeAway": "home",
+          "when": "2026-11-21T20:30:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 20,
+          "homeScore": 10
+        },
+        {
+          "wk": 13,
+          "opp": "Houston",
+          "oppId": "houston",
+          "oppConf": "Big 12",
+          "oppRank": 17,
+          "homeAway": "away",
+          "when": "2026-11-29T02:30:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 27,
+          "homeScore": 30
         }
       ],
       "nextGame": null,
@@ -19537,10 +19563,10 @@
       "away": "jacksonville-state",
       "awayRank": null,
       "home": "liberty",
-      "homeRank": 22,
+      "homeRank": null,
       "when": "2026-12-04T23:00:00.000Z",
       "spread": "Liberty -13.5",
-      "ou": 51.5,
+      "ou": 50.5,
       "network": "CBSSN",
       "rivalry": false,
       "status": "scheduled",
@@ -19579,7 +19605,7 @@
       "away": "san-diego-state",
       "awayRank": null,
       "home": "boise-state",
-      "homeRank": 23,
+      "homeRank": null,
       "when": "2026-12-05T01:00:00.000Z",
       "spread": "Boise State -16.5",
       "ou": 57.5,
@@ -19598,7 +19624,7 @@
       "id": "2026-wk14-texas-tech-utah",
       "cfbdId": 401869533,
       "away": "texas-tech",
-      "awayRank": 8,
+      "awayRank": 9,
       "home": "utah",
       "homeRank": 2,
       "when": "2026-12-05T01:00:00.000Z",
@@ -19642,10 +19668,10 @@
       "away": "wake-forest",
       "awayRank": 7,
       "home": "miami",
-      "homeRank": 4,
+      "homeRank": 6,
       "when": "2026-12-05T17:00:00.000Z",
       "spread": "Miami -3.5",
-      "ou": 57.5,
+      "ou": 56.5,
       "network": "ABC",
       "rivalry": false,
       "status": "scheduled",
@@ -19682,34 +19708,13 @@
       "id": "2026-wk14-texas-georgia",
       "cfbdId": 401869545,
       "away": "texas",
-      "awayRank": 5,
+      "awayRank": 3,
       "home": "georgia",
       "homeRank": 1,
       "when": "2026-12-05T21:00:00.000Z",
       "spread": "Georgia -9.5",
       "ou": 44.5,
       "network": "ABC",
-      "rivalry": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-indiana-ucla",
-      "cfbdId": 401869534,
-      "away": "indiana",
-      "awayRank": 10,
-      "home": "ucla",
-      "homeRank": 15,
-      "when": "2026-12-06T01:00:00.000Z",
-      "spread": "Indiana -14",
-      "ou": 38.5,
-      "network": "Fox",
       "rivalry": false,
       "status": "scheduled",
       "awayScore": null,
@@ -19728,9 +19733,30 @@
       "home": "utsa",
       "homeRank": null,
       "when": "2026-12-06T01:00:00.000Z",
-      "spread": "UTSA -7.5",
+      "spread": "UTSA -7",
       "ou": 54.5,
       "network": "ABC",
+      "rivalry": false,
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "period": null,
+      "clock": null,
+      "stakesScore": null,
+      "blurb": null,
+      "blurbSource": null
+    },
+    {
+      "id": "2026-wk14-ucla-indiana",
+      "cfbdId": 401869534,
+      "away": "ucla",
+      "awayRank": 14,
+      "home": "indiana",
+      "homeRank": 11,
+      "when": "2026-12-06T01:00:00.000Z",
+      "spread": "UCLA -14",
+      "ou": 38.5,
+      "network": "Fox",
       "rivalry": false,
       "status": "scheduled",
       "awayScore": null,
@@ -19747,7 +19773,7 @@
       "id": "2026-wk14-texas-georgia",
       "cfbdId": 401869545,
       "away": "texas",
-      "awayRank": 5,
+      "awayRank": 3,
       "home": "georgia",
       "homeRank": 1,
       "when": "2026-12-05T21:00:00.000Z",
@@ -19760,36 +19786,15 @@
       "homeScore": null,
       "period": null,
       "clock": null,
-      "stakesScore": 17,
-      "blurb": "No. 1 Georgia hosts No. 5 Texas as a 9.5-point favorite with the SEC's automatic bid on the line, and a 44.5 total that says both sides expect this to be decided in the trenches. ESPN gives the Bulldogs a 66.5% shot, leaving Texas to prove it can win a rock fight on the road.",
-      "blurbSource": "llm"
-    },
-    {
-      "id": "2026-wk14-wake-forest-miami",
-      "cfbdId": 401858318,
-      "away": "wake-forest",
-      "awayRank": 7,
-      "home": "miami",
-      "homeRank": 4,
-      "when": "2026-12-05T17:00:00.000Z",
-      "spread": "Miami -3.5",
-      "ou": 57.5,
-      "network": "ABC",
-      "rivalry": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "clock": null,
-      "stakesScore": 16.09,
-      "blurb": "The ACC's top two meet with the league's automatic bid on the line: No. 4 Miami is a 3.5-point home favorite over No. 7 Wake Forest, and ESPN's model gives the Hurricanes a 58% edge. With a 57.5 total, there should be enough points to decide it.",
+      "stakesScore": 17.26,
+      "blurb": "No. 3 Texas heads to No. 1 Georgia as a 9.5-point underdog, with ESPN's model giving the Bulldogs a 66.5% shot in a game that sits right on the bye line. A total of 44.5 says both sides expect this to be decided in the trenches, not a shootout.",
       "blurbSource": "llm"
     },
     {
       "id": "2026-wk14-texas-tech-utah",
       "cfbdId": 401869533,
       "away": "texas-tech",
-      "awayRank": 8,
+      "awayRank": 9,
       "home": "utah",
       "homeRank": 2,
       "when": "2026-12-05T01:00:00.000Z",
@@ -19802,19 +19807,19 @@
       "homeScore": null,
       "period": null,
       "clock": null,
-      "stakesScore": 15.98,
-      "blurb": "The Big 12's two best meet with No. 2 Utah laying just 2.5 to No. 8 Texas Tech, essentially a pick'em at 53.8% in ESPN's model. A 61.5 total hints at a shootout, and the winner walks off with the league's playoff bid.",
+      "stakesScore": 16.51,
+      "blurb": "No. 9 Texas Tech at No. 2 Utah is the closest matchup on the board -- Utah is laying just 2.5 and ESPN has it at a near-coin-flip 53.8%. The 61.5 total points to plenty of scoring, and the loser's résumé takes a real hit.",
       "blurbSource": "llm"
     },
     {
-      "id": "2026-wk14-indiana-ucla",
+      "id": "2026-wk14-ucla-indiana",
       "cfbdId": 401869534,
-      "away": "indiana",
-      "awayRank": 10,
-      "home": "ucla",
-      "homeRank": 15,
+      "away": "ucla",
+      "awayRank": 14,
+      "home": "indiana",
+      "homeRank": 11,
       "when": "2026-12-06T01:00:00.000Z",
-      "spread": "Indiana -14",
+      "spread": "UCLA -14",
       "ou": 38.5,
       "network": "Fox",
       "rivalry": false,
@@ -19823,8 +19828,29 @@
       "homeScore": null,
       "period": null,
       "clock": null,
-      "stakesScore": 13.69,
-      "blurb": "No. 10 Indiana heads west a two-touchdown favorite at No. 15 UCLA, with ESPN giving the Hoosiers an 83% shot. The 38.5 total says this one could be a grind, and the Bruins need a signature win far more than Indiana needs the style points.",
+      "stakesScore": 13.41,
+      "blurb": "Oddsmakers and ESPN's model disagree in a big way here: No. 14 UCLA is listed as a 14-point favorite at No. 11 Indiana, yet ESPN gives the Hoosiers an 83.4% win probability. With a 38.5 total, points should be at a premium either way.",
+      "blurbSource": "llm"
+    },
+    {
+      "id": "2026-wk14-wake-forest-miami",
+      "cfbdId": 401858318,
+      "away": "wake-forest",
+      "awayRank": 7,
+      "home": "miami",
+      "homeRank": 6,
+      "when": "2026-12-05T17:00:00.000Z",
+      "spread": "Miami -3.5",
+      "ou": 56.5,
+      "network": "ABC",
+      "rivalry": false,
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "period": null,
+      "clock": null,
+      "stakesScore": 11.95,
+      "blurb": "No. 7 Wake Forest visits No. 6 Miami in the ACC's defining matchup, with the Hurricanes favored by 3.5 and ESPN giving them a 58.4% edge. One spot separates these two in the rankings, and the winner controls the league race.",
       "blurbSource": "llm"
     },
     {
@@ -19833,10 +19859,10 @@
       "away": "jacksonville-state",
       "awayRank": null,
       "home": "liberty",
-      "homeRank": 22,
+      "homeRank": null,
       "when": "2026-12-04T23:00:00.000Z",
       "spread": "Liberty -13.5",
-      "ou": 51.5,
+      "ou": 50.5,
       "network": "CBSSN",
       "rivalry": false,
       "status": "scheduled",
@@ -19844,43 +19870,37 @@
       "homeScore": null,
       "period": null,
       "clock": null,
-      "stakesScore": 3.38,
-      "blurb": "No. 22 Liberty hosts Jacksonville State as a 13.5-point favorite with an 81% win probability per ESPN. The Flames are the clear side here, but a ranked team with a 51.5 total has little margin for a sleepy start.",
+      "stakesScore": 0,
+      "blurb": "Liberty hosts Jacksonville State as a 13.5-point favorite with an 81.3% win probability from ESPN's model. The 50.5 total suggests the Flames should have room to cover if the offense shows up.",
       "blurbSource": "llm"
     },
     {
-      "id": "2026-wk14-san-diego-state-boise-state",
-      "cfbdId": 401869542,
-      "away": "san-diego-state",
+      "id": "2026-wk14-louisiana-tech-georgia-southern",
+      "cfbdId": 401869546,
+      "away": "louisiana-tech",
       "awayRank": null,
-      "home": "boise-state",
-      "homeRank": 23,
-      "when": "2026-12-05T01:00:00.000Z",
-      "spread": "Boise State -16.5",
-      "ou": 57.5,
-      "network": "CBS",
+      "home": "georgia-southern",
+      "homeRank": null,
+      "when": "2026-12-05T00:00:00.000Z",
+      "spread": "Georgia Southern -2.5",
+      "ou": 52.5,
+      "network": "ESPN",
       "rivalry": false,
       "status": "scheduled",
       "awayScore": null,
       "homeScore": null,
       "period": null,
       "clock": null,
-      "stakesScore": 1.06,
-      "blurb": "No. 23 Boise State is a 16.5-point home favorite over San Diego State, with ESPN pegging the Broncos at 90.9%. Anything less than a comfortable win would be a problem for a team trying to protect its spot.",
+      "stakesScore": 0,
+      "blurb": "Georgia Southern is a 2.5-point home favorite over Louisiana Tech, though ESPN's model likes the Eagles a bit more at 65.3%. A 52.5 total hints at a tight, back-and-forth afternoon.",
       "blurbSource": "llm"
     }
   ],
   "predictions": [
     {
       "teamId": "ucla",
-      "score": 13.68,
-      "blurb": "UCLA slid from No. 9 to No. 15 and the advanced numbers aren't buying the Bruins back in — 20th in SP+ and just 33rd in FPI. A Big Ten home date with Indiana is the kind of game that either resets the narrative or ends it.",
-      "blurbSource": "llm"
-    },
-    {
-      "teamId": "washington",
-      "score": 12.95,
-      "blurb": "Washington climbed from No. 24 to No. 19, though the metrics remain lukewarm with the Huskies 34th in SP+ and 36th in FPI.",
+      "score": 12.38,
+      "blurb": "UCLA slid from No. 9 to No. 14, and the advanced numbers are split on the Bruins -- 20th in SP+ but just 33rd in FPI.",
       "blurbSource": "llm"
     },
     {
@@ -19890,44 +19910,62 @@
       "blurbSource": "llm"
     },
     {
-      "teamId": "houston",
-      "score": 11.23,
-      "blurb": "Houston nudged up to No. 16 from No. 18, well ahead of where the computers have the Cougars at 27th in SP+ and 26th in FPI.",
+      "teamId": "oklahoma",
+      "score": 10.68,
+      "blurb": "Oklahoma nudged up from 17th to 15th, with FPI (19) rating the Sooners well ahead of SP+ (34).",
+      "blurbSource": "llm"
+    },
+    {
+      "teamId": "usc",
+      "score": 9.95,
+      "blurb": "USC climbed three spots to No. 12, and the metrics back it up: 19th in SP+, 17th in FPI.",
       "blurbSource": "llm"
     },
     {
       "teamId": "oregon",
-      "score": 10.13,
-      "blurb": "Oregon slid from No. 12 to No. 21, a drop the metrics don't endorse: 16th in SP+ and 11th in FPI.",
+      "score": 9.32,
+      "blurb": "Oregon dropped from 12th to 17th despite being the best-rated team of this group by the models, sitting 16th in SP+ and 11th in FPI.",
       "blurbSource": "llm"
     }
   ],
   "rankedNextGames": [],
   "fieldStorylines": [
     {
-      "id": "conf-race-big-ten",
-      "type": "conf-race-gap",
-      "conf": "Big Ten",
-      "leaderId": "indiana",
-      "leaderRank": 10,
-      "chaserId": "iowa",
-      "chaserRank": 11,
-      "gap": 1,
-      "score": 9,
-      "blurb": "The Big Ten's auto bid is as tight as it gets: No. 10 Indiana leads with No. 11 Iowa one spot behind, so any Hoosiers stumble flips the league's representative.",
-      "blurbSource": "llm"
-    },
-    {
       "id": "conf-race-acc",
       "type": "conf-race-gap",
       "conf": "ACC",
       "leaderId": "miami",
-      "leaderRank": 4,
+      "leaderRank": 6,
       "chaserId": "wake-forest",
       "chaserRank": 7,
-      "gap": 3,
-      "score": 7,
-      "blurb": "No. 4 Miami holds the ACC's automatic bid with No. 7 Wake Forest three spots back — and the two settle it head-to-head this week.",
+      "gap": 1,
+      "score": 9,
+      "blurb": "The ACC's automatic bid is as tight as it gets: No. 6 Miami leads, but No. 7 Wake Forest is one spot behind and the two meet head-to-head.",
+      "blurbSource": "llm"
+    },
+    {
+      "id": "conf-race-big-ten",
+      "type": "conf-race-gap",
+      "conf": "Big Ten",
+      "leaderId": "iowa",
+      "leaderRank": 10,
+      "chaserId": "indiana",
+      "chaserRank": 11,
+      "gap": 1,
+      "score": 9,
+      "blurb": "Just one spot separates the Big Ten's top two, with No. 10 Iowa holding the lead and No. 11 Indiana right on its heels.",
+      "blurbSource": "llm"
+    },
+    {
+      "id": "matchup-2026-wk14-texas-georgia",
+      "type": "bye-line-matchup",
+      "gameId": "2026-wk14-texas-georgia",
+      "awayId": "texas",
+      "awayRank": 3,
+      "homeId": "georgia",
+      "homeRank": 1,
+      "score": 9,
+      "blurb": "No. 3 Texas at No. 1 Georgia is a bye-line showdown -- both teams are in the same contention band, and the loser slides in the field picture.",
       "blurbSource": "llm"
     },
     {
@@ -19937,23 +19975,10 @@
       "leaderId": "georgia",
       "leaderRank": 1,
       "chaserId": "texas",
-      "chaserRank": 5,
-      "gap": 4,
-      "score": 6,
-      "blurb": "No. 1 Georgia sits four spots clear of No. 5 Texas atop the SEC, a cushion the Bulldogs can erase any doubt about with a win in their head-to-head.",
-      "blurbSource": "llm"
-    },
-    {
-      "id": "conf-race-big-12",
-      "type": "conf-race-gap",
-      "conf": "Big 12",
-      "leaderId": "utah",
-      "leaderRank": 2,
-      "chaserId": "texas-tech",
-      "chaserRank": 8,
-      "gap": 6,
-      "score": 4,
-      "blurb": "No. 2 Utah has the Big 12's widest lead, six spots up on No. 8 Texas Tech, but the chaser gets a direct shot at the leader this week.",
+      "chaserRank": 3,
+      "gap": 2,
+      "score": 8,
+      "blurb": "No. 1 Georgia leads the SEC race with No. 3 Texas two spots back, and they settle it on the field this week.",
       "blurbSource": "llm"
     }
   ]
