@@ -1,21 +1,9 @@
 {
  "promptKey": "769284c8174095f6",
  "items": {
-  "games:2026-wk14-texas-tech-utah": {
-   "hash": "97ab7a646fe632ac",
-   "blurb": "No. 9 Texas Tech at No. 2 Utah is the closest matchup on the board -- Utah is laying just 2.5 and ESPN has it at a near-coin-flip 53.8%. The 61.5 total points to plenty of scoring, and the loser's résumé takes a real hit."
-  },
   "games:2026-wk14-ucla-indiana": {
    "hash": "a61d717d718f3068",
    "blurb": "No. 11 Indiana is a 14-point home favorite over No. 14 UCLA, and ESPN's model is even less kind to the Bruins at 83.4%. UCLA needs a statement here; a low 38.5 total suggests points will be hard to come by."
-  },
-  "games:2026-wk14-wake-forest-miami": {
-   "hash": "295e2d566015054e",
-   "blurb": "The ACC's top two meet in Coral Gables, with No. 6 Miami favored by just a field goal over No. 7 Wake Forest and a 56.5 total hinting at a shootout. ESPN has it at 58.4% Miami — in other words, a coin flip with real stakes."
-  },
-  "games:2026-wk14-louisiana-tech-georgia-southern": {
-   "hash": "a9de503439357efd",
-   "blurb": "Georgia Southern lays three at home against Louisiana Tech with the total set at 51.5, and ESPN pegs the Eagles at a 65.3% chance. Expect tempo and plenty of possessions."
   },
   "predictions:ucla": {
    "hash": "cfdbc4197a38ac5e",
@@ -36,10 +24,6 @@
   "predictions:oregon": {
    "hash": "3af23c4aaf6c34e3",
    "blurb": "Oregon dropped from 12th to 17th despite being the best-rated team of this group by the models, sitting 16th in SP+ and 11th in FPI."
-  },
-  "fieldStorylines:conf-race-acc": {
-   "hash": "a62cb95dee6cafa2",
-   "blurb": "The ACC's automatic bid is a one-spot argument: No. 6 Miami leads, No. 7 Wake Forest is right on its heels, and they happen to play each other."
   },
   "fieldStorylines:conf-race-big-ten": {
    "hash": "a2005b2bd2978e3b",
@@ -62,20 +46,36 @@
    "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help."
   },
   "games:2026-wk14-texas-georgia": {
-   "hash": "f1b15b162e90f9e2",
-   "blurb": "No. 3 Texas heads to No. 1 Georgia as a 8.5-point underdog, with ESPN's model giving the Bulldogs a 66.5% shot in a game whose total sits at just 43.5. A low-scoring, high-stakes meeting of the SEC's top two teams, with seeding implications on every snap."
+   "hash": "a875338f27537e8b",
+   "blurb": "No. 1 Georgia hosts No. 3 Texas as a 7.5-point favorite, with ESPN's model giving the Bulldogs a 66.5% edge and a 43.5-point total hinting at a grind. The SEC's automatic playoff bid is the prize, and the loser has to sweat the seeding math."
+  },
+  "games:2026-wk14-texas-tech-utah": {
+   "hash": "4ed894cb7e1c8252",
+   "blurb": "No. 9 Texas Tech at No. 2 Utah is the closest thing to a coin flip on the board: Utah is favored by just 1.5 with a 53.8% win probability, and the 62.5 total suggests points will be there for both sides. Utah's spot near the top of the field is on the line in a game that could go either way."
+  },
+  "games:2026-wk14-wake-forest-miami": {
+   "hash": "fddb0ff55b0586fd",
+   "blurb": "No. 7 Wake Forest visits No. 6 Miami with the Hurricanes laying 3 and holding a 58.4% win probability in ESPN's model. These two are separated by one spot in the rankings, so the winner takes control of the ACC's automatic bid."
   },
   "games:2026-wk14-jacksonville-state-liberty": {
-   "hash": "8142bb8e2b484be3",
-   "blurb": "Liberty hosts Jacksonville State as a 13.5-point favorite with the total up at 51.5, and ESPN pegs the Flames at better than an 81% chance to win. Jacksonville State will need to keep pace in a game that projects to have points available."
+   "hash": "68b2c33a42daecd1",
+   "blurb": "Liberty is an 11.5-point home favorite over Jacksonville State with an 81.3% win probability, and the 50.5 total points to a middling-scoring night. The Flames should control this one if the number holds."
+  },
+  "games:2026-wk14-louisiana-tech-georgia-southern": {
+   "hash": "1a79ccac95113b8c",
+   "blurb": "Georgia Southern is a 3.5-point home favorite over Louisiana Tech, with ESPN giving the Eagles a 65.3% shot. The 50.5 total frames it as a tight, manageable-scoring affair."
+  },
+  "fieldStorylines:conf-race-acc": {
+   "hash": "163a71a67d88f97e",
+   "blurb": "The ACC's automatic bid is down to one rung on the ladder: No. 6 Miami leads, No. 7 Wake Forest is right behind, and they settle it head-to-head."
   },
   "fieldStorylines:matchup-2026-wk14-texas-georgia": {
-   "hash": "a63b7a19efb481dd",
-   "blurb": "Texas at Georgia is a straight collision between two teams in the same bye-line band -- No. 1 vs. No. 3, with the loser sliding back in the field picture. Nothing about a first-round bye is settled until this one is."
+   "hash": "f8aadb664864eb2d",
+   "blurb": "Texas at Georgia is a bye-line collision — No. 1 against No. 3, with the loser sliding down the field picture and out of the easy path."
   },
   "fieldStorylines:conf-race-sec": {
-   "hash": "234c8ab4192edc30",
-   "blurb": "The SEC's automatic bid race is down to Georgia and Texas, separated by just two spots in the field. With the two of them meeting head-to-head, the gap could close -- or vanish -- in a single afternoon."
+   "hash": "44ea8539f84ba6d6",
+   "blurb": "Georgia holds the SEC's automatic bid at No. 1 with Texas two spots back at No. 3 — a gap this small means the head-to-head meeting decides it outright."
   }
  }
 }
