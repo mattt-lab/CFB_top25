@@ -1,14 +1,6 @@
 {
  "promptKey": "769284c8174095f6",
  "items": {
-  "games:2026-wk14-ucla-indiana": {
-   "hash": "a61d717d718f3068",
-   "blurb": "No. 11 Indiana is a 14-point home favorite over No. 14 UCLA, and ESPN's model is even less kind to the Bruins at 83.4%. UCLA needs a statement here; a low 38.5 total suggests points will be hard to come by."
-  },
-  "predictions:ucla": {
-   "hash": "cfdbc4197a38ac5e",
-   "blurb": "UCLA slid from No. 9 to No. 14 in the Big Ten pecking order, and the metrics don't love the Bruins either — 20th in SP+ and all the way down at 33rd in FPI."
-  },
   "predictions:alabama": {
    "hash": "b874854fa30c170a",
    "blurb": "Alabama tumbled seven spots to No. 13, but the models still see a top-10 team — ninth in SP+ and sixth in FPI."
@@ -25,10 +17,6 @@
    "hash": "3af23c4aaf6c34e3",
    "blurb": "Oregon dropped from 12th to 17th despite being the best-rated team of this group by the models, sitting 16th in SP+ and 11th in FPI."
   },
-  "fieldStorylines:conf-race-big-ten": {
-   "hash": "a2005b2bd2978e3b",
-   "blurb": "No. 10 Iowa holds the Big Ten's auto bid by a single spot over No. 11 Indiana — the thinnest possible margin with the season winding down."
-  },
   "bubbleNotes:oklahoma": {
    "hash": "feed278bcbc0ca58",
    "blurb": "Oklahoma is trending the right way, moving up two spots to the 15 seed, but it's still three spots out of the field."
@@ -37,45 +25,57 @@
    "hash": "2e0c11772d7c6835",
    "blurb": "Alabama tumbled seven spots to the 13 seed and now sits just one spot outside the field -- close enough to get back in, but falling fast."
   },
-  "bubbleNotes:ucla": {
-   "hash": "23ae3132be64f33f",
-   "blurb": "UCLA sits at the 14 seed, two spots outside the field and trending the wrong way after a five-spot drop. Next up: No. 11 Indiana, which is either the fix or the finish."
-  },
   "bubbleNotes:arizona": {
    "hash": "5a5c81630e51eb5b",
    "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help."
   },
   "games:2026-wk14-texas-georgia": {
-   "hash": "a875338f27537e8b",
-   "blurb": "No. 1 Georgia hosts No. 3 Texas as a 7.5-point favorite, with ESPN's model giving the Bulldogs a 66.5% edge and a 43.5-point total hinting at a grind. The SEC's automatic playoff bid is the prize, and the loser has to sweat the seeding math."
+   "hash": "96c4b4358598d451",
+   "blurb": "No. 1 Georgia hosts No. 3 Texas as a 7.5-point favorite in an SEC title fight with a first-round bye in the balance, and ESPN's model likes the Bulldogs at 67%. A total of 44.5 says both sides expect this to be decided in the trenches, not in a shootout."
   },
   "games:2026-wk14-texas-tech-utah": {
-   "hash": "4ed894cb7e1c8252",
-   "blurb": "No. 9 Texas Tech at No. 2 Utah is the closest thing to a coin flip on the board: Utah is favored by just 1.5 with a 53.8% win probability, and the 62.5 total suggests points will be there for both sides. Utah's spot near the top of the field is on the line in a game that could go either way."
+   "hash": "6d6902e7ae23a082",
+   "blurb": "Utah came all the way back from down 33-14 late in the third to stun Texas Tech 34-33 on Devon Dampier's 5-yard touchdown pass to Wayshawn Parker with three seconds left, capping his fourth TD throw of the night. The Utah defense forced four straight three-and-outs to set up the winning 13-play, 69-yard drive, and the undefeated Utes (13-0) head to the CFP as Big 12 champs after a game the 1.5-point line never hinted at."
+  },
+  "games:2026-wk14-ucla-indiana": {
+   "hash": "366212e3edbe802d",
+   "blurb": "No. 11 Indiana is a 14-point home favorite over No. 14 UCLA, with ESPN giving the Hoosiers an 83% shot. The 39.5 total points to a low-scoring night, and the Bruins need a signature result far more than Indiana does."
   },
   "games:2026-wk14-wake-forest-miami": {
-   "hash": "fddb0ff55b0586fd",
-   "blurb": "No. 7 Wake Forest visits No. 6 Miami with the Hurricanes laying 3 and holding a 58.4% win probability in ESPN's model. These two are separated by one spot in the rankings, so the winner takes control of the ACC's automatic bid."
+   "hash": "9dab3f0b68c16c36",
+   "blurb": "Wake Forest rallied past Miami 34-31 to take the ACC title and a playoff berth, with MVP Gio Lopez throwing for 206 yards and two scores and running for 82 more and a touchdown. The swing came with six minutes left at 31-31, when Miami's fake field goal from the 18 was sniffed out and stuffed; Connor Calvert then drilled a season-long 45-yarder with 1:49 to go for the Demon Deacons' 10th straight win."
   },
   "games:2026-wk14-jacksonville-state-liberty": {
-   "hash": "68b2c33a42daecd1",
-   "blurb": "Liberty is an 11.5-point home favorite over Jacksonville State with an 81.3% win probability, and the 50.5 total points to a middling-scoring night. The Flames should control this one if the number holds."
+   "hash": "1b6bb5117ed1d15a",
+   "blurb": "Jacksonville State erased a 17-3 hole with 17 unanswered points, getting touchdown runs from Justus Savage and Caden Creel before Garrison Rippa's 37-yard field goal finished off a 20-17 upset of 13.5-point favorite Liberty. Kam Davis scored both Flames touchdowns, but Liberty didn't put up a point after the third quarter."
   },
   "games:2026-wk14-louisiana-tech-georgia-southern": {
-   "hash": "1a79ccac95113b8c",
-   "blurb": "Georgia Southern is a 3.5-point home favorite over Louisiana Tech, with ESPN giving the Eagles a 65.3% shot. The 50.5 total frames it as a tight, manageable-scoring affair."
+   "hash": "a291f8b8b7d0814d",
+   "blurb": "Georgia Southern rolled to the Sun Belt title with a 41-17 win over Louisiana Tech, their second meeting in six days, behind Max Johnson's 309 passing yards and two touchdowns and Alex Taylor's 91 yards and two scores. A 14-0 burst late in the third — Tyrese Woodgett's 65-yard run and MJ Stroud's 47-yard pick-six — blew it open and pushed the Eagles' win streak to seven."
+  },
+  "predictions:ucla": {
+   "hash": "bee7962a6a6b8fe4",
+   "blurb": "UCLA slid five spots to No. 14, and the models are split on how real the Bruins are: SP+ has them 20th while FPI is down at 33rd. That gap is the whole case for and against their Big Ten résumé."
   },
   "fieldStorylines:conf-race-acc": {
-   "hash": "163a71a67d88f97e",
-   "blurb": "The ACC's automatic bid is down to one rung on the ladder: No. 6 Miami leads, No. 7 Wake Forest is right behind, and they settle it head-to-head."
+   "hash": "12a05e7ed1735ea7",
+   "blurb": "The ACC's automatic bid comes down to one rung: No. 6 Miami ahead of No. 7 Wake Forest. A single spot separates the league's leader from the team right on its heels."
+  },
+  "fieldStorylines:conf-race-big-ten": {
+   "hash": "77531c117c3365a6",
+   "blurb": "Iowa at No. 10 holds the Big Ten's auto bid by exactly one spot over No. 11 Indiana. There's no margin here — any stumble flips the league's representative."
   },
   "fieldStorylines:matchup-2026-wk14-texas-georgia": {
-   "hash": "f8aadb664864eb2d",
-   "blurb": "Texas at Georgia is a bye-line collision — No. 1 against No. 3, with the loser sliding down the field picture and out of the easy path."
+   "hash": "1db87822410a5793",
+   "blurb": "No. 3 Texas at No. 1 Georgia is a collision of two teams in the same bye-line band, so the loser takes a real hit in the field picture. Win and you're protected near the top; lose and the seeding math gets uncomfortable."
   },
   "fieldStorylines:conf-race-sec": {
-   "hash": "44ea8539f84ba6d6",
-   "blurb": "Georgia holds the SEC's automatic bid at No. 1 with Texas two spots back at No. 3 — a gap this small means the head-to-head meeting decides it outright."
+   "hash": "f18065f9a1f771f2",
+   "blurb": "Georgia sits at No. 1 with Texas two spots back at No. 3 for the SEC's automatic bid. Two rungs is close enough that the head-to-head settles it."
+  },
+  "bubbleNotes:ucla": {
+   "hash": "1dee3afd6fb345d2",
+   "blurb": "UCLA is the No. 14 seed, two spots outside the field and trending the wrong way after a five-spot drop. Next up is a date with No. 11 Indiana — exactly the kind of game that either fixes the résumé or ends the conversation."
   }
  }
 }
