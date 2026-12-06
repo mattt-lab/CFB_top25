@@ -1,9 +1,9 @@
 {
   "meta": {
     "season": 2026,
-    "currentWeek": 14,
+    "currentWeek": 15,
     "currentPrimarySource": "cfp",
-    "lastUpdated": "2026-12-06T15:28:42.828Z",
+    "lastUpdated": "2026-12-06T21:10:49.484Z",
     "weeksAvailable": [
       1,
       2,
@@ -18,7 +18,8 @@
       11,
       12,
       13,
-      14
+      14,
+      15
     ]
   },
   "rankingsByWeek": {
@@ -1342,6 +1343,117 @@
         "wisconsin"
       ],
       "primarySource": "cfp"
+    },
+    "15": {
+      "ap": [
+        "georgia",
+        "utah",
+        "notre-dame",
+        "wake-forest",
+        "texas",
+        "miami",
+        "tennessee",
+        "indiana",
+        "texas-tech",
+        "byu",
+        "iowa",
+        "usc",
+        "alabama",
+        "arizona",
+        "ucla",
+        "houston",
+        "oklahoma",
+        "florida",
+        "washington",
+        "oregon",
+        "boise-state",
+        "ohio-state",
+        "auburn",
+        "ole-miss",
+        "new-mexico"
+      ],
+      "coaches": [
+        "georgia",
+        "utah",
+        "notre-dame",
+        "wake-forest",
+        "tennessee",
+        "miami",
+        "indiana",
+        "texas",
+        "texas-tech",
+        "byu",
+        "iowa",
+        "usc",
+        "alabama",
+        "ucla",
+        "arizona",
+        "houston",
+        "ole-miss",
+        "oklahoma",
+        "florida",
+        "oregon",
+        "washington",
+        "ohio-state",
+        "boise-state",
+        "kentucky",
+        "auburn"
+      ],
+      "cfp": [
+        "georgia",
+        "utah",
+        "notre-dame",
+        "wake-forest",
+        "texas",
+        "tennessee",
+        "miami",
+        "byu",
+        "indiana",
+        "texas-tech",
+        "iowa",
+        "usc",
+        "alabama",
+        "oklahoma",
+        "ucla",
+        "arizona",
+        "oregon",
+        "houston",
+        "florida",
+        "ohio-state",
+        "ole-miss",
+        "washington",
+        "auburn",
+        "kentucky",
+        "wisconsin"
+      ],
+      "primary": [
+        "georgia",
+        "utah",
+        "notre-dame",
+        "wake-forest",
+        "texas",
+        "tennessee",
+        "miami",
+        "byu",
+        "indiana",
+        "texas-tech",
+        "iowa",
+        "usc",
+        "alabama",
+        "oklahoma",
+        "ucla",
+        "arizona",
+        "oregon",
+        "houston",
+        "florida",
+        "ohio-state",
+        "ole-miss",
+        "washington",
+        "auburn",
+        "kentucky",
+        "wisconsin"
+      ],
+      "primarySource": "cfp"
     }
   },
   "teams": {
@@ -1368,7 +1480,8 @@
         21,
         16,
         25,
-        20
+        20,
+        22
       ],
       "coaches": [
         1,
@@ -1384,7 +1497,8 @@
         20,
         17,
         null,
-        20
+        20,
+        22
       ],
       "cfp": [
         null,
@@ -1400,6 +1514,7 @@
         20,
         14,
         21,
+        20,
         20
       ],
       "games": [
@@ -1586,7 +1701,8 @@
         18,
         14,
         14,
-        21
+        21,
+        20
       ],
       "coaches": [
         2,
@@ -1602,7 +1718,8 @@
         19,
         14,
         14,
-        21
+        21,
+        20
       ],
       "cfp": [
         null,
@@ -1618,6 +1735,7 @@
         16,
         13,
         12,
+        17,
         17
       ],
       "games": [
@@ -1804,6 +1922,7 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "coaches": [
@@ -1820,6 +1939,7 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "cfp": [
@@ -1833,6 +1953,7 @@
         null,
         null,
         2,
+        1,
         1,
         1,
         1,
@@ -2009,20 +2130,7 @@
           "homeScore": 34
         }
       ],
-      "nextGame": {
-        "opponent": "Texas",
-        "opponentId": "texas",
-        "opponentRank": 3,
-        "homeAway": "home",
-        "when": "2026-12-05T21:00:00.000Z",
-        "network": "ABC",
-        "cfbdId": 401869545,
-        "status": "final",
-        "awayScore": 17,
-        "homeScore": 34,
-        "blurb": "Georgia closed the SEC title game era with a 34-17 win over Texas, breaking it open behind Sacovie White-Helton's 56-yard punt return score and a pair of second-quarter touchdowns from Gunner Stockton. Arch Manning's 20-yard run and a 20-yard strike to Ryan Wingo cut a 21-point hole to seven, but Peyton Woodring's 29-yard field goal and Dwight Phillips Jr.'s 9-yard run slammed the door, with Texas losing the turnover battle 2-1.",
-        "blurbSource": "llm"
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "notre-dame": {
@@ -2048,6 +2156,7 @@
         3,
         3,
         3,
+        3,
         3
       ],
       "coaches": [
@@ -2061,6 +2170,7 @@
         8,
         6,
         6,
+        3,
         3,
         3,
         3,
@@ -2080,7 +2190,8 @@
         5,
         6,
         4,
-        4
+        4,
+        3
       ],
       "games": [
         {
@@ -2266,6 +2377,7 @@
         8,
         8,
         5,
+        5,
         5
       ],
       "coaches": [
@@ -2282,7 +2394,8 @@
         8,
         8,
         6,
-        5
+        5,
+        8
       ],
       "cfp": [
         null,
@@ -2298,7 +2411,8 @@
         6,
         5,
         3,
-        3
+        3,
+        5
       ],
       "games": [
         {
@@ -2471,20 +2585,7 @@
           "homeScore": 34
         }
       ],
-      "nextGame": {
-        "opponent": "Georgia",
-        "opponentId": "georgia",
-        "opponentRank": 1,
-        "homeAway": "away",
-        "when": "2026-12-05T21:00:00.000Z",
-        "network": "ABC",
-        "cfbdId": 401869545,
-        "status": "final",
-        "awayScore": 17,
-        "homeScore": 34,
-        "blurb": "Georgia closed the SEC title game era with a 34-17 win over Texas, breaking it open behind Sacovie White-Helton's 56-yard punt return score and a pair of second-quarter touchdowns from Gunner Stockton. Arch Manning's 20-yard run and a 20-yard strike to Ryan Wingo cut a 21-point hole to seven, but Peyton Woodring's 29-yard field goal and Dwight Phillips Jr.'s 9-yard run slammed the door, with Texas losing the turnover battle 2-1.",
-        "blurbSource": "llm"
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "indiana": {
@@ -2510,7 +2611,8 @@
         6,
         6,
         12,
-        10
+        10,
+        8
       ],
       "coaches": [
         6,
@@ -2526,7 +2628,8 @@
         5,
         5,
         12,
-        9
+        9,
+        7
       ],
       "cfp": [
         null,
@@ -2542,7 +2645,8 @@
         9,
         8,
         14,
-        11
+        11,
+        9
       ],
       "games": [
         {
@@ -2715,20 +2819,7 @@
           "homeScore": 31
         }
       ],
-      "nextGame": {
-        "opponent": "UCLA",
-        "opponentId": "ucla",
-        "opponentRank": 14,
-        "homeAway": "home",
-        "when": "2026-12-06T01:00:00.000Z",
-        "network": "Fox",
-        "cfbdId": 401869534,
-        "status": "final",
-        "awayScore": 21,
-        "homeScore": 31,
-        "blurb": "Indiana won its second straight Big Ten title and a third consecutive playoff berth, grinding out a 31-21 win over UCLA in Indianapolis. Lee Beebe Jr. punched in a 1-yard score, Isaiah Jones took a fumble back 27 yards, and Josh Hoover's two touchdown passes -- capped by a 43-yarder to Tyler Morris -- answered every UCLA push, including Sammy Omosigho's 57-yard fumble return that opened the scoring. Curt Cignetti's 38th win in three seasons leaves the Hoosiers making their case to host a first-round game.",
-        "blurbSource": "llm"
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "miami": {
@@ -2754,7 +2845,8 @@
         5,
         5,
         4,
-        4
+        4,
+        6
       ],
       "coaches": [
         7,
@@ -2770,7 +2862,8 @@
         6,
         6,
         4,
-        4
+        4,
+        6
       ],
       "cfp": [
         null,
@@ -2786,7 +2879,8 @@
         7,
         7,
         7,
-        6
+        6,
+        7
       ],
       "games": [
         {
@@ -2959,20 +3053,7 @@
           "homeScore": 31
         }
       ],
-      "nextGame": {
-        "opponent": "Wake Forest",
-        "opponentId": "wake-forest",
-        "opponentRank": 7,
-        "homeAway": "home",
-        "when": "2026-12-05T17:00:00.000Z",
-        "network": "ABC",
-        "cfbdId": 401858318,
-        "status": "final",
-        "awayScore": 34,
-        "homeScore": 31,
-        "blurb": "Wake Forest rallied past Miami 34-31 in Charlotte to claim the ACC title and a playoff spot, with Gio Lopez throwing for 206 yards and two scores and running for 82 more plus a touchdown to take MVP honors. The turning point came with six minutes left and the game tied, when Mario Cristobal waved off a 35-yard field goal and the Deacons sniffed out the fake, stuffing kicker Jake Weinberg for a loss. Connor Calvert's 45-yarder with 1:49 to play -- his longest of the season -- finished a 10th straight win for a team picked 13th in the league in August.",
-        "blurbSource": "llm"
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "texas-a-m": {
@@ -2998,6 +3079,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -3014,9 +3096,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -3216,6 +3300,7 @@
         19,
         25,
         23,
+        24,
         24
       ],
       "coaches": [
@@ -3232,6 +3317,7 @@
         17,
         16,
         19,
+        17,
         17
       ],
       "cfp": [
@@ -3248,6 +3334,7 @@
         19,
         25,
         22,
+        21,
         21
       ],
       "games": [
@@ -3434,6 +3521,7 @@
         null,
         null,
         19,
+        17,
         17
       ],
       "coaches": [
@@ -3450,6 +3538,7 @@
         null,
         null,
         22,
+        18,
         18
       ],
       "cfp": [
@@ -3466,7 +3555,8 @@
         null,
         22,
         17,
-        15
+        15,
+        14
       ],
       "games": [
         {
@@ -3628,12 +3718,12 @@
       ],
       "nextGame": null,
       "bubbleNote": {
-        "seed": 15,
-        "spotsFromField": 3,
-        "movedUp": 2,
-        "trendScore": 4.6,
+        "seed": 14,
+        "spotsFromField": 2,
+        "movedUp": 1,
+        "trendScore": 4.4,
         "nextOpponentRank": null,
-        "blurb": "Oklahoma is trending the right way, moving up two spots to the 15 seed, but it's still three spots out of the field.",
+        "blurb": "Oklahoma is trending the right way, climbing a spot to the 14 seed, but the Sooners still sit two spots outside the field.",
         "blurbSource": "llm"
       }
     },
@@ -3660,6 +3750,7 @@
         24,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -3676,6 +3767,7 @@
         22,
         23,
         null,
+        null,
         null
       ],
       "cfp": [
@@ -3690,6 +3782,7 @@
         null,
         14,
         21,
+        null,
         null,
         null,
         null
@@ -3878,7 +3971,8 @@
         10,
         11,
         9,
-        8
+        8,
+        9
       ],
       "coaches": [
         12,
@@ -3894,7 +3988,8 @@
         10,
         11,
         9,
-        8
+        8,
+        9
       ],
       "cfp": [
         null,
@@ -3910,7 +4005,8 @@
         12,
         12,
         11,
-        9
+        9,
+        10
       ],
       "games": [
         {
@@ -4083,20 +4179,7 @@
           "homeScore": 34
         }
       ],
-      "nextGame": {
-        "opponent": "Utah",
-        "opponentId": "utah",
-        "opponentRank": 2,
-        "homeAway": "away",
-        "when": "2026-12-05T01:00:00.000Z",
-        "network": "ABC",
-        "cfbdId": 401869533,
-        "status": "final",
-        "awayScore": 33,
-        "homeScore": 34,
-        "blurb": "Utah came all the way back from down 33-14 late in the third to stun Texas Tech 34-33 on Devon Dampier's 5-yard touchdown pass to Wayshawn Parker with three seconds left, capping his fourth TD throw of the night. The Utah defense forced four straight three-and-outs to set up the winning 13-play, 69-yard drive, and the undefeated Utes (13-0) head to the CFP as Big 12 champs after a game the 1.5-point line never hinted at.",
-        "blurbSource": "llm"
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "alabama": {
@@ -4122,6 +4205,7 @@
         7,
         7,
         6,
+        13,
         13
       ],
       "coaches": [
@@ -4138,6 +4222,7 @@
         7,
         7,
         5,
+        13,
         13
       ],
       "cfp": [
@@ -4154,6 +4239,7 @@
         3,
         3,
         6,
+        13,
         13
       ],
       "games": [
@@ -4318,10 +4404,10 @@
       "bubbleNote": {
         "seed": 13,
         "spotsFromField": 1,
-        "movedUp": -7,
-        "trendScore": 5.6,
+        "movedUp": 0,
+        "trendScore": 2.1,
         "nextOpponentRank": null,
-        "blurb": "Alabama tumbled seven spots to the 13 seed and now sits just one spot outside the field -- close enough to get back in, but falling fast.",
+        "blurb": "Alabama holds steady at the 13 seed, one spot shy of the field -- the closest team on the outside looking in.",
         "blurbSource": "llm"
       }
     },
@@ -4348,6 +4434,7 @@
         15,
         18,
         15,
+        12,
         12
       ],
       "coaches": [
@@ -4364,6 +4451,7 @@
         14,
         19,
         15,
+        12,
         12
       ],
       "cfp": [
@@ -4380,6 +4468,7 @@
         18,
         18,
         15,
+        12,
         12
       ],
       "games": [
@@ -4566,7 +4655,8 @@
         12,
         12,
         11,
-        9
+        9,
+        10
       ],
       "coaches": [
         15,
@@ -4582,6 +4672,7 @@
         12,
         12,
         11,
+        10,
         10
       ],
       "cfp": [
@@ -4598,6 +4689,7 @@
         10,
         10,
         10,
+        8,
         8
       ],
       "games": [
@@ -4784,6 +4876,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -4800,9 +4893,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -5002,6 +5097,7 @@
         null,
         null,
         null,
+        19,
         19
       ],
       "coaches": [
@@ -5018,7 +5114,8 @@
         null,
         null,
         null,
-        22
+        22,
+        21
       ],
       "cfp": [
         null,
@@ -5034,6 +5131,7 @@
         null,
         null,
         24,
+        22,
         22
       ],
       "games": [
@@ -5220,6 +5318,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -5236,9 +5335,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -5438,6 +5539,7 @@
         25,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -5454,9 +5556,11 @@
         23,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -5656,7 +5760,8 @@
         9,
         9,
         7,
-        6
+        6,
+        7
       ],
       "coaches": [
         18,
@@ -5672,7 +5777,8 @@
         9,
         9,
         7,
-        6
+        6,
+        5
       ],
       "cfp": [
         null,
@@ -5688,7 +5794,8 @@
         8,
         9,
         5,
-        5
+        5,
+        6
       ],
       "games": [
         {
@@ -5874,6 +5981,7 @@
         2,
         2,
         2,
+        2,
         2
       ],
       "coaches": [
@@ -5890,6 +5998,7 @@
         2,
         2,
         2,
+        2,
         2
       ],
       "cfp": [
@@ -5903,6 +6012,7 @@
         null,
         null,
         3,
+        2,
         2,
         2,
         2,
@@ -6079,20 +6189,7 @@
           "homeScore": 34
         }
       ],
-      "nextGame": {
-        "opponent": "Texas Tech",
-        "opponentId": "texas-tech",
-        "opponentRank": 9,
-        "homeAway": "home",
-        "when": "2026-12-05T01:00:00.000Z",
-        "network": "ABC",
-        "cfbdId": 401869533,
-        "status": "final",
-        "awayScore": 33,
-        "homeScore": 34,
-        "blurb": "Utah came all the way back from down 33-14 late in the third to stun Texas Tech 34-33 on Devon Dampier's 5-yard touchdown pass to Wayshawn Parker with three seconds left, capping his fourth TD throw of the night. The Utah defense forced four straight three-and-outs to set up the winning 13-play, 69-yard drive, and the undefeated Utes (13-0) head to the CFP as Big 12 champs after a game the 1.5-point line never hinted at.",
-        "blurbSource": "llm"
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "iowa": {
@@ -6118,6 +6215,7 @@
         16,
         13,
         13,
+        11,
         11
       ],
       "coaches": [
@@ -6134,6 +6232,7 @@
         15,
         13,
         13,
+        11,
         11
       ],
       "cfp": [
@@ -6150,7 +6249,8 @@
         15,
         15,
         13,
-        10
+        10,
+        11
       ],
       "games": [
         {
@@ -6336,6 +6436,7 @@
         14,
         20,
         17,
+        16,
         16
       ],
       "coaches": [
@@ -6352,6 +6453,7 @@
         16,
         21,
         17,
+        16,
         16
       ],
       "cfp": [
@@ -6367,6 +6469,7 @@
         17,
         14,
         20,
+        18,
         18,
         18
       ],
@@ -6554,6 +6657,7 @@
         null,
         21,
         18,
+        null,
         null
       ],
       "coaches": [
@@ -6570,6 +6674,7 @@
         null,
         22,
         18,
+        null,
         null
       ],
       "cfp": [
@@ -6586,6 +6691,7 @@
         null,
         23,
         19,
+        null,
         null
       ],
       "games": [
@@ -6772,6 +6878,7 @@
         null,
         null,
         24,
+        null,
         null
       ],
       "coaches": [
@@ -6788,6 +6895,7 @@
         null,
         null,
         23,
+        null,
         null
       ],
       "cfp": [
@@ -6804,6 +6912,7 @@
         22,
         null,
         23,
+        null,
         null
       ],
       "games": [
@@ -6990,6 +7099,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -7006,9 +7116,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -7208,6 +7320,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -7224,9 +7337,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -7426,6 +7541,7 @@
         null,
         23,
         20,
+        18,
         18
       ],
       "coaches": [
@@ -7442,6 +7558,7 @@
         null,
         25,
         20,
+        19,
         19
       ],
       "cfp": [
@@ -7458,6 +7575,7 @@
         null,
         24,
         20,
+        19,
         19
       ],
       "games": [
@@ -7644,6 +7762,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -7660,9 +7779,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -7862,6 +7983,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -7872,6 +7994,7 @@
         null,
         null,
         20,
+        null,
         null,
         null,
         null,
@@ -7892,6 +8015,7 @@
         null,
         null,
         25,
+        null,
         null,
         null,
         null
@@ -8080,7 +8204,8 @@
         17,
         15,
         22,
-        23
+        23,
+        21
       ],
       "coaches": [
         null,
@@ -8096,6 +8221,7 @@
         18,
         15,
         21,
+        23,
         23
       ],
       "cfp": [
@@ -8111,6 +8237,7 @@
         25,
         24,
         17,
+        null,
         null,
         null
       ],
@@ -8285,20 +8412,7 @@
           "homeScore": 28
         }
       ],
-      "nextGame": {
-        "opponent": "San Diego State",
-        "opponentId": "san-diego-state",
-        "opponentRank": null,
-        "homeAway": "home",
-        "when": "2026-12-05T01:00:00.000Z",
-        "network": "CBS",
-        "cfbdId": 401869542,
-        "status": "final",
-        "awayScore": 17,
-        "homeScore": 28,
-        "blurb": null,
-        "blurbSource": null
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "ucla": {
@@ -8324,6 +8438,7 @@
         4,
         4,
         10,
+        15,
         15
       ],
       "coaches": [
@@ -8340,6 +8455,7 @@
         4,
         4,
         10,
+        14,
         14
       ],
       "cfp": [
@@ -8356,7 +8472,8 @@
         4,
         4,
         9,
-        14
+        14,
+        15
       ],
       "games": [
         {
@@ -8529,27 +8646,14 @@
           "homeScore": 31
         }
       ],
-      "nextGame": {
-        "opponent": "Indiana",
-        "opponentId": "indiana",
-        "opponentRank": 11,
-        "homeAway": "away",
-        "when": "2026-12-06T01:00:00.000Z",
-        "network": "Fox",
-        "cfbdId": 401869534,
-        "status": "final",
-        "awayScore": 21,
-        "homeScore": 31,
-        "blurb": "Indiana won its second straight Big Ten title and a third consecutive playoff berth, grinding out a 31-21 win over UCLA in Indianapolis. Lee Beebe Jr. punched in a 1-yard score, Isaiah Jones took a fumble back 27 yards, and Josh Hoover's two touchdown passes -- capped by a 43-yarder to Tyler Morris -- answered every UCLA push, including Sammy Omosigho's 57-yard fumble return that opened the scoring. Curt Cignetti's 38th win in three seasons leaves the Hoosiers making their case to host a first-round game.",
-        "blurbSource": "llm"
-      },
+      "nextGame": null,
       "bubbleNote": {
-        "seed": 14,
-        "spotsFromField": 2,
-        "movedUp": -5,
-        "trendScore": 6.4,
-        "nextOpponentRank": 11,
-        "blurb": "UCLA is the 14 seed and two spots outside the field after dropping five places -- the arrow is pointing the wrong way, and the Bruins' most recent test came against No. 11 Indiana.",
+        "seed": 15,
+        "spotsFromField": 3,
+        "movedUp": -1,
+        "trendScore": 4.1,
+        "nextOpponentRank": null,
+        "blurb": "UCLA is sliding at the wrong time, dropping to the 15 seed and now three spots removed from the field.",
         "blurbSource": "llm"
       }
     },
@@ -8576,6 +8680,7 @@
         13,
         17,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -8592,6 +8697,7 @@
         13,
         18,
         25,
+        24,
         24
       ],
       "cfp": [
@@ -8608,6 +8714,7 @@
         11,
         16,
         null,
+        24,
         24
       ],
       "games": [
@@ -8794,6 +8901,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -8810,9 +8918,11 @@
         null,
         24,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -9012,6 +9122,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -9028,9 +9139,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -9230,7 +9343,8 @@
         11,
         10,
         8,
-        7
+        7,
+        4
       ],
       "coaches": [
         null,
@@ -9246,7 +9360,8 @@
         11,
         10,
         8,
-        7
+        7,
+        4
       ],
       "cfp": [
         null,
@@ -9262,7 +9377,8 @@
         13,
         11,
         8,
-        7
+        7,
+        4
       ],
       "games": [
         {
@@ -9435,20 +9551,7 @@
           "homeScore": 31
         }
       ],
-      "nextGame": {
-        "opponent": "Miami",
-        "opponentId": "miami",
-        "opponentRank": 6,
-        "homeAway": "away",
-        "when": "2026-12-05T17:00:00.000Z",
-        "network": "ABC",
-        "cfbdId": 401858318,
-        "status": "final",
-        "awayScore": 34,
-        "homeScore": 31,
-        "blurb": "Wake Forest rallied past Miami 34-31 in Charlotte to claim the ACC title and a playoff spot, with Gio Lopez throwing for 206 yards and two scores and running for 82 more plus a touchdown to take MVP honors. The turning point came with six minutes left and the game tied, when Mario Cristobal waved off a 35-yard field goal and the Deacons sniffed out the fake, stuffing kicker Jake Weinberg for a loss. Connor Calvert's 45-yarder with 1:49 to play -- his longest of the season -- finished a 10th straight win for a team picked 13th in the league in August.",
-        "blurbSource": "llm"
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "northwestern": {
@@ -9474,6 +9577,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -9490,9 +9594,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -9692,6 +9798,7 @@
         22,
         19,
         16,
+        14,
         14
       ],
       "coaches": [
@@ -9708,6 +9815,7 @@
         21,
         20,
         16,
+        15,
         15
       ],
       "cfp": [
@@ -9723,6 +9831,7 @@
         22,
         23,
         19,
+        16,
         16,
         16
       ],
@@ -9918,9 +10027,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
+        null,
         null,
         null,
         null,
@@ -9950,6 +10061,7 @@
         null,
         null,
         null,
+        25,
         25
       ],
       "games": [
@@ -10136,7 +10248,8 @@
         23,
         null,
         null,
-        null
+        null,
+        25
       ],
       "coaches": [
         null,
@@ -10152,9 +10265,11 @@
         25,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -10341,20 +10456,7 @@
           "homeScore": 30
         }
       ],
-      "nextGame": {
-        "opponent": "North Dakota State",
-        "opponentId": "north-dakota-state",
-        "opponentRank": null,
-        "homeAway": "home",
-        "when": "2026-12-05T02:00:00.000Z",
-        "network": "Fox",
-        "cfbdId": 401874049,
-        "status": "final",
-        "awayScore": 27,
-        "homeScore": 30,
-        "blurb": null,
-        "blurbSource": null
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "south-carolina": {
@@ -10380,6 +10482,7 @@
         20,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -10394,6 +10497,7 @@
         null,
         null,
         24,
+        null,
         null,
         null,
         null
@@ -10411,6 +10515,7 @@
         21,
         17,
         21,
+        null,
         null,
         null
       ],
@@ -10598,7 +10703,8 @@
         null,
         22,
         21,
-        22
+        22,
+        null
       ],
       "coaches": [
         null,
@@ -10614,9 +10720,11 @@
         null,
         null,
         24,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -10803,20 +10911,7 @@
           "homeScore": 17
         }
       ],
-      "nextGame": {
-        "opponent": "Jacksonville State",
-        "opponentId": "jacksonville-state",
-        "opponentRank": null,
-        "homeAway": "home",
-        "when": "2026-12-04T23:00:00.000Z",
-        "network": "CBSSN",
-        "cfbdId": 401869535,
-        "status": "final",
-        "awayScore": 20,
-        "homeScore": 17,
-        "blurb": "Jacksonville State erased a 17-3 hole with 17 unanswered points, getting touchdown runs from Justus Savage and Caden Creel before Garrison Rippa's 37-yard field goal finished off a 20-17 upset of 13.5-point favorite Liberty. Kam Davis scored both Flames touchdowns, but Liberty didn't put up a point after the third quarter.",
-        "blurbSource": "llm"
-      },
+      "nextGame": null,
       "bubbleNote": null
     },
     "memphis": {
@@ -10842,6 +10937,7 @@
         null,
         24,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -10858,9 +10954,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -11060,7 +11158,8 @@
         null,
         null,
         null,
-        25
+        25,
+        23
       ],
       "coaches": [
         null,
@@ -11076,6 +11175,7 @@
         null,
         null,
         null,
+        25,
         25
       ],
       "cfp": [
@@ -11092,6 +11192,7 @@
         null,
         null,
         null,
+        23,
         23
       ],
       "games": [
@@ -11278,9 +11379,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
+        null,
         null,
         null,
         null,
@@ -11310,6 +11413,7 @@
         null,
         null,
         25,
+        null,
         null
       ],
       "games": [
@@ -11473,16 +11577,17 @@
       "nextGame": null,
       "bubbleNote": null
     },
-    "jacksonville-state": {
-      "name": "Jacksonville State",
-      "conf": "Conference USA",
-      "wins": 10,
-      "losses": 3,
-      "sp": 48,
-      "fpi": 84,
-      "elo": 63,
+    "navy": {
+      "name": "Navy",
+      "conf": "American Athletic",
+      "wins": 5,
+      "losses": 6,
+      "sp": 80,
+      "fpi": 85,
+      "elo": 73,
       "hasLogo": true,
       "ap": [
+        null,
         null,
         null,
         null,
@@ -11512,9 +11617,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -11533,2139 +11640,408 @@
       "games": [
         {
           "wk": 1,
-          "opp": "North Dakota State",
-          "oppId": "north-dakota-state",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-08-29T21:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 7,
-          "homeScore": 33
-        },
-        {
-          "wk": 1,
-          "opp": "Eastern Kentucky",
-          "oppId": "eastern-kentucky",
-          "oppConf": "UAC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-05T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 49
-        },
-        {
-          "wk": 2,
-          "opp": "Ohio",
-          "oppId": "ohio",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-12T22:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 27,
-          "homeScore": 29
-        },
-        {
-          "wk": 3,
-          "opp": "Georgia Southern",
-          "oppId": "georgia-southern",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-19T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 27,
-          "homeScore": 31
-        },
-        {
-          "wk": 4,
-          "opp": "Middle Tennessee",
-          "oppId": "middle-tennessee",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-26T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 13,
-          "homeScore": 23
-        },
-        {
-          "wk": 6,
-          "opp": "Kennesaw State",
-          "oppId": "kennesaw-state",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-07T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 27,
-          "homeScore": 26
-        },
-        {
-          "wk": 7,
-          "opp": "Florida International",
-          "oppId": "florida-international",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-14T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 24,
-          "homeScore": 27
-        },
-        {
-          "wk": 9,
-          "opp": "New Mexico State",
-          "oppId": "new-mexico-state",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-29T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 24,
-          "homeScore": 0
-        },
-        {
-          "wk": 10,
-          "opp": "Sam Houston",
-          "oppId": "sam-houston",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-08T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 14,
-          "homeScore": 47
-        },
-        {
-          "wk": 11,
-          "opp": "Western Kentucky",
-          "oppId": "western-kentucky",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-14T20:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 24,
-          "homeScore": 34
-        },
-        {
-          "wk": 12,
-          "opp": "Missouri State",
-          "oppId": "missouri-state",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-21T19:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 20,
-          "homeScore": 25
-        },
-        {
-          "wk": 13,
-          "opp": "Delaware",
-          "oppId": "delaware",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-28T20:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 28,
-          "homeScore": 14
-        },
-        {
-          "wk": 14,
-          "opp": "Liberty",
-          "oppId": "liberty",
-          "oppConf": "Conference USA",
-          "oppRank": 22,
-          "homeAway": "away",
-          "when": "2026-12-04T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 20,
-          "homeScore": 17
-        }
-      ],
-      "nextGame": {
-        "opponent": "Liberty",
-        "opponentId": "liberty",
-        "opponentRank": null,
-        "homeAway": "away",
-        "when": "2026-12-04T23:00:00.000Z",
-        "network": "CBSSN",
-        "cfbdId": 401869535,
-        "status": "final",
-        "awayScore": 20,
-        "homeScore": 17,
-        "blurb": "Jacksonville State erased a 17-3 hole with 17 unanswered points, getting touchdown runs from Justus Savage and Caden Creel before Garrison Rippa's 37-yard field goal finished off a 20-17 upset of 13.5-point favorite Liberty. Kam Davis scored both Flames touchdowns, but Liberty didn't put up a point after the third quarter.",
-        "blurbSource": "llm"
-      },
-      "bubbleNote": null
-    },
-    "louisiana-tech": {
-      "name": "Louisiana Tech",
-      "conf": "Sun Belt",
-      "wins": 9,
-      "losses": 4,
-      "sp": 68,
-      "fpi": 76,
-      "elo": 67,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Northwestern State",
-          "oppId": "northwestern-state",
-          "oppConf": "Southland",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-05T23:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 6,
-          "homeScore": 80
-        },
-        {
-          "wk": 2,
-          "opp": "LSU",
-          "oppId": "lsu",
-          "oppConf": "SEC",
-          "oppRank": 8,
-          "homeAway": "away",
-          "when": "2026-09-12T23:30:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 14,
-          "homeScore": 45
-        },
-        {
-          "wk": 3,
-          "opp": "Baylor",
-          "oppId": "baylor",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-19T20:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 19,
-          "homeScore": 36
-        },
-        {
-          "wk": 5,
-          "opp": "Army",
-          "oppId": "army",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-03T23:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 29,
-          "homeScore": 31
-        },
-        {
-          "wk": 6,
-          "opp": "Louisiana",
-          "oppId": "louisiana",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-10T23:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 31,
-          "homeScore": 32
-        },
-        {
-          "wk": 7,
-          "opp": "UL Monroe",
-          "oppId": "ul-monroe",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-18T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 24,
-          "homeScore": 0
-        },
-        {
-          "wk": 8,
-          "opp": "Old Dominion",
-          "oppId": "old-dominion",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-24T21:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 0,
-          "homeScore": 26
-        },
-        {
-          "wk": 9,
-          "opp": "South Alabama",
-          "oppId": "south-alabama",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-31T19:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 35,
-          "homeScore": 20
-        },
-        {
-          "wk": 10,
-          "opp": "Troy",
-          "oppId": "troy",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-07T21:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 41,
-          "homeScore": 17
-        },
-        {
-          "wk": 11,
-          "opp": "Southern Miss",
-          "oppId": "southern-miss",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-14T22:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 31,
-          "homeScore": 63
-        },
-        {
-          "wk": 12,
-          "opp": "Arkansas State",
-          "oppId": "arkansas-state",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-22T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 3,
-          "homeScore": 48
-        },
-        {
-          "wk": 13,
-          "opp": "Georgia Southern",
-          "oppId": "georgia-southern",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-28T17:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 3,
-          "homeScore": 41
-        },
-        {
-          "wk": 14,
-          "opp": "Georgia Southern",
-          "oppId": "georgia-southern",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-12-05T00:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 17,
-          "homeScore": 41
-        }
-      ],
-      "nextGame": {
-        "opponent": "Georgia Southern",
-        "opponentId": "georgia-southern",
-        "opponentRank": null,
-        "homeAway": "away",
-        "when": "2026-12-05T00:00:00.000Z",
-        "network": "ESPN",
-        "cfbdId": 401869546,
-        "status": "final",
-        "awayScore": 17,
-        "homeScore": 41,
-        "blurb": "Georgia Southern rolled to the Sun Belt title with a 41-17 win over Louisiana Tech, their second meeting in six days, behind Max Johnson's 309 passing yards and two touchdowns and Alex Taylor's 91 yards and two scores. A 14-0 burst late in the third — Tyrese Woodgett's 65-yard run and MJ Stroud's 47-yard pick-six — blew it open and pushed the Eagles' win streak to seven.",
-        "blurbSource": "llm"
-      },
-      "bubbleNote": null
-    },
-    "georgia-southern": {
-      "name": "Georgia Southern",
-      "conf": "Sun Belt",
-      "wins": 9,
-      "losses": 4,
-      "sp": 37,
-      "fpi": 49,
-      "elo": 24,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Charleston Southern",
-          "oppId": "charleston-southern",
-          "oppConf": "OVC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-05T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 0,
-          "homeScore": 31
-        },
-        {
-          "wk": 2,
-          "opp": "Clemson",
-          "oppId": "clemson",
-          "oppConf": "ACC",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-12T23:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 7,
-          "homeScore": 22
-        },
-        {
-          "wk": 3,
-          "opp": "Jacksonville State",
-          "oppId": "jacksonville-state",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-19T23:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 27,
-          "homeScore": 31
-        },
-        {
-          "wk": 4,
-          "opp": "Houston",
-          "oppId": "houston",
-          "oppConf": "Big 12",
-          "oppRank": 25,
-          "homeAway": "home",
-          "when": "2026-09-26T20:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 42,
-          "homeScore": 28
-        },
-        {
-          "wk": 5,
-          "opp": "Coastal Carolina",
-          "oppId": "coastal-carolina",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-03T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 31,
-          "homeScore": 24
-        },
-        {
-          "wk": 6,
-          "opp": "James Madison",
-          "oppId": "james-madison",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-10T23:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 27,
-          "homeScore": 24
-        },
-        {
-          "wk": 7,
-          "opp": "Old Dominion",
-          "oppId": "old-dominion",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-15T23:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 23,
-          "homeScore": 15
-        },
-        {
-          "wk": 9,
-          "opp": "App State",
-          "oppId": "app-state",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-31T22:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 3,
-          "homeScore": 19
-        },
-        {
-          "wk": 10,
-          "opp": "Marshall",
-          "oppId": "marshall",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-07T20:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 13,
-          "homeScore": 49
-        },
-        {
-          "wk": 11,
-          "opp": "Georgia State",
-          "oppId": "georgia-state",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-14T20:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 34,
-          "homeScore": 17
-        },
-        {
-          "wk": 12,
-          "opp": "Troy",
-          "oppId": "troy",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-21T21:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 45,
-          "homeScore": 7
-        },
-        {
-          "wk": 13,
-          "opp": "Louisiana Tech",
-          "oppId": "louisiana-tech",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-28T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 3,
-          "homeScore": 41
-        },
-        {
-          "wk": 14,
-          "opp": "Louisiana Tech",
-          "oppId": "louisiana-tech",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-12-05T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 17,
-          "homeScore": 41
-        }
-      ],
-      "nextGame": {
-        "opponent": "Louisiana Tech",
-        "opponentId": "louisiana-tech",
-        "opponentRank": null,
-        "homeAway": "home",
-        "when": "2026-12-05T00:00:00.000Z",
-        "network": "ESPN",
-        "cfbdId": 401869546,
-        "status": "final",
-        "awayScore": 17,
-        "homeScore": 41,
-        "blurb": "Georgia Southern rolled to the Sun Belt title with a 41-17 win over Louisiana Tech, their second meeting in six days, behind Max Johnson's 309 passing yards and two touchdowns and Alex Taylor's 91 yards and two scores. A 14-0 burst late in the third — Tyrese Woodgett's 65-yard run and MJ Stroud's 47-yard pick-six — blew it open and pushed the Eagles' win streak to seven.",
-        "blurbSource": "llm"
-      },
-      "bubbleNote": null
-    },
-    "san-diego-state": {
-      "name": "San Diego State",
-      "conf": "Pac-12",
-      "wins": 6,
-      "losses": 7,
-      "sp": 92,
-      "fpi": 95,
-      "elo": 100,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Portland State",
-          "oppId": "portland-state",
-          "oppConf": "Big Sky",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-06T01:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 20,
-          "homeScore": 53
-        },
-        {
-          "wk": 2,
-          "opp": "UCLA",
-          "oppId": "ucla",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-12T23:15:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 10,
-          "homeScore": 28
-        },
-        {
-          "wk": 3,
-          "opp": "James Madison",
-          "oppId": "james-madison",
-          "oppConf": "Sun Belt",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-20T02:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 26,
-          "homeScore": 13
-        },
-        {
-          "wk": 4,
-          "opp": "Toledo",
-          "oppId": "toledo",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-26T16:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 16,
-          "homeScore": 41
-        },
-        {
-          "wk": 5,
-          "opp": "Texas State",
-          "oppId": "texas-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-04T02:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 29,
-          "homeScore": 31
-        },
-        {
-          "wk": 6,
-          "opp": "Oregon State",
-          "oppId": "oregon-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-10T22:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 14,
-          "homeScore": 66
-        },
-        {
-          "wk": 7,
-          "opp": "Fresno State",
-          "oppId": "fresno-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-18T02:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 23,
-          "homeScore": 26
-        },
-        {
-          "wk": 8,
-          "opp": "Colorado State",
-          "oppId": "colorado-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-24T22:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 49,
-          "homeScore": 56
-        },
-        {
-          "wk": 9,
-          "opp": "Washington State",
-          "oppId": "washington-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-31T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 20,
-          "homeScore": 26
-        },
-        {
-          "wk": 11,
-          "opp": "Utah State",
-          "oppId": "utah-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-15T02:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 13,
-          "homeScore": 30
-        },
-        {
-          "wk": 12,
-          "opp": "Boise State",
-          "oppId": "boise-state",
-          "oppConf": "Pac-12",
-          "oppRank": 15,
-          "homeAway": "away",
-          "when": "2026-11-22T02:30:00.000Z",
-          "res": "W",
-          "tag": "quality",
-          "awayScore": 22,
-          "homeScore": 20
-        },
-        {
-          "wk": 13,
-          "opp": "Washington State",
-          "oppId": "washington-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-28T23:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 14,
-          "homeScore": 20
-        },
-        {
-          "wk": 14,
-          "opp": "Boise State",
-          "oppId": "boise-state",
-          "oppConf": "Pac-12",
-          "oppRank": 23,
-          "homeAway": "away",
-          "when": "2026-12-05T01:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 17,
-          "homeScore": 28
-        }
-      ],
-      "nextGame": {
-        "opponent": "Boise State",
-        "opponentId": "boise-state",
-        "opponentRank": null,
-        "homeAway": "away",
-        "when": "2026-12-05T01:00:00.000Z",
-        "network": "CBS",
-        "cfbdId": 401869542,
-        "status": "final",
-        "awayScore": 17,
-        "homeScore": 28,
-        "blurb": null,
-        "blurbSource": null
-      },
-      "bubbleNote": null
-    },
-    "north-dakota-state": {
-      "name": "North Dakota State",
-      "conf": "Mountain West",
-      "wins": 10,
-      "losses": 3,
-      "sp": 32,
-      "fpi": 69,
-      "elo": 46,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Jacksonville State",
-          "oppId": "jacksonville-state",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-08-29T21:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 33
-        },
-        {
-          "wk": 1,
-          "opp": "Fordham",
-          "oppId": "fordham",
-          "oppConf": "Patriot",
+          "opp": "Towson",
+          "oppId": "towson",
+          "oppConf": "Coastal Athletic",
           "oppRank": null,
           "homeAway": "home",
           "when": "2026-09-05T19:30:00.000Z",
           "res": "W",
           "tag": "",
-          "awayScore": 0,
-          "homeScore": 38
+          "awayScore": 15,
+          "homeScore": 42
         },
         {
           "wk": 2,
+          "opp": "Florida Atlantic",
+          "oppId": "florida-atlantic",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-09-12T23:30:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 30,
+          "homeScore": 38
+        },
+        {
+          "wk": 4,
+          "opp": "UAB",
+          "oppId": "uab",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-09-25T23:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 20,
+          "homeScore": 24
+        },
+        {
+          "wk": 5,
           "opp": "Air Force",
           "oppId": "air-force",
           "oppConf": "Mountain West",
           "oppRank": null,
           "homeAway": "away",
-          "when": "2026-09-13T02:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 38,
-          "homeScore": 32
-        },
-        {
-          "wk": 3,
-          "opp": "Sacramento State",
-          "oppId": "sacramento-state",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-20T02:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 31,
-          "homeScore": 10
-        },
-        {
-          "wk": 5,
-          "opp": "Wyoming",
-          "oppId": "wyoming",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-03T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 0,
-          "homeScore": 28
-        },
-        {
-          "wk": 6,
-          "opp": "UNLV",
-          "oppId": "unlv",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-10T23:00:00.000Z",
+          "when": "2026-10-03T16:00:00.000Z",
           "res": "L",
           "tag": "bad",
-          "awayScore": 7,
-          "homeScore": 13
-        },
-        {
-          "wk": 7,
-          "opp": "Nevada",
-          "oppId": "nevada",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-17T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 17,
-          "homeScore": 31
-        },
-        {
-          "wk": 8,
-          "opp": "New Mexico",
-          "oppId": "new-mexico",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-25T02:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 16,
-          "homeScore": 21
-        },
-        {
-          "wk": 9,
-          "opp": "UTEP",
-          "oppId": "utep",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-31T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 31
-        },
-        {
-          "wk": 11,
-          "opp": "Hawai'i",
-          "oppId": "hawai-i",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-15T04:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 21,
-          "homeScore": 13
-        },
-        {
-          "wk": 12,
-          "opp": "Northern Illinois",
-          "oppId": "northern-illinois",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-21T21:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 25,
-          "homeScore": 31
-        },
-        {
-          "wk": 13,
-          "opp": "San José State",
-          "oppId": "san-jose-state",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-27T20:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 38,
-          "homeScore": 31
-        },
-        {
-          "wk": 14,
-          "opp": "New Mexico",
-          "oppId": "new-mexico",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-12-05T02:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 27,
-          "homeScore": 30
-        }
-      ],
-      "nextGame": {
-        "opponent": "New Mexico",
-        "opponentId": "new-mexico",
-        "opponentRank": null,
-        "homeAway": "away",
-        "when": "2026-12-05T02:00:00.000Z",
-        "network": "Fox",
-        "cfbdId": 401874049,
-        "status": "final",
-        "awayScore": 27,
-        "homeScore": 30,
-        "blurb": null,
-        "blurbSource": null
-      },
-      "bubbleNote": null
-    },
-    "toledo": {
-      "name": "Toledo",
-      "conf": "Mid-American",
-      "wins": 11,
-      "losses": 2,
-      "sp": 49,
-      "fpi": 81,
-      "elo": 55,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Michigan State",
-          "oppId": "michigan-state",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-05T00:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 20,
-          "homeScore": 30
-        },
-        {
-          "wk": 2,
-          "opp": "Central Connecticut",
-          "oppId": "central-connecticut",
-          "oppConf": "NEC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-12T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 10,
-          "homeScore": 63
-        },
-        {
-          "wk": 3,
-          "opp": "Temple",
-          "oppId": "temple",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-19T19:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 48,
-          "homeScore": 49
-        },
-        {
-          "wk": 4,
-          "opp": "San Diego State",
-          "oppId": "san-diego-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-26T16:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 16,
-          "homeScore": 41
-        },
-        {
-          "wk": 5,
-          "opp": "Ball State",
-          "oppId": "ball-state",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-03T18:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 39,
-          "homeScore": 24
-        },
-        {
-          "wk": 6,
-          "opp": "Buffalo",
-          "oppId": "buffalo",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-10T19:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 23,
-          "homeScore": 8
-        },
-        {
-          "wk": 7,
-          "opp": "Eastern Michigan",
-          "oppId": "eastern-michigan",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-17T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 34,
+          "awayScore": 9,
           "homeScore": 14
         },
         {
-          "wk": 8,
-          "opp": "Western Michigan",
-          "oppId": "western-michigan",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-24T16:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 38,
-          "homeScore": 45
-        },
-        {
-          "wk": 10,
-          "opp": "Sacramento State",
-          "oppId": "sacramento-state",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-05T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 20,
-          "homeScore": 17
-        },
-        {
-          "wk": 11,
-          "opp": "Massachusetts",
-          "oppId": "massachusetts",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-12T00:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 0,
-          "homeScore": 24
-        },
-        {
-          "wk": 12,
-          "opp": "Bowling Green",
-          "oppId": "bowling-green",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-21T00:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 0,
-          "homeScore": 19
-        },
-        {
-          "wk": 13,
-          "opp": "Ohio",
-          "oppId": "ohio",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-27T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 34,
-          "homeScore": 31
-        },
-        {
-          "wk": 14,
-          "opp": "Buffalo",
-          "oppId": "buffalo",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-12-05T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 17,
-          "homeScore": 16
-        }
-      ],
-      "nextGame": {
-        "opponent": "Buffalo",
-        "opponentId": "buffalo",
-        "opponentRank": null,
-        "homeAway": "away",
-        "when": "2026-12-05T17:00:00.000Z",
-        "network": "ESPN",
-        "cfbdId": 401869536,
-        "status": "final",
-        "awayScore": 17,
-        "homeScore": 16,
-        "blurb": null,
-        "blurbSource": null
-      },
-      "bubbleNote": null
-    },
-    "buffalo": {
-      "name": "Buffalo",
-      "conf": "Mid-American",
-      "wins": 9,
-      "losses": 4,
-      "sp": 93,
-      "fpi": 106,
-      "elo": 82,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "UAlbany",
-          "oppId": "ualbany",
-          "oppConf": "Coastal Athletic",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-03T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 17,
-          "homeScore": 21
-        },
-        {
-          "wk": 2,
-          "opp": "Florida International",
-          "oppId": "florida-international",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-12T22:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 20,
-          "homeScore": 33
-        },
-        {
-          "wk": 3,
-          "opp": "Penn State",
-          "oppId": "penn-state",
-          "oppConf": "Big Ten",
-          "oppRank": 14,
-          "homeAway": "away",
-          "when": "2026-09-19T16:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 13,
-          "homeScore": 55
-        },
-        {
-          "wk": 4,
-          "opp": "Robert Morris",
-          "oppId": "robert-morris",
-          "oppConf": "NEC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-26T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 28,
-          "homeScore": 31
-        },
-        {
-          "wk": 5,
-          "opp": "Western Michigan",
-          "oppId": "western-michigan",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-03T17:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 20,
-          "homeScore": 17
-        },
-        {
           "wk": 6,
-          "opp": "Toledo",
-          "oppId": "toledo",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-10T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 23,
-          "homeScore": 8
-        },
-        {
-          "wk": 7,
-          "opp": "Massachusetts",
-          "oppId": "massachusetts",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-17T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 18,
-          "homeScore": 25
-        },
-        {
-          "wk": 8,
-          "opp": "Bowling Green",
-          "oppId": "bowling-green",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-24T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 24,
-          "homeScore": 31
-        },
-        {
-          "wk": 10,
-          "opp": "Miami (OH)",
-          "oppId": "miami-oh",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-04T01:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 34,
-          "homeScore": 31
-        },
-        {
-          "wk": 11,
-          "opp": "Ball State",
-          "oppId": "ball-state",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-12T00:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 28,
-          "homeScore": 7
-        },
-        {
-          "wk": 12,
-          "opp": "Central Michigan",
-          "oppId": "central-michigan",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-19T00:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 21,
-          "homeScore": 40
-        },
-        {
-          "wk": 13,
-          "opp": "Akron",
-          "oppId": "akron",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-27T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 17,
-          "homeScore": 9
-        },
-        {
-          "wk": 14,
-          "opp": "Toledo",
-          "oppId": "toledo",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-12-05T17:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 17,
-          "homeScore": 16
-        }
-      ],
-      "nextGame": {
-        "opponent": "Toledo",
-        "opponentId": "toledo",
-        "opponentRank": null,
-        "homeAway": "home",
-        "when": "2026-12-05T17:00:00.000Z",
-        "network": "ESPN",
-        "cfbdId": 401869536,
-        "status": "final",
-        "awayScore": 17,
-        "homeScore": 16,
-        "blurb": null,
-        "blurbSource": null
-      },
-      "bubbleNote": null
-    },
-    "north-texas": {
-      "name": "North Texas",
-      "conf": "American Athletic",
-      "wins": 8,
-      "losses": 5,
-      "sp": 59,
-      "fpi": 61,
-      "elo": 44,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Indiana",
-          "oppId": "indiana",
-          "oppConf": "Big Ten",
-          "oppRank": 6,
-          "homeAway": "away",
-          "when": "2026-09-05T16:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 16,
-          "homeScore": 52
-        },
-        {
-          "wk": 2,
-          "opp": "UNLV",
-          "oppId": "unlv",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-12T19:45:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 6,
-          "homeScore": 44
-        },
-        {
-          "wk": 3,
-          "opp": "Texas State",
-          "oppId": "texas-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-19T16:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 35,
-          "homeScore": 49
-        },
-        {
-          "wk": 4,
-          "opp": "Houston Christian",
-          "oppId": "houston-christian",
-          "oppConf": "Southland",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-26T23:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 14,
-          "homeScore": 63
-        },
-        {
-          "wk": 5,
           "opp": "Tulsa",
           "oppId": "tulsa",
           "oppConf": "American Athletic",
           "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-02T01:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 45,
-          "homeScore": 44
-        },
-        {
-          "wk": 6,
-          "opp": "Charlotte",
-          "oppId": "charlotte",
-          "oppConf": "American Athletic",
-          "oppRank": null,
           "homeAway": "home",
           "when": "2026-10-10T19:30:00.000Z",
           "res": "W",
           "tag": "",
-          "awayScore": 10,
-          "homeScore": 50
+          "awayScore": 26,
+          "homeScore": 34
         },
         {
-          "wk": 8,
-          "opp": "Navy",
-          "oppId": "navy",
+          "wk": 7,
+          "opp": "UTSA",
+          "oppId": "utsa",
           "oppConf": "American Athletic",
           "oppRank": null,
           "homeAway": "away",
+          "when": "2026-10-18T00:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 34,
+          "homeScore": 38
+        },
+        {
+          "wk": 8,
+          "opp": "North Texas",
+          "oppId": "north-texas",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "home",
           "when": "2026-10-24T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
+          "res": "L",
+          "tag": "bad",
           "awayScore": 49,
           "homeScore": 39
         },
         {
           "wk": 9,
-          "opp": "Florida Atlantic",
-          "oppId": "florida-atlantic",
-          "oppConf": "American Athletic",
-          "oppRank": null,
+          "opp": "Notre Dame",
+          "oppId": "notre-dame",
+          "oppConf": "FBS Independents",
+          "oppRank": 5,
           "homeAway": "home",
-          "when": "2026-10-29T23:30:00.000Z",
-          "res": "W",
+          "when": "2026-10-31T16:00:00.000Z",
+          "res": "L",
           "tag": "",
-          "awayScore": 41,
-          "homeScore": 48
+          "awayScore": 35,
+          "homeScore": 13
         },
         {
           "wk": 10,
-          "opp": "Rice",
-          "oppId": "rice",
+          "opp": "Temple",
+          "oppId": "temple",
           "oppConf": "American Athletic",
           "oppRank": null,
           "homeAway": "home",
-          "when": "2026-11-07T21:00:00.000Z",
+          "when": "2026-11-07T20:30:00.000Z",
           "res": "W",
           "tag": "",
-          "awayScore": 23,
-          "homeScore": 52
-        },
-        {
-          "wk": 11,
-          "opp": "UTSA",
-          "oppId": "utsa",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-15T02:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 16,
-          "homeScore": 35
+          "awayScore": 35,
+          "homeScore": 42
         },
         {
           "wk": 12,
-          "opp": "Tulane",
-          "oppId": "tulane",
+          "opp": "Memphis",
+          "oppId": "memphis",
           "oppConf": "American Athletic",
           "oppRank": null,
-          "homeAway": "away",
+          "homeAway": "home",
           "when": "2026-11-21T17:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 24,
-          "homeScore": 28
-        },
-        {
-          "wk": 13,
-          "opp": "UAB",
-          "oppId": "uab",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-28T21:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 8,
-          "homeScore": 23
-        },
-        {
-          "wk": 14,
-          "opp": "UTSA",
-          "oppId": "utsa",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-12-06T01:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 38,
-          "homeScore": 39
-        }
-      ],
-      "nextGame": {
-        "opponent": "UTSA",
-        "opponentId": "utsa",
-        "opponentRank": null,
-        "homeAway": "away",
-        "when": "2026-12-06T01:00:00.000Z",
-        "network": "ABC",
-        "cfbdId": 401869532,
-        "status": "final",
-        "awayScore": 38,
-        "homeScore": 39,
-        "blurb": null,
-        "blurbSource": null
-      },
-      "bubbleNote": null
-    },
-    "utsa": {
-      "name": "UTSA",
-      "conf": "American Athletic",
-      "wins": 11,
-      "losses": 2,
-      "sp": 58,
-      "fpi": 75,
-      "elo": 60,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "UT Rio Grande Valley",
-          "oppId": "ut-rio-grande-valley",
-          "oppConf": "Southland",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-05T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 16,
-          "homeScore": 45
-        },
-        {
-          "wk": 2,
-          "opp": "Texas State",
-          "oppId": "texas-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-12T19:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 31,
-          "homeScore": 26
-        },
-        {
-          "wk": 3,
-          "opp": "Texas",
-          "oppId": "texas",
-          "oppConf": "SEC",
-          "oppRank": 1,
-          "homeAway": "away",
-          "when": "2026-09-20T00:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 6,
-          "homeScore": 30
-        },
-        {
-          "wk": 4,
-          "opp": "Colorado State",
-          "oppId": "colorado-state",
-          "oppConf": "Pac-12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-26T16:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 45,
-          "homeScore": 59
-        },
-        {
-          "wk": 5,
-          "opp": "Rice",
-          "oppId": "rice",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-03T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 16,
-          "homeScore": 14
-        },
-        {
-          "wk": 6,
-          "opp": "South Florida",
-          "oppId": "south-florida",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-08T23:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 24,
-          "homeScore": 31
-        },
-        {
-          "wk": 7,
-          "opp": "Navy",
-          "oppId": "navy",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-18T00:00:00.000Z",
           "res": "W",
           "tag": "",
           "awayScore": 34,
           "homeScore": 38
         },
         {
-          "wk": 8,
+          "wk": 13,
+          "opp": "Charlotte",
+          "oppId": "charlotte",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-28T17:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 28,
+          "homeScore": 26
+        },
+        {
+          "wk": 15,
+          "opp": "Army",
+          "oppId": "army",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-12-12T20:00:00.000Z",
+          "res": null,
+          "tag": null,
+          "awayScore": null,
+          "homeScore": null
+        }
+      ],
+      "nextGame": {
+        "opponent": "Army",
+        "opponentId": "army",
+        "opponentRank": null,
+        "homeAway": "away",
+        "when": "2026-12-12T20:00:00.000Z",
+        "network": "CBS",
+        "cfbdId": 401862844,
+        "status": "scheduled",
+        "awayScore": null,
+        "homeScore": null,
+        "blurb": "Army-Navy closes the season as a true coin flip, with the Black Knights laying just 1.5 at home and ESPN's model splitting it 54-46 in their favor. The total sits at 38.5, which tells you everything about how these two intend to play it.",
+        "blurbSource": "llm"
+      },
+      "bubbleNote": null
+    },
+    "army": {
+      "name": "Army",
+      "conf": "American Athletic",
+      "wins": 6,
+      "losses": 5,
+      "sp": 77,
+      "fpi": 79,
+      "elo": 71,
+      "hasLogo": true,
+      "ap": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coaches": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cfp": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "games": [
+        {
+          "wk": 1,
+          "opp": "Bryant",
+          "oppId": "bryant",
+          "oppConf": "Coastal Athletic",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-05T16:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 3,
+          "homeScore": 59
+        },
+        {
+          "wk": 2,
+          "opp": "South Florida",
+          "oppId": "south-florida",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-12T16:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 28,
+          "homeScore": 24
+        },
+        {
+          "wk": 4,
+          "opp": "Temple",
+          "oppId": "temple",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-09-25T20:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 21,
+          "homeScore": 17
+        },
+        {
+          "wk": 5,
+          "opp": "Louisiana Tech",
+          "oppId": "louisiana-tech",
+          "oppConf": "Sun Belt",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-03T23:30:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 29,
+          "homeScore": 31
+        },
+        {
+          "wk": 6,
           "opp": "Tulane",
           "oppId": "tulane",
           "oppConf": "American Athletic",
           "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-25T00:00:00.000Z",
+          "homeAway": "home",
+          "when": "2026-10-10T16:00:00.000Z",
           "res": "W",
           "tag": "",
-          "awayScore": 42,
-          "homeScore": 19
+          "awayScore": 17,
+          "homeScore": 20
         },
         {
-          "wk": 10,
+          "wk": 7,
           "opp": "Florida Atlantic",
           "oppId": "florida-atlantic",
           "oppConf": "American Athletic",
           "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-06T00:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 29,
-          "homeScore": 60
-        },
-        {
-          "wk": 11,
-          "opp": "North Texas",
-          "oppId": "north-texas",
-          "oppConf": "American Athletic",
-          "oppRank": null,
           "homeAway": "home",
-          "when": "2026-11-15T02:00:00.000Z",
+          "when": "2026-10-17T16:00:00.000Z",
           "res": "W",
           "tag": "",
-          "awayScore": 16,
-          "homeScore": 35
+          "awayScore": 24,
+          "homeScore": 56
         },
         {
-          "wk": 12,
-          "opp": "UAB",
-          "oppId": "uab",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-22T01:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 19,
-          "homeScore": 17
-        },
-        {
-          "wk": 13,
+          "wk": 8,
           "opp": "Tulsa",
           "oppId": "tulsa",
           "oppConf": "American Athletic",
           "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-27T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 22,
-          "homeScore": 28
-        },
-        {
-          "wk": 14,
-          "opp": "North Texas",
-          "oppId": "north-texas",
-          "oppConf": "American Athletic",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-12-06T01:00:00.000Z",
+          "homeAway": "away",
+          "when": "2026-10-24T00:30:00.000Z",
           "res": "W",
           "tag": "",
           "awayScore": 38,
-          "homeScore": 39
+          "homeScore": 35
+        },
+        {
+          "wk": 9,
+          "opp": "Memphis",
+          "oppId": "memphis",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-01T00:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 22,
+          "homeScore": 49
+        },
+        {
+          "wk": 10,
+          "opp": "Air Force",
+          "oppId": "air-force",
+          "oppConf": "Mountain West",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-11-08T00:30:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 24,
+          "homeScore": 21
+        },
+        {
+          "wk": 12,
+          "opp": "East Carolina",
+          "oppId": "east-carolina",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-11-21T17:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 10,
+          "homeScore": 6
+        },
+        {
+          "wk": 13,
+          "opp": "Rice",
+          "oppId": "rice",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-28T19:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 35,
+          "homeScore": 17
+        },
+        {
+          "wk": 15,
+          "opp": "Navy",
+          "oppId": "navy",
+          "oppConf": "American Athletic",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-12-12T20:00:00.000Z",
+          "res": null,
+          "tag": null,
+          "awayScore": null,
+          "homeScore": null
         }
       ],
       "nextGame": {
-        "opponent": "North Texas",
-        "opponentId": "north-texas",
+        "opponent": "Navy",
+        "opponentId": "navy",
         "opponentRank": null,
         "homeAway": "home",
-        "when": "2026-12-06T01:00:00.000Z",
-        "network": "ABC",
-        "cfbdId": 401869532,
-        "status": "final",
-        "awayScore": 38,
-        "homeScore": 39,
-        "blurb": null,
-        "blurbSource": null
+        "when": "2026-12-12T20:00:00.000Z",
+        "network": "CBS",
+        "cfbdId": 401862844,
+        "status": "scheduled",
+        "awayScore": null,
+        "homeScore": null,
+        "blurb": "Army-Navy closes the season as a true coin flip, with the Black Knights laying just 1.5 at home and ESPN's model splitting it 54-46 in their favor. The total sits at 38.5, which tells you everything about how these two intend to play it.",
+        "blurbSource": "llm"
       },
       "bubbleNote": null
     },
@@ -13692,6 +12068,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -13708,9 +12085,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -13910,6 +12289,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -13926,9 +12306,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -14128,6 +12510,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -14144,9 +12527,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -14323,224 +12708,6 @@
       "nextGame": null,
       "bubbleNote": null
     },
-    "stanford": {
-      "name": "Stanford",
-      "conf": "ACC",
-      "wins": 7,
-      "losses": 5,
-      "sp": 97,
-      "fpi": 92,
-      "elo": 111,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Hawai'i",
-          "oppId": "hawai-i",
-          "oppConf": "Mountain West",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-08-29T23:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 27,
-          "homeScore": 37
-        },
-        {
-          "wk": 1,
-          "opp": "Miami",
-          "oppId": "miami",
-          "oppConf": "ACC",
-          "oppRank": 7,
-          "homeAway": "home",
-          "when": "2026-09-05T01:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 45,
-          "homeScore": 6
-        },
-        {
-          "wk": 3,
-          "opp": "Duke",
-          "oppId": "duke",
-          "oppConf": "ACC",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-19T20:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 7,
-          "homeScore": 35
-        },
-        {
-          "wk": 4,
-          "opp": "Georgia Tech",
-          "oppId": "georgia-tech",
-          "oppConf": "ACC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-27T02:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 27,
-          "homeScore": 34
-        },
-        {
-          "wk": 5,
-          "opp": "Wake Forest",
-          "oppId": "wake-forest",
-          "oppConf": "ACC",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-03T16:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 3,
-          "homeScore": 57
-        },
-        {
-          "wk": 6,
-          "opp": "Notre Dame",
-          "oppId": "notre-dame",
-          "oppConf": "FBS Independents",
-          "oppRank": 3,
-          "homeAway": "away",
-          "when": "2026-10-10T19:30:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 58
-        },
-        {
-          "wk": 7,
-          "opp": "Elon",
-          "oppId": "elon",
-          "oppConf": "Coastal Athletic",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-17T23:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 34
-        },
-        {
-          "wk": 8,
-          "opp": "NC State",
-          "oppId": "nc-state",
-          "oppConf": "ACC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-24T02:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 28,
-          "homeScore": 31
-        },
-        {
-          "wk": 9,
-          "opp": "Louisville",
-          "oppId": "louisville",
-          "oppConf": "ACC",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-31T19:15:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 24,
-          "homeScore": 52
-        },
-        {
-          "wk": 11,
-          "opp": "Virginia Tech",
-          "oppId": "virginia-tech",
-          "oppConf": "ACC",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-15T00:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 40,
-          "homeScore": 22
-        },
-        {
-          "wk": 12,
-          "opp": "California",
-          "oppId": "california",
-          "oppConf": "ACC",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-22T00:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 44,
-          "homeScore": 28
-        },
-        {
-          "wk": 13,
-          "opp": "SMU",
-          "oppId": "smu",
-          "oppConf": "ACC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-28T20:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 34,
-          "homeScore": 35
-        }
-      ],
-      "nextGame": null,
-      "bubbleNote": null
-    },
     "florida-state": {
       "name": "Florida State",
       "conf": "ACC",
@@ -14564,6 +12731,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -14580,9 +12748,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -14759,16 +12929,17 @@
       "nextGame": null,
       "bubbleNote": null
     },
-    "rutgers": {
-      "name": "Rutgers",
-      "conf": "Big Ten",
-      "wins": 3,
-      "losses": 9,
-      "sp": 112,
-      "fpi": 93,
-      "elo": 105,
+    "stanford": {
+      "name": "Stanford",
+      "conf": "ACC",
+      "wins": 7,
+      "losses": 5,
+      "sp": 97,
+      "fpi": 92,
+      "elo": 111,
       "hasLogo": true,
       "ap": [
+        null,
         null,
         null,
         null,
@@ -14798,9 +12969,232 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "games": [
+        {
+          "wk": 1,
+          "opp": "Hawai'i",
+          "oppId": "hawai-i",
+          "oppConf": "Mountain West",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-08-29T23:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 27,
+          "homeScore": 37
+        },
+        {
+          "wk": 1,
+          "opp": "Miami",
+          "oppId": "miami",
+          "oppConf": "ACC",
+          "oppRank": 7,
+          "homeAway": "home",
+          "when": "2026-09-05T01:00:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 45,
+          "homeScore": 6
+        },
+        {
+          "wk": 3,
+          "opp": "Duke",
+          "oppId": "duke",
+          "oppConf": "ACC",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-09-19T20:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 7,
+          "homeScore": 35
+        },
+        {
+          "wk": 4,
+          "opp": "Georgia Tech",
+          "oppId": "georgia-tech",
+          "oppConf": "ACC",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-27T02:30:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 27,
+          "homeScore": 34
+        },
+        {
+          "wk": 5,
+          "opp": "Wake Forest",
+          "oppId": "wake-forest",
+          "oppConf": "ACC",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-03T16:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 3,
+          "homeScore": 57
+        },
+        {
+          "wk": 6,
+          "opp": "Notre Dame",
+          "oppId": "notre-dame",
+          "oppConf": "FBS Independents",
+          "oppRank": 3,
+          "homeAway": "away",
+          "when": "2026-10-10T19:30:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 7,
+          "homeScore": 58
+        },
+        {
+          "wk": 7,
+          "opp": "Elon",
+          "oppId": "elon",
+          "oppConf": "Coastal Athletic",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-10-17T23:30:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 7,
+          "homeScore": 34
+        },
+        {
+          "wk": 8,
+          "opp": "NC State",
+          "oppId": "nc-state",
+          "oppConf": "ACC",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-10-24T02:30:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 28,
+          "homeScore": 31
+        },
+        {
+          "wk": 9,
+          "opp": "Louisville",
+          "oppId": "louisville",
+          "oppConf": "ACC",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-31T19:15:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 24,
+          "homeScore": 52
+        },
+        {
+          "wk": 11,
+          "opp": "Virginia Tech",
+          "oppId": "virginia-tech",
+          "oppConf": "ACC",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-15T00:30:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 40,
+          "homeScore": 22
+        },
+        {
+          "wk": 12,
+          "opp": "California",
+          "oppId": "california",
+          "oppConf": "ACC",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-22T00:30:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 44,
+          "homeScore": 28
+        },
+        {
+          "wk": 13,
+          "opp": "SMU",
+          "oppId": "smu",
+          "oppConf": "ACC",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-11-28T20:30:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 34,
+          "homeScore": 35
+        }
+      ],
+      "nextGame": null,
+      "bubbleNote": null
+    },
+    "rutgers": {
+      "name": "Rutgers",
+      "conf": "Big Ten",
+      "wins": 3,
+      "losses": 9,
+      "sp": 112,
+      "fpi": 93,
+      "elo": 105,
+      "hasLogo": true,
+      "ap": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coaches": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cfp": [
+        null,
         null,
         null,
         null,
@@ -15000,6 +13394,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -15016,9 +13411,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -15195,16 +13592,17 @@
       "nextGame": null,
       "bubbleNote": null
     },
-    "georgia-tech": {
-      "name": "Georgia Tech",
-      "conf": "ACC",
-      "wins": 3,
-      "losses": 9,
-      "sp": 112,
-      "fpi": 89,
-      "elo": 107,
+    "minnesota": {
+      "name": "Minnesota",
+      "conf": "Big Ten",
+      "wins": 6,
+      "losses": 6,
+      "sp": 84,
+      "fpi": 68,
+      "elo": 83,
       "hasLogo": true,
       "ap": [
+        null,
         null,
         null,
         null,
@@ -15234,9 +13632,232 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "games": [
+        {
+          "wk": 1,
+          "opp": "Eastern Illinois",
+          "oppId": "eastern-illinois",
+          "oppConf": "OVC",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-04T00:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 7,
+          "homeScore": 59
+        },
+        {
+          "wk": 2,
+          "opp": "Mississippi State",
+          "oppId": "mississippi-state",
+          "oppConf": "SEC",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-12T19:30:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 38,
+          "homeScore": 13
+        },
+        {
+          "wk": 3,
+          "opp": "Akron",
+          "oppId": "akron",
+          "oppConf": "Mid-American",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-19T16:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 7,
+          "homeScore": 41
+        },
+        {
+          "wk": 4,
+          "opp": "Washington",
+          "oppId": "washington",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-09-27T03:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 27,
+          "homeScore": 24
+        },
+        {
+          "wk": 5,
+          "opp": "Michigan",
+          "oppId": "michigan",
+          "oppConf": "Big Ten",
+          "oppRank": 24,
+          "homeAway": "home",
+          "when": "2026-10-03T16:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 14,
+          "homeScore": 20
+        },
+        {
+          "wk": 6,
+          "opp": "Purdue",
+          "oppId": "purdue",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-11T00:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 13,
+          "homeScore": 41
+        },
+        {
+          "wk": 8,
+          "opp": "Iowa",
+          "oppId": "iowa",
+          "oppConf": "Big Ten",
+          "oppRank": 15,
+          "homeAway": "home",
+          "when": "2026-10-24T19:30:00.000Z",
+          "res": "W",
+          "tag": "quality",
+          "awayScore": 10,
+          "homeScore": 13
+        },
+        {
+          "wk": 9,
+          "opp": "Indiana",
+          "oppId": "indiana",
+          "oppConf": "Big Ten",
+          "oppRank": 4,
+          "homeAway": "away",
+          "when": "2026-10-31T19:30:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 16,
+          "homeScore": 23
+        },
+        {
+          "wk": 10,
+          "opp": "UCLA",
+          "oppId": "ucla",
+          "oppConf": "Big Ten",
+          "oppRank": 5,
+          "homeAway": "home",
+          "when": "2026-11-07T17:00:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 34,
+          "homeScore": 20
+        },
+        {
+          "wk": 11,
+          "opp": "Penn State",
+          "oppId": "penn-state",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-15T00:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 14,
+          "homeScore": 42
+        },
+        {
+          "wk": 12,
+          "opp": "Northwestern",
+          "oppId": "northwestern",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-11-21T17:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 17,
+          "homeScore": 20
+        },
+        {
+          "wk": 13,
+          "opp": "Wisconsin",
+          "oppId": "wisconsin",
+          "oppConf": "Big Ten",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-28T00:30:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 5,
+          "homeScore": 28
+        }
+      ],
+      "nextGame": null,
+      "bubbleNote": null
+    },
+    "georgia-tech": {
+      "name": "Georgia Tech",
+      "conf": "ACC",
+      "wins": 3,
+      "losses": 9,
+      "sp": 112,
+      "fpi": 89,
+      "elo": 107,
+      "hasLogo": true,
+      "ap": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coaches": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cfp": [
+        null,
         null,
         null,
         null,
@@ -15436,6 +14057,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -15452,9 +14074,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -15631,224 +14255,6 @@
       "nextGame": null,
       "bubbleNote": null
     },
-    "minnesota": {
-      "name": "Minnesota",
-      "conf": "Big Ten",
-      "wins": 6,
-      "losses": 6,
-      "sp": 84,
-      "fpi": 68,
-      "elo": 83,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Eastern Illinois",
-          "oppId": "eastern-illinois",
-          "oppConf": "OVC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-04T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 59
-        },
-        {
-          "wk": 2,
-          "opp": "Mississippi State",
-          "oppId": "mississippi-state",
-          "oppConf": "SEC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-12T19:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 38,
-          "homeScore": 13
-        },
-        {
-          "wk": 3,
-          "opp": "Akron",
-          "oppId": "akron",
-          "oppConf": "Mid-American",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-19T16:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 7,
-          "homeScore": 41
-        },
-        {
-          "wk": 4,
-          "opp": "Washington",
-          "oppId": "washington",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-09-27T03:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 27,
-          "homeScore": 24
-        },
-        {
-          "wk": 5,
-          "opp": "Michigan",
-          "oppId": "michigan",
-          "oppConf": "Big Ten",
-          "oppRank": 24,
-          "homeAway": "home",
-          "when": "2026-10-03T16:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 14,
-          "homeScore": 20
-        },
-        {
-          "wk": 6,
-          "opp": "Purdue",
-          "oppId": "purdue",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-11T00:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 13,
-          "homeScore": 41
-        },
-        {
-          "wk": 8,
-          "opp": "Iowa",
-          "oppId": "iowa",
-          "oppConf": "Big Ten",
-          "oppRank": 15,
-          "homeAway": "home",
-          "when": "2026-10-24T19:30:00.000Z",
-          "res": "W",
-          "tag": "quality",
-          "awayScore": 10,
-          "homeScore": 13
-        },
-        {
-          "wk": 9,
-          "opp": "Indiana",
-          "oppId": "indiana",
-          "oppConf": "Big Ten",
-          "oppRank": 4,
-          "homeAway": "away",
-          "when": "2026-10-31T19:30:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 16,
-          "homeScore": 23
-        },
-        {
-          "wk": 10,
-          "opp": "UCLA",
-          "oppId": "ucla",
-          "oppConf": "Big Ten",
-          "oppRank": 5,
-          "homeAway": "home",
-          "when": "2026-11-07T17:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 34,
-          "homeScore": 20
-        },
-        {
-          "wk": 11,
-          "opp": "Penn State",
-          "oppId": "penn-state",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-15T00:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 14,
-          "homeScore": 42
-        },
-        {
-          "wk": 12,
-          "opp": "Northwestern",
-          "oppId": "northwestern",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-21T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 17,
-          "homeScore": 20
-        },
-        {
-          "wk": 13,
-          "opp": "Wisconsin",
-          "oppId": "wisconsin",
-          "oppConf": "Big Ten",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-28T00:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 5,
-          "homeScore": 28
-        }
-      ],
-      "nextGame": null,
-      "bubbleNote": null
-    },
     "illinois": {
       "name": "Illinois",
       "conf": "Big Ten",
@@ -15872,6 +14278,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -15888,9 +14295,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -16090,6 +14499,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -16106,9 +14516,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -16285,224 +14697,6 @@
       "nextGame": null,
       "bubbleNote": null
     },
-    "kansas": {
-      "name": "Kansas",
-      "conf": "Big 12",
-      "wins": 4,
-      "losses": 8,
-      "sp": 57,
-      "fpi": 40,
-      "elo": 42,
-      "hasLogo": true,
-      "ap": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "coaches": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "cfp": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "games": [
-        {
-          "wk": 1,
-          "opp": "Long Island University",
-          "oppId": "long-island-university",
-          "oppConf": "NEC",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-05T00:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 6,
-          "homeScore": 51
-        },
-        {
-          "wk": 2,
-          "opp": "Missouri",
-          "oppId": "missouri",
-          "oppConf": "SEC",
-          "oppRank": 23,
-          "homeAway": "home",
-          "when": "2026-09-12T00:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 38,
-          "homeScore": 21
-        },
-        {
-          "wk": 3,
-          "opp": "Arizona State",
-          "oppId": "arizona-state",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-09-19T16:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 24,
-          "homeScore": 17
-        },
-        {
-          "wk": 5,
-          "opp": "Middle Tennessee",
-          "oppId": "middle-tennessee",
-          "oppConf": "Conference USA",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-03T16:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 0,
-          "homeScore": 55
-        },
-        {
-          "wk": 6,
-          "opp": "Utah",
-          "oppId": "utah",
-          "oppConf": "Big 12",
-          "oppRank": 12,
-          "homeAway": "away",
-          "when": "2026-10-11T00:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 24,
-          "homeScore": 41
-        },
-        {
-          "wk": 7,
-          "opp": "Kansas State",
-          "oppId": "kansas-state",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-17T16:00:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 24,
-          "homeScore": 35
-        },
-        {
-          "wk": 8,
-          "opp": "Baylor",
-          "oppId": "baylor",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-10-24T17:00:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 24,
-          "homeScore": 25
-        },
-        {
-          "wk": 9,
-          "opp": "TCU",
-          "oppId": "tcu",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-10-31T19:30:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 16,
-          "homeScore": 22
-        },
-        {
-          "wk": 10,
-          "opp": "UCF",
-          "oppId": "ucf",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "home",
-          "when": "2026-11-07T20:45:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 33,
-          "homeScore": 32
-        },
-        {
-          "wk": 11,
-          "opp": "West Virginia",
-          "oppId": "west-virginia",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-14T20:30:00.000Z",
-          "res": "W",
-          "tag": "",
-          "awayScore": 37,
-          "homeScore": 14
-        },
-        {
-          "wk": 12,
-          "opp": "BYU",
-          "oppId": "byu",
-          "oppConf": "Big 12",
-          "oppRank": 12,
-          "homeAway": "home",
-          "when": "2026-11-21T17:00:00.000Z",
-          "res": "L",
-          "tag": "",
-          "awayScore": 31,
-          "homeScore": 29
-        },
-        {
-          "wk": 13,
-          "opp": "Oklahoma State",
-          "oppId": "oklahoma-state",
-          "oppConf": "Big 12",
-          "oppRank": null,
-          "homeAway": "away",
-          "when": "2026-11-28T23:15:00.000Z",
-          "res": "L",
-          "tag": "bad",
-          "awayScore": 47,
-          "homeScore": 49
-        }
-      ],
-      "nextGame": null,
-      "bubbleNote": null
-    },
     "michigan-state": {
       "name": "Michigan State",
       "conf": "Big Ten",
@@ -16526,6 +14720,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -16542,9 +14737,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -16721,16 +14918,17 @@
       "nextGame": null,
       "bubbleNote": null
     },
-    "west-virginia": {
-      "name": "West Virginia",
+    "kansas": {
+      "name": "Kansas",
       "conf": "Big 12",
-      "wins": 5,
-      "losses": 7,
-      "sp": 94,
-      "fpi": 64,
-      "elo": 98,
+      "wins": 4,
+      "losses": 8,
+      "sp": 57,
+      "fpi": 40,
+      "elo": 42,
       "hasLogo": true,
       "ap": [
+        null,
         null,
         null,
         null,
@@ -16760,9 +14958,232 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "games": [
+        {
+          "wk": 1,
+          "opp": "Long Island University",
+          "oppId": "long-island-university",
+          "oppConf": "NEC",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-05T00:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 6,
+          "homeScore": 51
+        },
+        {
+          "wk": 2,
+          "opp": "Missouri",
+          "oppId": "missouri",
+          "oppConf": "SEC",
+          "oppRank": 23,
+          "homeAway": "home",
+          "when": "2026-09-12T00:00:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 38,
+          "homeScore": 21
+        },
+        {
+          "wk": 3,
+          "opp": "Arizona State",
+          "oppId": "arizona-state",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-09-19T16:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 24,
+          "homeScore": 17
+        },
+        {
+          "wk": 5,
+          "opp": "Middle Tennessee",
+          "oppId": "middle-tennessee",
+          "oppConf": "Conference USA",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-10-03T16:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 0,
+          "homeScore": 55
+        },
+        {
+          "wk": 6,
+          "opp": "Utah",
+          "oppId": "utah",
+          "oppConf": "Big 12",
+          "oppRank": 12,
+          "homeAway": "away",
+          "when": "2026-10-11T00:00:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 24,
+          "homeScore": 41
+        },
+        {
+          "wk": 7,
+          "opp": "Kansas State",
+          "oppId": "kansas-state",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-17T16:00:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 24,
+          "homeScore": 35
+        },
+        {
+          "wk": 8,
+          "opp": "Baylor",
+          "oppId": "baylor",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-10-24T17:00:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 24,
+          "homeScore": 25
+        },
+        {
+          "wk": 9,
+          "opp": "TCU",
+          "oppId": "tcu",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-10-31T19:30:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 16,
+          "homeScore": 22
+        },
+        {
+          "wk": 10,
+          "opp": "UCF",
+          "oppId": "ucf",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "home",
+          "when": "2026-11-07T20:45:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 33,
+          "homeScore": 32
+        },
+        {
+          "wk": 11,
+          "opp": "West Virginia",
+          "oppId": "west-virginia",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-14T20:30:00.000Z",
+          "res": "W",
+          "tag": "",
+          "awayScore": 37,
+          "homeScore": 14
+        },
+        {
+          "wk": 12,
+          "opp": "BYU",
+          "oppId": "byu",
+          "oppConf": "Big 12",
+          "oppRank": 12,
+          "homeAway": "home",
+          "when": "2026-11-21T17:00:00.000Z",
+          "res": "L",
+          "tag": "",
+          "awayScore": 31,
+          "homeScore": 29
+        },
+        {
+          "wk": 13,
+          "opp": "Oklahoma State",
+          "oppId": "oklahoma-state",
+          "oppConf": "Big 12",
+          "oppRank": null,
+          "homeAway": "away",
+          "when": "2026-11-28T23:15:00.000Z",
+          "res": "L",
+          "tag": "bad",
+          "awayScore": 47,
+          "homeScore": 49
+        }
+      ],
+      "nextGame": null,
+      "bubbleNote": null
+    },
+    "west-virginia": {
+      "name": "West Virginia",
+      "conf": "Big 12",
+      "wins": 5,
+      "losses": 7,
+      "sp": 94,
+      "fpi": 64,
+      "elo": 98,
+      "hasLogo": true,
+      "ap": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coaches": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "cfp": [
+        null,
         null,
         null,
         null,
@@ -16962,6 +15383,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -16978,9 +15400,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -17180,6 +15604,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -17196,9 +15621,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -17398,6 +15825,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -17414,9 +15842,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -17616,6 +16046,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -17632,9 +16063,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -17834,6 +16267,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -17850,9 +16284,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -18052,6 +16488,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -18068,9 +16505,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -18270,6 +16709,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -18286,9 +16726,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -18488,6 +16930,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -18504,9 +16947,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -18706,6 +17151,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -18722,9 +17168,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -18924,6 +17372,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -18940,9 +17389,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -19142,6 +17593,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -19158,9 +17610,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -19360,6 +17814,7 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "coaches": [
@@ -19376,9 +17831,11 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "cfp": [
+        null,
         null,
         null,
         null,
@@ -19558,209 +18015,20 @@
   },
   "allGames": [
     {
-      "id": "2026-wk14-jacksonville-state-liberty",
-      "cfbdId": 401869535,
-      "away": "jacksonville-state",
+      "id": "2026-wk15-navy-army",
+      "cfbdId": 401862844,
+      "away": "navy",
       "awayRank": null,
-      "home": "liberty",
+      "home": "army",
       "homeRank": null,
-      "when": "2026-12-04T23:00:00.000Z",
-      "spread": "Liberty -13.5",
-      "ou": 50.5,
-      "network": "CBSSN",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 20,
-      "homeScore": 17,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-louisiana-tech-georgia-southern",
-      "cfbdId": 401869546,
-      "away": "louisiana-tech",
-      "awayRank": null,
-      "home": "georgia-southern",
-      "homeRank": null,
-      "when": "2026-12-05T00:00:00.000Z",
-      "spread": "Georgia Southern -3.5",
-      "ou": 50.5,
-      "network": "ESPN",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 17,
-      "homeScore": 41,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-san-diego-state-boise-state",
-      "cfbdId": 401869542,
-      "away": "san-diego-state",
-      "awayRank": null,
-      "home": "boise-state",
-      "homeRank": null,
-      "when": "2026-12-05T01:00:00.000Z",
-      "spread": "Boise State -17.5",
-      "ou": 55.5,
+      "when": "2026-12-12T20:00:00.000Z",
+      "spread": "Army -1.5",
+      "ou": 38.5,
       "network": "CBS",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 17,
-      "homeScore": 28,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-texas-tech-utah",
-      "cfbdId": 401869533,
-      "away": "texas-tech",
-      "awayRank": 9,
-      "home": "utah",
-      "homeRank": 2,
-      "when": "2026-12-05T01:00:00.000Z",
-      "spread": "Utah -1.5",
-      "ou": 62.5,
-      "network": "ABC",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 33,
-      "homeScore": 34,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-north-dakota-state-new-mexico",
-      "cfbdId": 401874049,
-      "away": "north-dakota-state",
-      "awayRank": null,
-      "home": "new-mexico",
-      "homeRank": null,
-      "when": "2026-12-05T02:00:00.000Z",
-      "spread": "New Mexico -9.5",
-      "ou": 37.5,
-      "network": "Fox",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 27,
-      "homeScore": 30,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-wake-forest-miami",
-      "cfbdId": 401858318,
-      "away": "wake-forest",
-      "awayRank": 7,
-      "home": "miami",
-      "homeRank": 6,
-      "when": "2026-12-05T17:00:00.000Z",
-      "spread": "Miami -3",
-      "ou": 58.5,
-      "network": "ABC",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 34,
-      "homeScore": 31,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-toledo-buffalo",
-      "cfbdId": 401869536,
-      "away": "toledo",
-      "awayRank": null,
-      "home": "buffalo",
-      "homeRank": null,
-      "when": "2026-12-05T17:00:00.000Z",
-      "spread": "Toledo -8.5",
-      "ou": 49.5,
-      "network": "ESPN",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 17,
-      "homeScore": 16,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-texas-georgia",
-      "cfbdId": 401869545,
-      "away": "texas",
-      "awayRank": 3,
-      "home": "georgia",
-      "homeRank": 1,
-      "when": "2026-12-05T21:00:00.000Z",
-      "spread": "Georgia -7.5",
-      "ou": 43.5,
-      "network": "ABC",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 17,
-      "homeScore": 34,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-north-texas-utsa",
-      "cfbdId": 401869532,
-      "away": "north-texas",
-      "awayRank": null,
-      "home": "utsa",
-      "homeRank": null,
-      "when": "2026-12-06T01:00:00.000Z",
-      "spread": "UTSA -4.5",
-      "ou": 57.5,
-      "network": "ABC",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 38,
-      "homeScore": 39,
-      "period": null,
-      "clock": null,
-      "stakesScore": null,
-      "blurb": null,
-      "blurbSource": null
-    },
-    {
-      "id": "2026-wk14-ucla-indiana",
-      "cfbdId": 401869534,
-      "away": "ucla",
-      "awayRank": 14,
-      "home": "indiana",
-      "homeRank": 11,
-      "when": "2026-12-06T01:00:00.000Z",
-      "spread": "Indiana -14",
-      "ou": 40.5,
-      "network": "Fox",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 21,
-      "homeScore": 31,
+      "rivalry": true,
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
       "period": null,
       "clock": null,
       "stakesScore": null,
@@ -19770,202 +18038,85 @@
   ],
   "games": [
     {
-      "id": "2026-wk14-texas-georgia",
-      "cfbdId": 401869545,
-      "away": "texas",
-      "awayRank": 3,
-      "home": "georgia",
-      "homeRank": 1,
-      "when": "2026-12-05T21:00:00.000Z",
-      "spread": "Georgia -7.5",
-      "ou": 43.5,
-      "network": "ABC",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 17,
-      "homeScore": 34,
-      "period": null,
-      "clock": null,
-      "stakesScore": 19,
-      "blurb": "Georgia closed the SEC title game era with a 34-17 win over Texas, breaking it open behind Sacovie White-Helton's 56-yard punt return score and a pair of second-quarter touchdowns from Gunner Stockton. Arch Manning's 20-yard run and a 20-yard strike to Ryan Wingo cut a 21-point hole to seven, but Peyton Woodring's 29-yard field goal and Dwight Phillips Jr.'s 9-yard run slammed the door, with Texas losing the turnover battle 2-1.",
-      "blurbSource": "llm"
-    },
-    {
-      "id": "2026-wk14-texas-tech-utah",
-      "cfbdId": 401869533,
-      "away": "texas-tech",
-      "awayRank": 9,
-      "home": "utah",
-      "homeRank": 2,
-      "when": "2026-12-05T01:00:00.000Z",
-      "spread": "Utah -1.5",
-      "ou": 62.5,
-      "network": "ABC",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 33,
-      "homeScore": 34,
-      "period": null,
-      "clock": null,
-      "stakesScore": 16.81,
-      "blurb": "Utah came all the way back from down 33-14 late in the third to stun Texas Tech 34-33 on Devon Dampier's 5-yard touchdown pass to Wayshawn Parker with three seconds left, capping his fourth TD throw of the night. The Utah defense forced four straight three-and-outs to set up the winning 13-play, 69-yard drive, and the undefeated Utes (13-0) head to the CFP as Big 12 champs after a game the 1.5-point line never hinted at.",
-      "blurbSource": "llm"
-    },
-    {
-      "id": "2026-wk14-ucla-indiana",
-      "cfbdId": 401869534,
-      "away": "ucla",
-      "awayRank": 14,
-      "home": "indiana",
-      "homeRank": 11,
-      "when": "2026-12-06T01:00:00.000Z",
-      "spread": "Indiana -14",
-      "ou": 40.5,
-      "network": "Fox",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 21,
-      "homeScore": 31,
-      "period": null,
-      "clock": null,
-      "stakesScore": 13.41,
-      "blurb": "Indiana won its second straight Big Ten title and a third consecutive playoff berth, grinding out a 31-21 win over UCLA in Indianapolis. Lee Beebe Jr. punched in a 1-yard score, Isaiah Jones took a fumble back 27 yards, and Josh Hoover's two touchdown passes -- capped by a 43-yarder to Tyler Morris -- answered every UCLA push, including Sammy Omosigho's 57-yard fumble return that opened the scoring. Curt Cignetti's 38th win in three seasons leaves the Hoosiers making their case to host a first-round game.",
-      "blurbSource": "llm"
-    },
-    {
-      "id": "2026-wk14-wake-forest-miami",
-      "cfbdId": 401858318,
-      "away": "wake-forest",
-      "awayRank": 7,
-      "home": "miami",
-      "homeRank": 6,
-      "when": "2026-12-05T17:00:00.000Z",
-      "spread": "Miami -3",
-      "ou": 58.5,
-      "network": "ABC",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 34,
-      "homeScore": 31,
-      "period": null,
-      "clock": null,
-      "stakesScore": 11.7,
-      "blurb": "Wake Forest rallied past Miami 34-31 in Charlotte to claim the ACC title and a playoff spot, with Gio Lopez throwing for 206 yards and two scores and running for 82 more plus a touchdown to take MVP honors. The turning point came with six minutes left and the game tied, when Mario Cristobal waved off a 35-yard field goal and the Deacons sniffed out the fake, stuffing kicker Jake Weinberg for a loss. Connor Calvert's 45-yarder with 1:49 to play -- his longest of the season -- finished a 10th straight win for a team picked 13th in the league in August.",
-      "blurbSource": "llm"
-    },
-    {
-      "id": "2026-wk14-jacksonville-state-liberty",
-      "cfbdId": 401869535,
-      "away": "jacksonville-state",
+      "id": "2026-wk15-navy-army",
+      "cfbdId": 401862844,
+      "away": "navy",
       "awayRank": null,
-      "home": "liberty",
+      "home": "army",
       "homeRank": null,
-      "when": "2026-12-04T23:00:00.000Z",
-      "spread": "Liberty -13.5",
-      "ou": 50.5,
-      "network": "CBSSN",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 20,
-      "homeScore": 17,
+      "when": "2026-12-12T20:00:00.000Z",
+      "spread": "Army -1.5",
+      "ou": 38.5,
+      "network": "CBS",
+      "rivalry": true,
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
       "period": null,
       "clock": null,
-      "stakesScore": 0,
-      "blurb": "Jacksonville State erased a 17-3 hole with 17 unanswered points, getting touchdown runs from Justus Savage and Caden Creel before Garrison Rippa's 37-yard field goal finished off a 20-17 upset of 13.5-point favorite Liberty. Kam Davis scored both Flames touchdowns, but Liberty didn't put up a point after the third quarter.",
-      "blurbSource": "llm"
-    },
-    {
-      "id": "2026-wk14-louisiana-tech-georgia-southern",
-      "cfbdId": 401869546,
-      "away": "louisiana-tech",
-      "awayRank": null,
-      "home": "georgia-southern",
-      "homeRank": null,
-      "when": "2026-12-05T00:00:00.000Z",
-      "spread": "Georgia Southern -3.5",
-      "ou": 50.5,
-      "network": "ESPN",
-      "rivalry": false,
-      "status": "final",
-      "awayScore": 17,
-      "homeScore": 41,
-      "period": null,
-      "clock": null,
-      "stakesScore": 0,
-      "blurb": "Georgia Southern rolled to the Sun Belt title with a 41-17 win over Louisiana Tech, their second meeting in six days, behind Max Johnson's 309 passing yards and two touchdowns and Alex Taylor's 91 yards and two scores. A 14-0 burst late in the third — Tyrese Woodgett's 65-yard run and MJ Stroud's 47-yard pick-six — blew it open and pushed the Eagles' win streak to seven.",
+      "stakesScore": 3,
+      "blurb": "Army-Navy closes the season as a true coin flip, with the Black Knights laying just 1.5 at home and ESPN's model splitting it 54-46 in their favor. The total sits at 38.5, which tells you everything about how these two intend to play it.",
       "blurbSource": "llm"
     }
   ],
   "predictions": [
     {
       "teamId": "ucla",
-      "score": 12.6,
-      "blurb": "UCLA tumbles from No. 9 to No. 14, and the analytics aren't buying the Bruins either -- SP+ has them 21st and FPI all the way down at 33rd.",
-      "blurbSource": "llm"
-    },
-    {
-      "teamId": "alabama",
-      "score": 12.4,
-      "blurb": "Alabama's slide from No. 6 to No. 13 looks harsher than the numbers say: both SP+ and FPI still peg the Tide sixth in the country.",
+      "score": 10.15,
+      "blurb": "UCLA slips a spot to No. 15, and the advanced numbers aren't rushing to defend the Bruins -- SP+ has them 21st and FPI all the way down at 33rd.",
       "blurbSource": "llm"
     },
     {
       "teamId": "oklahoma",
-      "score": 10.9,
-      "blurb": "Oklahoma nudges up two spots to No. 15, though the models are split -- FPI has the Sooners 19th while SP+ is far more skeptical at 35th.",
+      "score": 9.6,
+      "blurb": "Oklahoma nudges up to No. 14, though the models can't agree on the Sooners: FPI likes them 19th, SP+ has them just 35th.",
+      "blurbSource": "llm"
+    },
+    {
+      "teamId": "ohio-state",
+      "score": 8.43,
+      "blurb": "Ohio State holds at No. 20 in the poll while the computers scream that it's far too low -- SP+ ranks the Buckeyes 4th and FPI 3rd.",
+      "blurbSource": "llm"
+    },
+    {
+      "teamId": "wake-forest",
+      "score": 8.38,
+      "blurb": "Wake Forest jumps from 7th to 4th, and the metrics back the climb with SP+ placing the Demon Deacons 2nd nationally and FPI 7th.",
       "blurbSource": "llm"
     },
     {
       "teamId": "usc",
-      "score": 9.73,
-      "blurb": "USC climbs from No. 15 to No. 12, roughly in line with the advanced numbers, which slot the Trojans 18th in SP+ and 17th in FPI.",
-      "blurbSource": "llm"
-    },
-    {
-      "teamId": "oregon",
-      "score": 9.55,
-      "blurb": "Oregon drops five spots to No. 17, but the metrics think the Ducks belong higher -- 15th in SP+ and 11th in FPI.",
+      "score": 7.48,
+      "blurb": "USC stays put at No. 12, right in line with the models -- SP+ has the Trojans 18th and FPI 17th.",
       "blurbSource": "llm"
     }
   ],
   "rankedNextGames": [],
   "fieldStorylines": [
     {
-      "id": "conf-race-acc",
-      "type": "conf-race-gap",
-      "conf": "ACC",
-      "leaderId": "miami",
-      "leaderRank": 6,
-      "chaserId": "wake-forest",
-      "chaserRank": 7,
-      "gap": 1,
-      "score": 9,
-      "blurb": "The ACC's automatic bid is a one-spot argument: No. 6 Miami sits just ahead of No. 7 Wake Forest, with nothing separating the league's top two.",
-      "blurbSource": "llm"
-    },
-    {
       "id": "conf-race-big-ten",
       "type": "conf-race-gap",
       "conf": "Big Ten",
-      "leaderId": "iowa",
-      "leaderRank": 10,
-      "chaserId": "indiana",
+      "leaderId": "indiana",
+      "leaderRank": 9,
+      "chaserId": "iowa",
       "chaserRank": 11,
-      "gap": 1,
-      "score": 9,
-      "blurb": "Big Ten leader Iowa holds the No. 10 spot by a single rung over No. 11 Indiana -- about as tight as an automatic-bid race gets.",
+      "gap": 2,
+      "score": 8,
+      "blurb": "The Big Ten's auto bid is the tightest race on the board: No. 9 Indiana leads with No. 11 Iowa just two spots back and well within striking distance.",
       "blurbSource": "llm"
     },
     {
-      "id": "matchup-2026-wk14-texas-georgia",
-      "type": "bye-line-matchup",
-      "gameId": "2026-wk14-texas-georgia",
-      "awayId": "texas",
-      "awayRank": 3,
-      "homeId": "georgia",
-      "homeRank": 1,
-      "score": 9,
-      "blurb": "No. 1 Georgia and No. 3 Texas met with first-round byes on the line, and the Bulldogs' 34-17 win cemented their spot atop the bracket while leaving the three-loss Longhorns sweating out Sunday's seeding.",
+      "id": "conf-race-acc",
+      "type": "conf-race-gap",
+      "conf": "ACC",
+      "leaderId": "wake-forest",
+      "leaderRank": 4,
+      "chaserId": "miami",
+      "chaserRank": 7,
+      "gap": 3,
+      "score": 7,
+      "blurb": "Wake Forest sits atop the ACC at No. 4 with No. 7 Miami three spots behind -- close enough that one slip flips the league's automatic bid.",
       "blurbSource": "llm"
     },
     {
@@ -19975,10 +18126,23 @@
       "leaderId": "georgia",
       "leaderRank": 1,
       "chaserId": "texas",
-      "chaserRank": 3,
-      "gap": 2,
-      "score": 8,
-      "blurb": "The SEC's automatic bid race came down to the top-ranked Bulldogs and No. 3 Texas, just two spots apart in the field -- and Georgia settled it in Atlanta.",
+      "chaserRank": 5,
+      "gap": 4,
+      "score": 6,
+      "blurb": "Georgia owns the SEC's top spot at No. 1, but No. 5 Texas is only four spots back and very much alive for the league's auto bid.",
+      "blurbSource": "llm"
+    },
+    {
+      "id": "conf-race-big-12",
+      "type": "conf-race-gap",
+      "conf": "Big 12",
+      "leaderId": "utah",
+      "leaderRank": 2,
+      "chaserId": "byu",
+      "chaserRank": 8,
+      "gap": 6,
+      "score": 4,
+      "blurb": "The Big 12 is the least suspenseful of the four races: No. 2 Utah holds a six-spot cushion over No. 8 BYU for the automatic bid.",
       "blurbSource": "llm"
     }
   ]

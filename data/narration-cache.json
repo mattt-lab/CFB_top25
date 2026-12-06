@@ -1,81 +1,61 @@
 {
  "promptKey": "769284c8174095f6",
  "items": {
-  "games:2026-wk14-texas-tech-utah": {
-   "hash": "6d6902e7ae23a082",
-   "blurb": "Utah came all the way back from down 33-14 late in the third to stun Texas Tech 34-33 on Devon Dampier's 5-yard touchdown pass to Wayshawn Parker with three seconds left, capping his fourth TD throw of the night. The Utah defense forced four straight three-and-outs to set up the winning 13-play, 69-yard drive, and the undefeated Utes (13-0) head to the CFP as Big 12 champs after a game the 1.5-point line never hinted at."
-  },
-  "games:2026-wk14-ucla-indiana": {
-   "hash": "0fe38c7fdd3f1b64",
-   "blurb": "Indiana won its second straight Big Ten title and a third consecutive playoff berth, grinding out a 31-21 win over UCLA in Indianapolis. Lee Beebe Jr. punched in a 1-yard score, Isaiah Jones took a fumble back 27 yards, and Josh Hoover's two touchdown passes -- capped by a 43-yarder to Tyler Morris -- answered every UCLA push, including Sammy Omosigho's 57-yard fumble return that opened the scoring. Curt Cignetti's 38th win in three seasons leaves the Hoosiers making their case to host a first-round game."
-  },
-  "games:2026-wk14-wake-forest-miami": {
-   "hash": "e3ad8e04a74a9d8c",
-   "blurb": "Wake Forest rallied past Miami 34-31 in Charlotte to claim the ACC title and a playoff spot, with Gio Lopez throwing for 206 yards and two scores and running for 82 more plus a touchdown to take MVP honors. The turning point came with six minutes left and the game tied, when Mario Cristobal waved off a 35-yard field goal and the Deacons sniffed out the fake, stuffing kicker Jake Weinberg for a loss. Connor Calvert's 45-yarder with 1:49 to play -- his longest of the season -- finished a 10th straight win for a team picked 13th in the league in August."
-  },
-  "games:2026-wk14-jacksonville-state-liberty": {
-   "hash": "1b6bb5117ed1d15a",
-   "blurb": "Jacksonville State erased a 17-3 hole with 17 unanswered points, getting touchdown runs from Justus Savage and Caden Creel before Garrison Rippa's 37-yard field goal finished off a 20-17 upset of 13.5-point favorite Liberty. Kam Davis scored both Flames touchdowns, but Liberty didn't put up a point after the third quarter."
-  },
-  "games:2026-wk14-louisiana-tech-georgia-southern": {
-   "hash": "a291f8b8b7d0814d",
-   "blurb": "Georgia Southern rolled to the Sun Belt title with a 41-17 win over Louisiana Tech, their second meeting in six days, behind Max Johnson's 309 passing yards and two touchdowns and Alex Taylor's 91 yards and two scores. A 14-0 burst late in the third — Tyrese Woodgett's 65-yard run and MJ Stroud's 47-yard pick-six — blew it open and pushed the Eagles' win streak to seven."
-  },
-  "fieldStorylines:conf-race-acc": {
-   "hash": "eeb903bbbafb9210",
-   "blurb": "The ACC's automatic bid is a one-spot argument: No. 6 Miami sits just ahead of No. 7 Wake Forest, with nothing separating the league's top two."
-  },
-  "fieldStorylines:conf-race-big-ten": {
-   "hash": "278ac5b1d692e691",
-   "blurb": "Big Ten leader Iowa holds the No. 10 spot by a single rung over No. 11 Indiana -- about as tight as an automatic-bid race gets."
-  },
-  "bubbleNotes:oklahoma": {
-   "hash": "feed278bcbc0ca58",
-   "blurb": "Oklahoma is trending the right way, moving up two spots to the 15 seed, but it's still three spots out of the field."
-  },
-  "bubbleNotes:alabama": {
-   "hash": "2e0c11772d7c6835",
-   "blurb": "Alabama tumbled seven spots to the 13 seed and now sits just one spot outside the field -- close enough to get back in, but falling fast."
-  },
-  "bubbleNotes:ucla": {
-   "hash": "63d593b1271d2d0f",
-   "blurb": "UCLA is the 14 seed and two spots outside the field after dropping five places -- the arrow is pointing the wrong way, and the Bruins' most recent test came against No. 11 Indiana."
-  },
   "bubbleNotes:arizona": {
    "hash": "5a5c81630e51eb5b",
    "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help."
   },
-  "games:2026-wk14-texas-georgia": {
-   "hash": "8af1c68a6377e8ee",
-   "blurb": "Georgia closed the SEC title game era with a 34-17 win over Texas, breaking it open behind Sacovie White-Helton's 56-yard punt return score and a pair of second-quarter touchdowns from Gunner Stockton. Arch Manning's 20-yard run and a 20-yard strike to Ryan Wingo cut a 21-point hole to seven, but Peyton Woodring's 29-yard field goal and Dwight Phillips Jr.'s 9-yard run slammed the door, with Texas losing the turnover battle 2-1."
+  "games:2026-wk15-navy-army": {
+   "hash": "57ae45aec4ca32f5",
+   "blurb": "Army-Navy closes the season as a true coin flip, with the Black Knights laying just 1.5 at home and ESPN's model splitting it 54-46 in their favor. The total sits at 38.5, which tells you everything about how these two intend to play it."
   },
   "predictions:ucla": {
-   "hash": "22e77edd6c7cbf4a",
-   "blurb": "UCLA tumbles from No. 9 to No. 14, and the analytics aren't buying the Bruins either -- SP+ has them 21st and FPI all the way down at 33rd."
-  },
-  "predictions:alabama": {
-   "hash": "9752ebd8ea405795",
-   "blurb": "Alabama's slide from No. 6 to No. 13 looks harsher than the numbers say: both SP+ and FPI still peg the Tide sixth in the country."
+   "hash": "86b6f5605c13e9cf",
+   "blurb": "UCLA slips a spot to No. 15, and the advanced numbers aren't rushing to defend the Bruins -- SP+ has them 21st and FPI all the way down at 33rd."
   },
   "predictions:oklahoma": {
-   "hash": "914ed71299fd8979",
-   "blurb": "Oklahoma nudges up two spots to No. 15, though the models are split -- FPI has the Sooners 19th while SP+ is far more skeptical at 35th."
+   "hash": "ce945b4fe020493c",
+   "blurb": "Oklahoma nudges up to No. 14, though the models can't agree on the Sooners: FPI likes them 19th, SP+ has them just 35th."
+  },
+  "predictions:ohio-state": {
+   "hash": "b23dd8e7268116a1",
+   "blurb": "Ohio State holds at No. 20 in the poll while the computers scream that it's far too low -- SP+ ranks the Buckeyes 4th and FPI 3rd."
+  },
+  "predictions:wake-forest": {
+   "hash": "f37d716b3ce2efab",
+   "blurb": "Wake Forest jumps from 7th to 4th, and the metrics back the climb with SP+ placing the Demon Deacons 2nd nationally and FPI 7th."
   },
   "predictions:usc": {
-   "hash": "49a780b0ef3d4fdd",
-   "blurb": "USC climbs from No. 15 to No. 12, roughly in line with the advanced numbers, which slot the Trojans 18th in SP+ and 17th in FPI."
+   "hash": "83b2641b62c967d3",
+   "blurb": "USC stays put at No. 12, right in line with the models -- SP+ has the Trojans 18th and FPI 17th."
   },
-  "predictions:oregon": {
-   "hash": "c977391c4405e3be",
-   "blurb": "Oregon drops five spots to No. 17, but the metrics think the Ducks belong higher -- 15th in SP+ and 11th in FPI."
+  "fieldStorylines:conf-race-big-ten": {
+   "hash": "dfd823fa79a76754",
+   "blurb": "The Big Ten's auto bid is the tightest race on the board: No. 9 Indiana leads with No. 11 Iowa just two spots back and well within striking distance."
   },
-  "fieldStorylines:matchup-2026-wk14-texas-georgia": {
-   "hash": "2384355eb3cbfba1",
-   "blurb": "No. 1 Georgia and No. 3 Texas met with first-round byes on the line, and the Bulldogs' 34-17 win cemented their spot atop the bracket while leaving the three-loss Longhorns sweating out Sunday's seeding."
+  "fieldStorylines:conf-race-acc": {
+   "hash": "fe21fcdeca6a3d1d",
+   "blurb": "Wake Forest sits atop the ACC at No. 4 with No. 7 Miami three spots behind -- close enough that one slip flips the league's automatic bid."
   },
   "fieldStorylines:conf-race-sec": {
-   "hash": "a34b4a9d61310432",
-   "blurb": "The SEC's automatic bid race came down to the top-ranked Bulldogs and No. 3 Texas, just two spots apart in the field -- and Georgia settled it in Atlanta."
+   "hash": "e0041a096c215335",
+   "blurb": "Georgia owns the SEC's top spot at No. 1, but No. 5 Texas is only four spots back and very much alive for the league's auto bid."
+  },
+  "fieldStorylines:conf-race-big-12": {
+   "hash": "8bb48ffac75b76b6",
+   "blurb": "The Big 12 is the least suspenseful of the four races: No. 2 Utah holds a six-spot cushion over No. 8 BYU for the automatic bid."
+  },
+  "bubbleNotes:oklahoma": {
+   "hash": "e84af3b78121f66e",
+   "blurb": "Oklahoma is trending the right way, climbing a spot to the 14 seed, but the Sooners still sit two spots outside the field."
+  },
+  "bubbleNotes:alabama": {
+   "hash": "93ecaa7e1cec78bd",
+   "blurb": "Alabama holds steady at the 13 seed, one spot shy of the field -- the closest team on the outside looking in."
+  },
+  "bubbleNotes:ucla": {
+   "hash": "b967c117fe248b87",
+   "blurb": "UCLA is sliding at the wrong time, dropping to the 15 seed and now three spots removed from the field."
   }
  }
 }
