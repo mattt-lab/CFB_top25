@@ -5,46 +5,6 @@
    "hash": "6d6902e7ae23a082",
    "blurb": "Utah came all the way back from down 33-14 late in the third to stun Texas Tech 34-33 on Devon Dampier's 5-yard touchdown pass to Wayshawn Parker with three seconds left, capping his fourth TD throw of the night. The Utah defense forced four straight three-and-outs to set up the winning 13-play, 69-yard drive, and the undefeated Utes (13-0) head to the CFP as Big 12 champs after a game the 1.5-point line never hinted at."
   },
-  "games:2026-wk14-jacksonville-state-liberty": {
-   "hash": "1b6bb5117ed1d15a",
-   "blurb": "Jacksonville State erased a 17-3 hole with 17 unanswered points, getting touchdown runs from Justus Savage and Caden Creel before Garrison Rippa's 37-yard field goal finished off a 20-17 upset of 13.5-point favorite Liberty. Kam Davis scored both Flames touchdowns, but Liberty didn't put up a point after the third quarter."
-  },
-  "games:2026-wk14-louisiana-tech-georgia-southern": {
-   "hash": "a291f8b8b7d0814d",
-   "blurb": "Georgia Southern rolled to the Sun Belt title with a 41-17 win over Louisiana Tech, their second meeting in six days, behind Max Johnson's 309 passing yards and two touchdowns and Alex Taylor's 91 yards and two scores. A 14-0 burst late in the third — Tyrese Woodgett's 65-yard run and MJ Stroud's 47-yard pick-six — blew it open and pushed the Eagles' win streak to seven."
-  },
-  "predictions:alabama": {
-   "hash": "b874854fa30c170a",
-   "blurb": "Alabama tumbled seven spots to No. 13, but the models still see a top-10 team — ninth in SP+ and sixth in FPI."
-  },
-  "predictions:oklahoma": {
-   "hash": "f74c559481461f96",
-   "blurb": "Oklahoma nudged up from 17th to 15th, with FPI (19) rating the Sooners well ahead of SP+ (34)."
-  },
-  "predictions:usc": {
-   "hash": "3f0993cf4bb2e6ee",
-   "blurb": "USC climbed three spots to No. 12, and the metrics back it up: 19th in SP+, 17th in FPI."
-  },
-  "predictions:oregon": {
-   "hash": "3af23c4aaf6c34e3",
-   "blurb": "Oregon dropped from 12th to 17th despite being the best-rated team of this group by the models, sitting 16th in SP+ and 11th in FPI."
-  },
-  "bubbleNotes:oklahoma": {
-   "hash": "feed278bcbc0ca58",
-   "blurb": "Oklahoma is trending the right way, moving up two spots to the 15 seed, but it's still three spots out of the field."
-  },
-  "bubbleNotes:alabama": {
-   "hash": "2e0c11772d7c6835",
-   "blurb": "Alabama tumbled seven spots to the 13 seed and now sits just one spot outside the field -- close enough to get back in, but falling fast."
-  },
-  "bubbleNotes:arizona": {
-   "hash": "5a5c81630e51eb5b",
-   "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help."
-  },
-  "games:2026-wk14-texas-georgia": {
-   "hash": "ea897a77ffff952f",
-   "blurb": "Georgia controlled this one from Sacovie White-Helton's 56-yard punt return score onward, pulling away 34-17 over Texas behind two Gunner Stockton touchdowns and a Dwight Phillips Jr. 9-yard run to ice it in the fourth. Arch Manning's 20-yard scramble and a 20-yard strike to Ryan Wingo kept Texas alive, but two Longhorn turnovers meant the Bulldogs covered the 7.5 with room to spare."
-  },
   "games:2026-wk14-ucla-indiana": {
    "hash": "0fe38c7fdd3f1b64",
    "blurb": "Indiana won its second straight Big Ten title and a third consecutive playoff berth, grinding out a 31-21 win over UCLA in Indianapolis. Lee Beebe Jr. punched in a 1-yard score, Isaiah Jones took a fumble back 27 yards, and Josh Hoover's two touchdown passes -- capped by a 43-yarder to Tyler Morris -- answered every UCLA push, including Sammy Omosigho's 57-yard fumble return that opened the scoring. Curt Cignetti's 38th win in three seasons leaves the Hoosiers making their case to host a first-round game."
@@ -53,9 +13,13 @@
    "hash": "e3ad8e04a74a9d8c",
    "blurb": "Wake Forest rallied past Miami 34-31 in Charlotte to claim the ACC title and a playoff spot, with Gio Lopez throwing for 206 yards and two scores and running for 82 more plus a touchdown to take MVP honors. The turning point came with six minutes left and the game tied, when Mario Cristobal waved off a 35-yard field goal and the Deacons sniffed out the fake, stuffing kicker Jake Weinberg for a loss. Connor Calvert's 45-yarder with 1:49 to play -- his longest of the season -- finished a 10th straight win for a team picked 13th in the league in August."
   },
-  "predictions:ucla": {
-   "hash": "c78bcf7149c25c4a",
-   "blurb": "UCLA slides from 9th to 14th after the Big Ten title game, and the computers were never as sold as the poll was -- SP+ has the Bruins 20th and FPI 33rd."
+  "games:2026-wk14-jacksonville-state-liberty": {
+   "hash": "1b6bb5117ed1d15a",
+   "blurb": "Jacksonville State erased a 17-3 hole with 17 unanswered points, getting touchdown runs from Justus Savage and Caden Creel before Garrison Rippa's 37-yard field goal finished off a 20-17 upset of 13.5-point favorite Liberty. Kam Davis scored both Flames touchdowns, but Liberty didn't put up a point after the third quarter."
+  },
+  "games:2026-wk14-louisiana-tech-georgia-southern": {
+   "hash": "a291f8b8b7d0814d",
+   "blurb": "Georgia Southern rolled to the Sun Belt title with a 41-17 win over Louisiana Tech, their second meeting in six days, behind Max Johnson's 309 passing yards and two touchdowns and Alex Taylor's 91 yards and two scores. A 14-0 burst late in the third — Tyrese Woodgett's 65-yard run and MJ Stroud's 47-yard pick-six — blew it open and pushed the Eagles' win streak to seven."
   },
   "fieldStorylines:conf-race-acc": {
    "hash": "eeb903bbbafb9210",
@@ -65,17 +29,53 @@
    "hash": "278ac5b1d692e691",
    "blurb": "Big Ten leader Iowa holds the No. 10 spot by a single rung over No. 11 Indiana -- about as tight as an automatic-bid race gets."
   },
-  "fieldStorylines:matchup-2026-wk14-texas-georgia": {
-   "hash": "a298890a3215a3e9",
-   "blurb": "No. 3 Texas at No. 1 Georgia put two teams squarely in the bye-line conversation on the same field, with the loser taking a real hit in the seeding picture."
+  "bubbleNotes:oklahoma": {
+   "hash": "feed278bcbc0ca58",
+   "blurb": "Oklahoma is trending the right way, moving up two spots to the 15 seed, but it's still three spots out of the field."
   },
-  "fieldStorylines:conf-race-sec": {
-   "hash": "2301e2da8d7c5c1e",
-   "blurb": "Georgia sits atop the SEC at No. 1 with No. 3 Texas two spots back -- close enough that the league's automatic bid still has a chaser."
+  "bubbleNotes:alabama": {
+   "hash": "2e0c11772d7c6835",
+   "blurb": "Alabama tumbled seven spots to the 13 seed and now sits just one spot outside the field -- close enough to get back in, but falling fast."
   },
   "bubbleNotes:ucla": {
    "hash": "63d593b1271d2d0f",
    "blurb": "UCLA is the 14 seed and two spots outside the field after dropping five places -- the arrow is pointing the wrong way, and the Bruins' most recent test came against No. 11 Indiana."
+  },
+  "bubbleNotes:arizona": {
+   "hash": "5a5c81630e51eb5b",
+   "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help."
+  },
+  "games:2026-wk14-texas-georgia": {
+   "hash": "8af1c68a6377e8ee",
+   "blurb": "Georgia closed the SEC title game era with a 34-17 win over Texas, breaking it open behind Sacovie White-Helton's 56-yard punt return score and a pair of second-quarter touchdowns from Gunner Stockton. Arch Manning's 20-yard run and a 20-yard strike to Ryan Wingo cut a 21-point hole to seven, but Peyton Woodring's 29-yard field goal and Dwight Phillips Jr.'s 9-yard run slammed the door, with Texas losing the turnover battle 2-1."
+  },
+  "predictions:ucla": {
+   "hash": "22e77edd6c7cbf4a",
+   "blurb": "UCLA tumbles from No. 9 to No. 14, and the analytics aren't buying the Bruins either -- SP+ has them 21st and FPI all the way down at 33rd."
+  },
+  "predictions:alabama": {
+   "hash": "9752ebd8ea405795",
+   "blurb": "Alabama's slide from No. 6 to No. 13 looks harsher than the numbers say: both SP+ and FPI still peg the Tide sixth in the country."
+  },
+  "predictions:oklahoma": {
+   "hash": "914ed71299fd8979",
+   "blurb": "Oklahoma nudges up two spots to No. 15, though the models are split -- FPI has the Sooners 19th while SP+ is far more skeptical at 35th."
+  },
+  "predictions:usc": {
+   "hash": "49a780b0ef3d4fdd",
+   "blurb": "USC climbs from No. 15 to No. 12, roughly in line with the advanced numbers, which slot the Trojans 18th in SP+ and 17th in FPI."
+  },
+  "predictions:oregon": {
+   "hash": "c977391c4405e3be",
+   "blurb": "Oregon drops five spots to No. 17, but the metrics think the Ducks belong higher -- 15th in SP+ and 11th in FPI."
+  },
+  "fieldStorylines:matchup-2026-wk14-texas-georgia": {
+   "hash": "2384355eb3cbfba1",
+   "blurb": "No. 1 Georgia and No. 3 Texas met with first-round byes on the line, and the Bulldogs' 34-17 win cemented their spot atop the bracket while leaving the three-loss Longhorns sweating out Sunday's seeding."
+  },
+  "fieldStorylines:conf-race-sec": {
+   "hash": "a34b4a9d61310432",
+   "blurb": "The SEC's automatic bid race came down to the top-ranked Bulldogs and No. 3 Texas, just two spots apart in the field -- and Georgia settled it in Atlanta."
   }
  }
 }
