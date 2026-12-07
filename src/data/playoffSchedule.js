@@ -24,6 +24,26 @@ export const FIRST_ROUND_GAMES = {
   },
 };
 
+// FINAL_BRACKET: the real 12-team field once Selection Day sets it, so Playoff Watch shows the
+// committee's bracket instead of its own projection (computeField in teams.js), which can't know
+// who won the title games and so can miss an unranked champion. 2026: seeds per CBS Sports and SI
+// (they agree); champions confirmed against data/current.json's title-game results (Georgia over
+// Texas, Utah over Texas Tech, Wake Forest over Miami, Indiana over UCLA, Boise State over San
+// Diego State). Boise State wasn't in the committee's final top 25 -- the 5th auto-bid put it in
+// at the 12 seed over USC, which the projection had there.
+export const FINAL_BRACKET = {
+  2026: {
+    setOn: 'Dec 6',
+    seeds: [
+      'georgia', 'utah', 'notre-dame', 'wake-forest',
+      'texas', 'tennessee', 'miami', 'byu', 'indiana', 'texas-tech', 'iowa', 'boise-state',
+    ],
+    champions: {
+      SEC: 'georgia', 'Big 12': 'utah', ACC: 'wake-forest', 'Big Ten': 'indiana', 'Pac-12': 'boise-state',
+    },
+  },
+};
+
 export function pairKey(idA, idB) {
   return [idA, idB].sort().join('|');
 }

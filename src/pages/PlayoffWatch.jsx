@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom';
 import {
   WEEK_IDX_MAX, computeField, primaryLabel, PRIMARY_SOURCE_BY_WEEK, fieldStorylines,
-  confRaceInfo, confSlugFor, PLAYOFF_PICTURE_IS_EARLY, SEASON, formatKickoff,
+  confRaceInfo, confSlugFor, PLAYOFF_PICTURE_IS_EARLY, SEASON, formatKickoff, teamById,
 } from '../data/teams.js';
-import { FIRST_ROUND_DATES, firstRoundGame } from '../data/playoffSchedule.js';
+import { FIRST_ROUND_DATES, FINAL_BRACKET, firstRoundGame } from '../data/playoffSchedule.js';
 import TeamMark from '../components/TeamMark.jsx';
 
 // "AT TENNESSEE · SAT DEC 19 · 12:00 PM · ABC/ESPN" in the viewer's local time zone (the footer
@@ -28,13 +28,33 @@ function TeamRow({ o, seedNum }) {
   );
 }
 
+// The real field from FINAL_BRACKET, in computeField's shape: { byes, seeds5to12, bubble,
+// champsByConf, allTeams }. `rank` is the team's spot in the latest ranking (null if unranked);
+// the bubble is the committee's highest-ranked teams left out.
+function finalField(final, projected) {
+  const rankOf = new Map(projected.allTeams.map((o) => [o.id, o.rank]));
+  const entry = (id) => ({ id, team: teamById(id), rank: rankOf.get(id) ?? null });
+  const seeds = final.seeds.map(entry);
+  const inField = new Set(final.seeds);
+  const champsByConf = Object.fromEntries(Object.entries(final.champions).map(([conf, id]) => [conf, entry(id)]));
+  return {
+    byes: seeds.slice(0, 4),
+    seeds5to12: seeds.slice(4, 12),
+    bubble: projected.allTeams.filter((o) => !inField.has(o.id)).slice(0, 4),
+    champsByConf,
+    allTeams: projected.allTeams,
+  };
+}
+
 export default function PlayoffWatch() {
-  const field = computeField(WEEK_IDX_MAX);
+  const projected = computeField(WEEK_IDX_MAX);
+  const final = FINAL_BRACKET[SEASON] ?? null;
+  const field = final ? finalField(final, projected) : projected;
   const weekSource = primaryLabel(PRIMARY_SOURCE_BY_WEEK[WEEK_IDX_MAX]);
-  const eyebrow = `Week ${WEEK_IDX_MAX + 1} Projection`;
+  const eyebrow = final ? `Final bracket · set ${final.setOn}` : `Week ${WEEK_IDX_MAX + 1} Projection`;
 
   const confs = Object.keys(field.champsByConf).sort(
-    (a, b) => field.champsByConf[a].rank - field.champsByConf[b].rank
+    (a, b) => (field.champsByConf[a].rank ?? 99) - (field.champsByConf[b].rank ?? 99)
   );
 
   const pairs = [[0, 7], [1, 6], [2, 5], [3, 4]];
@@ -44,7 +64,11 @@ export default function PlayoffWatch() {
       <div className="page-title">
         <div className="eyebrow">{eyebrow}</div>
         <h1>Playoff Watch</h1>
-        <p>Who's in, who's got a bye, and who's still fighting for the last spot — if the field were set today.</p>
+        <p>
+          {final
+            ? 'The 12-team field as the committee set it on Selection Day.'
+            : "Who's in, who's got a bye, and who's still fighting for the last spot — if the field were set today."}
+        </p>
       </div>
 
       {/* Same "no committee yet" condition as the footnote at the bottom of this page and the nav
@@ -59,16 +83,28 @@ export default function PlayoffWatch() {
           </span>
         </div>
       )}
-      {!PLAYOFF_PICTURE_IS_EARLY && weekSource !== 'CFP Committee' && (
+      {!final && !PLAYOFF_PICTURE_IS_EARLY && weekSource !== 'CFP Committee' && (
         <p className="footnote">
           The committee's Week {WEEK_IDX_MAX + 1} ranking comes out Tuesday night. Until then this
           projection uses the {weekSource}, which already counts last weekend's games.
         </p>
       )}
 
-      <div className="bracket-label">Conference championship races</div>
+      <div className="bracket-label">{final ? 'Conference champions — automatic bids' : 'Conference championship races'}</div>
       <div className="conf-race-grid">
-        {confs.map((conf) => {
+        {final && confs.map((conf) => {
+          const c = field.champsByConf[conf];
+          return (
+            <Link className="conf-race-card" key={conf} to={`/conference/${confSlugFor(conf)}`}>
+              <div className="cf">{conf}</div>
+              <div className="ld">{c.rank && <span className="rank-prefix">#{c.rank}</span>}<TeamMark team={c.team} />{c.team.name}</div>
+              <div className="nt">
+                {`${conf} champion · ${c.team.record}${c.rank ? '' : ' · unranked, in on the auto-bid'}`}
+              </div>
+            </Link>
+          );
+        })}
+        {!final && confs.map((conf) => {
           const { leader, chaser, gap } = confRaceInfo(conf, WEEK_IDX_MAX);
           return (
             <Link className="conf-race-card" key={conf} to={`/conference/${confSlugFor(conf)}`}>
@@ -98,7 +134,7 @@ export default function PlayoffWatch() {
               <div className="n">Seed {i + 1}</div>
               <div className="t"><TeamMark team={o.team} />{o.team.name}</div>
               <div className="c">
-                {isChamp ? `${o.team.conf} champ` : 'At-large'} · {o.team.record} · #{o.rank} overall
+                {isChamp ? `${o.team.conf} champ` : 'At-large'} · {o.team.record}{o.rank ? ` · #${o.rank} overall` : ''}
               </div>
               <div className="byetag">First-round bye</div>
             </Link>
@@ -124,21 +160,23 @@ export default function PlayoffWatch() {
         })}
       </div>
 
-      <div className="bracket-label">On the bubble — seeds 13–16</div>
+      <div className="bracket-label">{final ? 'First four out' : 'On the bubble — seeds 13–16'}</div>
       <div className="bubble-list">
         {field.bubble.map((o, i) => {
-          const seedNum = 13 + i;
+          // Final: the committee's rank (its blurbs were written about the projection, so they go).
+          const seedNum = final ? o.rank : 13 + i;
           return (
             <Link className="bubble-row" key={o.id} to={`/team/${o.id}`} state={{ from: 'playoff' }}>
               <span className="rk tabnum">{seedNum}</span>
               <TeamMark team={o.team} />
               <span className="nm">{o.team.name}</span>
-              <span className="needs">{o.team.bubbleNote?.blurb ?? ''}</span>
+              <span className="needs">{final ? o.team.record : (o.team.bubbleNote?.blurb ?? '')}</span>
             </Link>
           );
         })}
       </div>
 
+      {!final && (
       <section className="card" style={{ marginTop: 24 }}>
         <div className="panel-title">
           <div>
@@ -158,7 +196,15 @@ export default function PlayoffWatch() {
           </p>
         )}
       </section>
+      )}
 
+      {final ? (
+        <p className="footnote">
+          Field and seeds as announced by the CFP on Selection Day ({final.setOn}). The 5
+          highest-ranked conference champions get automatic bids; seeding is straight by the
+          committee's ranking, so the top 4 teams get byes whether or not they won their conference.
+        </p>
+      ) : (
       <p className="footnote">
         Seeding applies the real CFP rule (straight seeding since the 2025 season): the 5
         highest-ranked conference champions are guaranteed a spot in the field, but the 4 byes go
@@ -170,6 +216,7 @@ export default function PlayoffWatch() {
           its first ranking of the season yet, so this is a projection, not an official field.</>
         )}
       </p>
+      )}
     </div>
   );
 }
