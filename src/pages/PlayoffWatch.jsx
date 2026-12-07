@@ -1,15 +1,23 @@
 import { Link } from 'react-router-dom';
 import {
   WEEK_IDX_MAX, computeField, primaryLabel, PRIMARY_SOURCE_BY_WEEK, fieldStorylines,
-  confRaceInfo, confSlugFor, PLAYOFF_PICTURE_IS_EARLY, SEASON,
+  confRaceInfo, confSlugFor, PLAYOFF_PICTURE_IS_EARLY, SEASON, formatKickoff,
 } from '../data/teams.js';
+import { FIRST_ROUND_DATES, firstRoundGame } from '../data/playoffSchedule.js';
 import TeamMark from '../components/TeamMark.jsx';
 
-// First-round dates by season, from the CFP's published schedule (collegefootballplayoff.com,
-// announced 2026-06-01): one game Friday night, three Saturday. Which matchup plays when isn't set
-// until Selection Day, so only the window is shown. A season missing here just shows no dates --
-// add the next season's once the CFP announces it.
-const FIRST_ROUND_DATES = { 2026: 'Dec 18–19' };
+// "AT TENNESSEE · SAT DEC 19 · 12:00 PM · ABC/ESPN" in the viewer's local time zone (the footer
+// says times are local), or just "AT TENNESSEE" when this pair isn't a known real game.
+function hostLabel(host, guest) {
+  const at = `AT ${host.team.name.toUpperCase()}`;
+  const game = firstRoundGame(SEASON, host.id, guest.id);
+  if (!game) return at;
+  // Always name the date: the first round spans two days, unlike formatKickoff's same-week lists.
+  const day = new Date(game.kickoff).toLocaleString('en-US', { weekday: 'short', month: 'short', day: 'numeric' })
+    .replace(',', '').toUpperCase();
+  const time = formatKickoff(game.kickoff, true, true);
+  return `${at} · ${day} · ${time} · ${game.tv}`;
+}
 
 function TeamRow({ o, seedNum }) {
   return (
@@ -109,7 +117,7 @@ export default function PlayoffWatch() {
             <div className="matchup-card" key={ai}>
               <TeamRow o={a} seedNum={5 + ai} />
               {/* The higher seed (always `a`, seeds 5-8) hosts the first-round game on its campus. */}
-              <div className="matchup-vs">AT {a.team.name.toUpperCase()}</div>
+              <div className="matchup-vs">{hostLabel(a, b)}</div>
               <TeamRow o={b} seedNum={5 + bi} />
             </div>
           );
