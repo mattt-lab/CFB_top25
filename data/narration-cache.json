@@ -1,14 +1,6 @@
 {
  "promptKey": "769284c8174095f6",
  "items": {
-  "bubbleNotes:arizona": {
-   "hash": "5a5c81630e51eb5b",
-   "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help."
-  },
-  "games:2026-wk15-navy-army": {
-   "hash": "57ae45aec4ca32f5",
-   "blurb": "Army-Navy closes the season as a true coin flip, with the Black Knights laying just 1.5 at home and ESPN's model splitting it 54-46 in their favor. The total sits at 38.5, which tells you everything about how these two intend to play it."
-  },
   "predictions:ucla": {
    "hash": "86b6f5605c13e9cf",
    "blurb": "UCLA slips a spot to No. 15, and the advanced numbers aren't rushing to defend the Bruins -- SP+ has them 21st and FPI all the way down at 33rd."
@@ -56,6 +48,14 @@
   "bubbleNotes:ucla": {
    "hash": "b967c117fe248b87",
    "blurb": "UCLA is sliding at the wrong time, dropping to the 15 seed and now three spots removed from the field."
+  },
+  "bubbleNotes:arizona": {
+   "hash": "5a5c81630e51eb5b",
+   "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help."
+  },
+  "games:2026-wk15-navy-army": {
+   "hash": "9770904a7ef8c1d7",
+   "blurb": "Navy is a 1.5-point favorite in a rivalry game that figures to be every bit as tight as the number suggests, with a 37.5 total that says both offenses will be grinding for every yard. ESPN's model leans the other way, giving Army a 54.4% shot at home."
   }
  }
 }
