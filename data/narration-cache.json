@@ -1,10 +1,6 @@
 {
  "promptKey": "769284c8174095f6",
  "items": {
-  "games:2026-wk15-navy-army": {
-   "hash": "0db675c3631d7cb6",
-   "blurb": "Navy is a 2.5-point favorite in a rivalry game that figures to be every bit as grinding as the 37.5-point total suggests. ESPN's model leans the other way, giving Army a 54.4% shot at home, so take the number with a grain of salt and expect it to come down to a late possession."
-  },
   "predictions:ucla": {
    "hash": "86b6f5605c13e9cf",
    "blurb": "UCLA slips a spot to No. 15, and the advanced numbers aren't rushing to defend the Bruins -- SP+ has them 21st and FPI all the way down at 33rd."
@@ -56,6 +52,10 @@
   "bubbleNotes:arizona": {
    "hash": "5a5c81630e51eb5b",
    "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help."
+  },
+  "games:2026-wk15-navy-army": {
+   "hash": "a585941d7b085209",
+   "blurb": "Navy lands as a 3-point favorite in a 36.5-total game that figures to be exactly the grind the number suggests, though ESPN's model leans the other way and gives Army a 54.4% shot. Nothing about this one is settled until the fourth quarter."
   }
  }
 }
