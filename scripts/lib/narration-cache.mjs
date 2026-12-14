@@ -24,8 +24,10 @@ const sha = (s) => createHash('sha256').update(s).digest('hex').slice(0, 16);
 
 export const keyOf = (section, item) => (section === 'predictions' || section === 'bubbleNotes' ? item.teamId : item.id);
 
-export function promptKey(model, systemPrompt, tool) {
-  return sha(`${model}\n${systemPrompt}\n${JSON.stringify(tool)}`);
+// outputSpec: whatever shapes the reply -- the structured-output JSON schema since the Opus 5.5
+// migration (a tool definition before it).
+export function promptKey(model, systemPrompt, outputSpec) {
+  return sha(`${model}\n${systemPrompt}\n${JSON.stringify(outputSpec)}`);
 }
 
 function normalized(item) {

@@ -63,7 +63,7 @@ stages that are deliberately never allowed to blur together:
    rivalry, trajectory vs. the computer ratings, spread-implied competitiveness) and picks the
    handful worth surfacing.
 2. **Narration is always Claude's call, never a selection.** `scripts/narrate.mjs` hands the
-   already-selected facts to Claude (`claude-opus-5`) and asks for nothing but phrasing — it's
+   already-selected facts to Claude (`claude-opus-5-5`) and asks for nothing but phrasing — it's
    explicitly barred from inventing stats or picking what matters. Those facts are enriched first
    with real ESPN detail — an AP-sourced recap article plus scoring-play and turnover data for a
    finished game, ESPN's Matchup Predictor win probability for an upcoming one — as reference
@@ -199,7 +199,7 @@ documented in [`docs/data-schema.md`](docs/data-schema.md).
 - **React 19 + Vite**, deployed as a static build to GitHub Pages
 - **Zustand** for the one bit of client state that needs it (pinned teams)
 - **Recharts** for the ranking-history chart
-- **Anthropic SDK** (`claude-opus-5`) for narration only — never for selection or scoring
+- **Anthropic SDK** (`claude-opus-5-5`, structured outputs) for narration only — never for selection or scoring
 - **Vitest** for the pure-function test suite (helpers in `src/data/teams.js`; the `src/utils/`
   modules for live-score matching, spread parsing, the Pick 'em model, poll spreads, and the Up Next
   schedule; and the pipeline's pure `scripts/lib/` modules — ESPN matching and game stories, ranking

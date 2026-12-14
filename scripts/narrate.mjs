@@ -17,6 +17,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import { buildEventsByEspnTeamId, findEspnEventId, buildScoreboardUrls } from './lib/espn-match.mjs';
 import { buildGameStory, hasGameStory, buildPregameContext } from './lib/espn-game-story.mjs';
 import { SECTIONS, keyOf, planNarration, buildCache, promptKey, countItems } from './lib/narration-cache.mjs';
+import { MODEL, OUTPUT_SCHEMA, fetchBlurbs } from './lib/narration-request.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -27,7 +28,6 @@ const CURRENT_PATH = join(ROOT, 'data', 'current.json');
 const CACHE_PATH = join(ROOT, 'data', 'narration-cache.json');
 const espnTeamMap = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'espnTeamMap.json'), 'utf8'));
 
-const MODEL = 'claude-opus-5';
 const ESPN_SCOREBOARD_BASE_URL =
   'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=150';
 const espnSummaryUrl = (eventId) =>
@@ -294,102 +294,7 @@ playoff-contention band, where the loser takes a real hit in the field picture).
 a short read on one of the four teams currently on the playoff bubble (seed 13-16) -- their trend
 and, if known, who they play next.
 
-Return your answer via the write_blurbs tool.`;
-
-const TOOL = {
-  name: 'write_blurbs',
-  description: 'Submit the written blurbs for every game and prediction provided.',
-  input_schema: {
-    type: 'object',
-    properties: {
-      games: {
-        type: 'array',
-        items: {
-          type: 'object',
-          properties: {
-            id: { type: 'string' },
-            blurb: { type: 'string' },
-          },
-          required: ['id', 'blurb'],
-        },
-      },
-      rankedNextGames: {
-        type: 'array',
-        items: {
-          type: 'object',
-          properties: {
-            id: { type: 'string' },
-            blurb: { type: 'string' },
-          },
-          required: ['id', 'blurb'],
-        },
-      },
-      predictions: {
-        type: 'array',
-        items: {
-          type: 'object',
-          properties: {
-            teamId: { type: 'string' },
-            blurb: { type: 'string' },
-          },
-          required: ['teamId', 'blurb'],
-        },
-      },
-      fieldStorylines: {
-        type: 'array',
-        items: {
-          type: 'object',
-          properties: {
-            id: { type: 'string' },
-            blurb: { type: 'string' },
-          },
-          required: ['id', 'blurb'],
-        },
-      },
-      bubbleNotes: {
-        type: 'array',
-        items: {
-          type: 'object',
-          properties: {
-            teamId: { type: 'string' },
-            blurb: { type: 'string' },
-          },
-          required: ['teamId', 'blurb'],
-        },
-      },
-    },
-    required: ['games', 'rankedNextGames', 'predictions', 'fieldStorylines', 'bubbleNotes'],
-  },
-};
-
-async function fetchBlurbs(facts) {
-  const client = new Anthropic();
-  const response = await client.messages.create({
-    model: MODEL,
-    // 4096 (the original value) left too little headroom once real recaps started asking for 2-3
-    // sentences of actual synthesis instead of 1-2 sentences of phrasing -- Opus 5 runs extended
-    // thinking by default, and those thinking tokens draw from the same max_tokens budget as the
-    // visible text (same truncation lesson already learned the hard way in the Seahawks_HQ sibling
-    // project). This is a ceiling, not a target -- doesn't cost more unless a response actually
-    // needs the room.
-    max_tokens: 8192,
-    system: SYSTEM_PROMPT,
-    tools: [TOOL],
-    tool_choice: { type: 'tool', name: 'write_blurbs' },
-    messages: [
-      {
-        role: 'user',
-        content: `Write blurbs for these games, ranked-team next games, predictions, field storylines, and bubble notes (any section may be empty -- return an empty array for it):\n\n${JSON.stringify(facts, null, 2)}`,
-      },
-    ],
-  });
-
-  const u = response.usage ?? {};
-  console.log(`Narration usage: ${u.input_tokens ?? '?'} input / ${u.output_tokens ?? '?'} output tokens (${MODEL}).`);
-  const toolUse = response.content.find((b) => b.type === 'tool_use' && b.name === 'write_blurbs');
-  if (!toolUse) throw new Error('No write_blurbs tool call in response');
-  return toolUse.input;
-}
+Return your answer as JSON matching the provided schema.`;
 
 async function main() {
   const current = JSON.parse(readFileSync(CURRENT_PATH, 'utf8'));
@@ -412,7 +317,9 @@ async function main() {
   } catch {
     // no cache yet (first run) or unreadable -- narrate everything
   }
-  const key = promptKey(MODEL, SYSTEM_PROMPT, TOOL);
+  // The schema stands in for the old tool definition: changing the model, prompt or schema
+  // regenerates every blurb once.
+  const key = promptKey(MODEL, SYSTEM_PROMPT, OUTPUT_SCHEMA);
   const plan = planNarration(facts, cache, key);
   const total = countItems(facts);
   const pending = countItems(plan.toNarrate);
@@ -423,7 +330,7 @@ async function main() {
     console.log(total === 0 ? 'Nothing to narrate.' : 'Every blurb is unchanged -- no API call.');
   } else {
     try {
-      fresh = await fetchBlurbs(plan.toNarrate);
+      fresh = await fetchBlurbs(new Anthropic(), SYSTEM_PROMPT, plan.toNarrate);
     } catch (err) {
       console.error(`Narration API call failed, falling back to deterministic blurbs for the changed items: ${err.message}`);
     }
