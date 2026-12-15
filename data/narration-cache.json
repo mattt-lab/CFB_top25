@@ -1,61 +1,61 @@
 {
- "promptKey": "769284c8174095f6",
+ "promptKey": "4b41db82c559e220",
  "items": {
   "games:2026-wk15-navy-army": {
-   "hash": "1e171a49c23524a3",
-   "blurb": "Army took down Navy 27-24 in a rivalry game that lived up to its billing, with the three-point favorite ending up on the wrong side of a three-point margin. The under never had a chance at 51 combined points against a 40.5 total."
+   "hash": "af285e8ce1e9c701",
+   "blurb": "Army 27, Navy 24: Cale Hellums went 4-for-4 with TD strikes to Brady Anderson and Noah Dolbin. Jack Bousum's strip sack forced the game's only turnover, a Jackson Gutierrez fumble he recovered himself, and Dawson Jones' 38-yard field goal with 7:26 left put the Black Knights ahead for good. Gutierrez's three touchdown passes, including a 66-yarder to Casey Smith, matched a Midshipmen Army-Navy record, but Navy fell short as a 3-point favorite in the highest-scoring edition of the series in over two decades."
   },
   "predictions:ucla": {
    "hash": "86b6f5605c13e9cf",
-   "blurb": "UCLA slips a spot to No. 15, and the advanced numbers aren't rushing to defend the Bruins -- SP+ has them 21st and FPI all the way down at 33rd."
+   "blurb": "UCLA slips a spot to No. 15, and the numbers aren't propping it up: SP+ has the Bruins 21st and FPI just 33rd."
   },
   "predictions:oklahoma": {
    "hash": "ce945b4fe020493c",
-   "blurb": "Oklahoma nudges up to No. 14, though the models can't agree on the Sooners: FPI likes them 19th, SP+ has them just 35th."
+   "blurb": "Oklahoma climbs to No. 14, and FPI (19th) roughly agrees, but an SP+ ranking of 35th suggests the Sooners are living above their underlying profile."
   },
   "predictions:ohio-state": {
    "hash": "b23dd8e7268116a1",
-   "blurb": "Ohio State holds at No. 20 in the poll while the computers scream that it's far too low -- SP+ ranks the Buckeyes 4th and FPI 3rd."
+   "blurb": "Ohio State holds at No. 20, yet SP+ (4th) and FPI (3rd) both rate the Buckeyes as an elite team. Few teams in the poll are more underrated by the voters."
   },
   "predictions:wake-forest": {
    "hash": "f37d716b3ce2efab",
-   "blurb": "Wake Forest jumps from 7th to 4th, and the metrics back the climb with SP+ placing the Demon Deacons 2nd nationally and FPI 7th."
+   "blurb": "Wake Forest jumps three spots to No. 4, and SP+ backs it up with a No. 2 rating. FPI's 7th-place mark is a bit cooler but still firmly top-tier."
   },
   "predictions:usc": {
    "hash": "83b2641b62c967d3",
-   "blurb": "USC stays put at No. 12, right in line with the models -- SP+ has the Trojans 18th and FPI 17th."
+   "blurb": "USC stays put at No. 12, and the metrics line up neatly, with SP+ at 18th and FPI at 17th. That paints the Trojans as a solid team ranked about where it belongs."
   },
   "fieldStorylines:conf-race-big-ten": {
    "hash": "dfd823fa79a76754",
-   "blurb": "The Big Ten's auto bid is the tightest race on the board: No. 9 Indiana leads with No. 11 Iowa just two spots back and well within striking distance."
+   "blurb": "The Big Ten auto-bid race is the tightest of the bunch: No. 9 Indiana leads, with No. 11 Iowa just two spots back."
   },
   "fieldStorylines:conf-race-acc": {
    "hash": "fe21fcdeca6a3d1d",
-   "blurb": "Wake Forest sits atop the ACC at No. 4 with No. 7 Miami three spots behind -- close enough that one slip flips the league's automatic bid."
+   "blurb": "No. 4 Wake Forest sits atop the ACC, but No. 7 Miami is only three spots behind and still very much alive for the league's automatic bid."
   },
   "fieldStorylines:conf-race-sec": {
    "hash": "e0041a096c215335",
-   "blurb": "Georgia owns the SEC's top spot at No. 1, but No. 5 Texas is only four spots back and very much alive for the league's auto bid."
+   "blurb": "No. 1 Georgia holds the SEC driver's seat, with No. 5 Texas four spots back as the closest chaser."
   },
   "fieldStorylines:conf-race-big-12": {
    "hash": "8bb48ffac75b76b6",
-   "blurb": "The Big 12 is the least suspenseful of the four races: No. 2 Utah holds a six-spot cushion over No. 8 BYU for the automatic bid."
+   "blurb": "No. 2 Utah has the most breathing room of any conference leader, a six-spot cushion over No. 8 BYU in the Big 12 race."
   },
   "bubbleNotes:oklahoma": {
    "hash": "e84af3b78121f66e",
-   "blurb": "Oklahoma is trending the right way, climbing a spot to the 14 seed, but the Sooners still sit two spots outside the field."
+   "blurb": "Oklahoma is trending the right way, moving up one to the 14 seed, but it still sits two spots from the field."
   },
   "bubbleNotes:alabama": {
    "hash": "93ecaa7e1cec78bd",
-   "blurb": "Alabama holds steady at the 13 seed, one spot shy of the field -- the closest team on the outside looking in."
+   "blurb": "Alabama holds steady at the 13 seed, the first team on the outside, just one spot from crashing the field."
   },
   "bubbleNotes:ucla": {
    "hash": "b967c117fe248b87",
-   "blurb": "UCLA is sliding at the wrong time, dropping to the 15 seed and now three spots removed from the field."
+   "blurb": "UCLA slides one spot to the 15 seed, now three spots outside the field and losing ground."
   },
   "bubbleNotes:arizona": {
    "hash": "5a5c81630e51eb5b",
-   "blurb": "Arizona held steady at the 16 seed, which leaves the Wildcats four spots from the field and needing help."
+   "blurb": "Arizona is unchanged at the 16 seed, four spots from the field and needing some help to climb."
   }
  }
 }
