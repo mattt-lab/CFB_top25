@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { formatKickoff, isToday, gameStatusBadge, leadingScoreLabel, leadingScoreParts, gameAlert } from '../data/teams.js';
+import { formatKickoff, isToday, gameStatusBadge, leadingScoreLabel, leadingScoreParts, gameAlert, matchupWord } from '../data/teams.js';
 import TeamMark from './TeamMark.jsx';
 
 // "#8 Michigan" / "Ball State" -- rank omitted for unranked side. Guards on the resolved team
@@ -45,8 +45,9 @@ export default function GameSlateTable({ games, showAlerts = false, showNetwork 
             return (
               <tr key={g.id} className={alert === 'upset' ? 'upset-row' : undefined}>
                 <td>
-                  <TeamCell id={g.away} rank={g.awayRank} team={g.awayTeam} /> at{' '}
+                  <TeamCell id={g.away} rank={g.awayRank} team={g.awayTeam} /> {matchupWord(g)}{' '}
                   <TeamCell id={g.home} rank={g.homeRank} team={g.homeTeam} />
+                  {g.bowl && <div style={{ color: 'var(--muted)', fontSize: 12 }}>{g.bowl}</div>}
                 </td>
                 <td>
                   {badge.live ? (

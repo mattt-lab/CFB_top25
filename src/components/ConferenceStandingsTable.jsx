@@ -4,6 +4,7 @@ import {
 } from '../data/teams.js';
 import TeamMark from './TeamMark.jsx';
 import PinButton from './PinButton.jsx';
+import { fieldStatus, FIELD_IS_SET } from '../data/playoffField.js';
 
 export default function ConferenceStandingsTable({ conf }) {
   const navigate = useNavigate();
@@ -28,7 +29,7 @@ export default function ConferenceStandingsTable({ conf }) {
       <table className="data-table">
         <thead>
           <tr>
-            <th></th><th>Rk</th><th>Team</th><th>Conf</th><th>Overall</th><th>Trend</th><th>Make CFP</th>
+            <th></th><th>Rk</th><th>Team</th><th>Conf</th><th>Overall</th><th>Trend</th><th>{FIELD_IS_SET ? 'CFP' : 'Make CFP'}</th>
           </tr>
         </thead>
         <tbody>
@@ -41,6 +42,8 @@ export default function ConferenceStandingsTable({ conf }) {
             const hasTrend = natRank != null && prevRank != null;
             const delta = hasTrend ? prevRank - natRank : 0;
             const po = natRank != null ? playoffOddsFor(natRank, t.record, t.sp) : null;
+            // Settled once the real bracket is in: the seed, or "Out", instead of model odds.
+            const fs = fieldStatus(t.id);
             return (
               <tr
                 key={t.id}
@@ -66,7 +69,7 @@ export default function ConferenceStandingsTable({ conf }) {
                 <td style={{ color: hasTrend ? trendColor(delta) : 'var(--muted)', fontWeight: 700 }}>
                   {hasTrend ? deltaLabel(delta) : '—'}
                 </td>
-                <td className="tabnum">{po != null ? `${po}%` : '—'}</td>
+                <td className="tabnum">{fs ? (fs.inField ? `Seed ${fs.seed}` : 'Out') : po != null ? `${po}%` : '—'}</td>
               </tr>
             );
           })}

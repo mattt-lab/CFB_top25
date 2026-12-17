@@ -64,6 +64,7 @@ import { resolveSeasonYear } from './lib/season.mjs';
 import { tagFor } from './lib/game-log.mjs';
 import { cfbdGet } from './lib/cfbd.mjs';
 import { classifyPoll } from './lib/poll.mjs';
+import { regularSeasonOver, postseasonWindow } from './lib/postseason-slate.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -388,9 +389,25 @@ async function main() {
   // `currentWeek` directly ties the previewed slate to the same signal (poll availability) that
   // already gates everything else, so there's no separate week to keep in sync.
 
+  // ---- Step 3c: regular season or bowl season? ---------------------------------------------------
+  // Once every regular-season game is done and CFBD has postseason games, the slate (Step 6) and
+  // its lines/TV info come from the bowls and CFP instead -- see scripts/lib/postseason-slate.mjs.
+  // Same number of CFBD calls either way: Steps 4 and 4b just swap their seasonType/week params.
+  const now = new Date();
+  const inPostseason = postseasonGames.length > 0
+    && regularSeasonOver(games.filter((g) => g && g.seasonType === SEASON_TYPE), now);
+  // CFBD files every postseason game under week 1, so lines/media are asked for the whole
+  // postseason (no week) -- confirmed live 2026-12-17: 43 lines and 47 media entries came back.
+  const slateParams = inPostseason
+    ? { year: SEASON, seasonType: 'postseason' }
+    : { year: SEASON, seasonType: SEASON_TYPE, week: currentWeek };
+  console.log(inPostseason
+    ? 'Regular season is over -- building the slate from bowl/CFP games.'
+    : `Building the slate from week ${currentWeek}'s regular-season games.`);
+
   // ---- Step 4: betting lines for the upcoming slate ----------------------------------------------
-  console.log(`Fetching betting lines for week ${currentWeek}...`);
-  const lines = await cfbdGet('/lines', { year: SEASON, seasonType: SEASON_TYPE, week: currentWeek });
+  console.log(`Fetching betting lines for ${inPostseason ? 'the postseason' : `week ${currentWeek}`}...`);
+  const lines = await cfbdGet('/lines', slateParams);
   const linesByGameId = new Map();
   for (const bg of lines) {
     if (bg && bg.id != null) linesByGameId.set(bg.id, bg);
@@ -415,8 +432,8 @@ async function main() {
   // regional/alt TV feed alongside a streaming simulcast) -- prefer mediaType "tv" over "web" since
   // "what channel is it on" is the question being asked; fall back to whatever's first (usually a
   // streaming-only outlet, e.g. "SECN+") when there's no over-the-air/cable feed at all.
-  console.log(`Fetching broadcast info for week ${currentWeek}...`);
-  const media = await cfbdGet('/games/media', { year: SEASON, seasonType: SEASON_TYPE, week: currentWeek, classification: 'fbs' });
+  console.log(`Fetching broadcast info for ${inPostseason ? 'the postseason' : `week ${currentWeek}`}...`);
+  const media = await cfbdGet('/games/media', { ...slateParams, classification: 'fbs' });
   const mediaByGameId = new Map();
   for (const m of media) {
     if (!m || m.id == null) continue;
@@ -448,7 +465,10 @@ async function main() {
   function isRivalry(a, b) { return rivalryPairs.has([a, b].sort().join('|')); }
 
   // ---- Step 6: this week's slate (games under currentWeek's poll -- preview through final) ------
-  const weekGames = games.filter((g) => g && g.week === currentWeek && g.seasonType === SEASON_TYPE);
+  // In bowl season: the bowl/CFP games from two days ago through five days ahead (Step 3c).
+  const weekGames = inPostseason
+    ? postseasonWindow(postseasonGames, now)
+    : games.filter((g) => g && g.week === currentWeek && g.seasonType === SEASON_TYPE);
 
   // Per-team "next matchup" -- built from the FULL weekGames list, not the top-6 slate Stage 1
   // trims `games` down to (score.mjs overwrites current.games, but teams[id].nextGame lives on
@@ -496,7 +516,7 @@ async function main() {
     }
     nextGameByTeam[awayId] = {
       opponent: g.homeTeam, opponentId: homeId, opponentRank: homeRank, homeAway: 'away', when, network,
-      cfbdId: g.id, status, awayScore, homeScore,
+      cfbdId: g.id, status, awayScore, homeScore, neutral: Boolean(g.neutralSite), bowl: inPostseason && g.notes ? g.notes : null,
     };
     if (nextGameByTeam[homeId]) {
       console.warn(
@@ -506,11 +526,12 @@ async function main() {
     }
     nextGameByTeam[homeId] = {
       opponent: g.awayTeam, opponentId: awayId, opponentRank: awayRank, homeAway: 'home', when, network,
-      cfbdId: g.id, status, awayScore, homeScore,
+      cfbdId: g.id, status, awayScore, homeScore, neutral: Boolean(g.neutralSite), bowl: inPostseason && g.notes ? g.notes : null,
     };
 
     return {
-      id: `${SEASON}-wk${currentWeek}-${awayId}-${homeId}`,
+      // Postseason ids can't reuse `wk${currentWeek}`: a team could meet the same opponent again.
+      id: inPostseason ? `${SEASON}-post-${awayId}-${homeId}` : `${SEASON}-wk${currentWeek}-${awayId}-${homeId}`,
       cfbdId: g.id,
       away: awayId,
       awayRank,
@@ -523,6 +544,11 @@ async function main() {
       ou: line && line.overUnder != null ? line.overUnder : null,
       network,
       rivalry: isRivalry(awayId, homeId),
+      // Bowls are at neutral sites (CFBD's home/away is just a listing order there), so the UI
+      // says "vs" instead of "at". CFP first-round games are on campus, so they stay "at".
+      neutral: Boolean(g.neutralSite),
+      // The bowl or CFP round name, e.g. "Valero Alamo Bowl"; null in the regular season.
+      bowl: inPostseason && g.notes ? g.notes : null,
       // 'scheduled' | 'in_progress' | 'final' -- only ever 'scheduled'/'final' here (see above).
       // 'in_progress' only ever exists transiently client-side, for the marquee panel -- see
       // src/utils/useLiveScores.js.
@@ -537,6 +563,28 @@ async function main() {
       blurbSource: null,
     };
   });
+
+  // Bowl season: a team whose bowl falls after the slate window (Step 3c) still has a next game --
+  // its bowl, not a "bye week". Fill those from the full postseason list, earliest game first.
+  if (inPostseason) {
+    const upcoming = postseasonGames
+      .filter((g) => g && g.homeTeam && g.awayTeam && g.startDate && Date.parse(g.startDate) >= now.getTime())
+      .sort((a, b) => Date.parse(a.startDate) - Date.parse(b.startDate));
+    for (const g of upcoming) {
+      const awayId = slugify(g.awayTeam);
+      const homeId = slugify(g.homeTeam);
+      const shared = {
+        when: g.startDate, network: pickNetwork(g.id), cfbdId: g.id, status: 'scheduled',
+        awayScore: null, homeScore: null, neutral: Boolean(g.neutralSite), bowl: g.notes || null,
+      };
+      if (!nextGameByTeam[awayId]) {
+        nextGameByTeam[awayId] = { opponent: g.homeTeam, opponentId: homeId, opponentRank: currentRank(homeId), homeAway: 'away', ...shared };
+      }
+      if (!nextGameByTeam[homeId]) {
+        nextGameByTeam[homeId] = { opponent: g.awayTeam, opponentId: awayId, opponentRank: currentRank(awayId), homeAway: 'home', ...shared };
+      }
+    }
+  }
 
   // ---- Step 7: SP+ ratings ----------------------------------------------------------------------
   console.log('Fetching SP+ ratings...');
@@ -700,6 +748,8 @@ async function main() {
       // reveal. The frontend uses this to label things honestly (e.g. "Coaches Poll" instead of
       // a hardcoded "CFP Committee") rather than pretend it's always committee data.
       currentPrimarySource: currentSource,
+      // 'postseason' once the slate is bowl/CFP games (Step 3c), so pages stop calling it "Week N".
+      seasonPhase: inPostseason ? 'postseason' : 'regular',
       lastUpdated: new Date().toISOString(),
       weeksAvailable,
     },

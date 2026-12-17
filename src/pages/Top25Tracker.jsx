@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import {
   WEEK_IDX_MAX, games, predictions, formatKickoff,
-  gameStatusBadge, rankedGamesThisWeek,
+  gameStatusBadge, rankedGamesThisWeek, IS_POSTSEASON, matchupWord,
 } from '../data/teams.js';
 import { useLiveScores } from '../utils/useLiveScores.js';
 import MyTeamsSection from '../components/MyTeamsSection.jsx';
@@ -33,7 +33,7 @@ export default function Top25Tracker() {
   return (
     <div>
       <div className="page-title">
-        <div className="eyebrow">Week {currentWeekNumber}</div>
+        <div className="eyebrow">{IS_POSTSEASON ? 'Bowl season' : `Week ${currentWeekNumber}`}</div>
         <h1>CFB This Week</h1>
       </div>
 
@@ -42,7 +42,7 @@ export default function Top25Tracker() {
       <section>
         <div className="panel-title" style={{ marginBottom: 10 }}>
           <div>
-            <h2 style={{ fontSize: 17 }}>This week's biggest games</h2>
+            <h2 style={{ fontSize: 17 }}>{IS_POSTSEASON ? 'Biggest bowl and playoff games' : "This week's biggest games"}</h2>
           </div>
         </div>
         <div className="games-grid">
@@ -73,6 +73,7 @@ export default function Top25Tracker() {
                   {(!badge.text || badge.live) && g.network && <span>{badge.live ? ' ' : ' · '}{g.network}</span>}
                   {g.rivalry && <span className="tag rivalry" style={{ marginLeft: 8 }}>Rivalry</span>}
                 </div>
+                {g.bowl && <div className="game-meta" style={{ marginTop: 2 }}>{g.bowl}</div>}
                 <div className="game-teams">
                   <Link className="game-team" to={`/team/${g.away}`}>
                     <span className="team-inline">
@@ -84,7 +85,7 @@ export default function Top25Tracker() {
                       <span style={{ color: 'var(--muted)', fontWeight: 400, fontSize: 12 }}> ({g.awayTeam.record})</span>
                     )}
                   </Link>
-                  <div className="game-at">at</div>
+                  <div className="game-at">{matchupWord(g)}</div>
                   <Link className="game-team" to={`/team/${g.home}`}>
                     <span className="team-inline">
                       {g.homeRank != null && <span className="r">#{g.homeRank}</span>}
@@ -124,7 +125,7 @@ export default function Top25Tracker() {
       <section className="card" style={{ marginTop: 22 }}>
         <div className="panel-title">
           <div>
-            <h2>Current trends and insights — Week {currentWeekNumber}</h2>
+            <h2>Current trends and insights — {IS_POSTSEASON ? 'final rankings' : `Week ${currentWeekNumber}`}</h2>
             {/* "expects"/N -> N+1 implied a forecast this panel never made -- the underlying
                 facts (rank vs last week's rank, SP+/FPI gap) are about where a team stands RIGHT
                 NOW, not a prediction of next week. Renamed to match what it actually says. */}

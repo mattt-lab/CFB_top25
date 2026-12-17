@@ -2,7 +2,7 @@ import { useParams, useNavigate, useLocation, Navigate } from 'react-router-dom'
 import {
   teamById, WEEK_IDX_MAX, trendOf, playoffOddsFor, nattyOddsFor, americanOdds,
   rankAt, primaryLabel, PRIMARY_SOURCE_BY_WEEK, dirFor, arrowGlyph, computerRatingNote, nextGameParts,
-  gameStatusBadge, confByRouteSlug, confSlugFor,
+  gameStatusBadge, confByRouteSlug, confSlugFor, IS_POSTSEASON,
 } from '../data/teams.js';
 import { useLiveScores, toPseudoGame } from '../utils/useLiveScores.js';
 import { downloadShareCard } from '../utils/shareCard.js';
@@ -15,6 +15,7 @@ import ResumeTable from '../components/ResumeTable.jsx';
 import ComparePanel from '../components/ComparePanel.jsx';
 import SeasonSchedule from '../components/SeasonSchedule.jsx';
 import PinButton from '../components/PinButton.jsx';
+import { fieldStatus } from '../data/playoffField.js';
 
 export default function TeamDetail() {
   const { teamId } = useParams();
@@ -64,6 +65,8 @@ export default function TeamDetail() {
   // produce a nonsense near-100% "playoff odds" for a team that isn't even ranked.
   const po = rank != null ? playoffOddsFor(rank, team.record, team.sp) : null;
   const no = rank != null ? nattyOddsFor(rank, team.record, team.sp, team.fpi) : null;
+  // Once Selection Day has set the field, "make the field" is a fact, not odds.
+  const fs = fieldStatus(team.id);
   const currentWeekNumber = WEEK_IDX_MAX + 1;
   const {
     opponent: nextOpponent, vsAt: nextVsAt, opponentTeam: nextOpponentTeam,
@@ -163,7 +166,7 @@ export default function TeamDetail() {
                   )}
                 </>
               ) : (
-                <span style={{ color: 'var(--ink-2)' }}>Bye week</span>
+                <span style={{ color: 'var(--ink-2)' }}>{IS_POSTSEASON ? 'No game scheduled yet' : 'Bye week'}</span>
               )}
             </div>
           </div>
@@ -179,7 +182,28 @@ export default function TeamDetail() {
         </div>
 
         <div className="card gauge-card">
-          {rank == null ? (
+          {fs ? (
+            <>
+              <div className="two-gauges">
+                <Gauge
+                  pct={fs.inField ? 100 : 0}
+                  color="var(--accent)"
+                  valueLabel={fs.inField ? `Seed ${fs.seed}` : 'Out'}
+                  caption={fs.inField ? 'In the 12-team field' : 'Missed the 12-team field'}
+                />
+                {fs.inField && no != null && (
+                  <Gauge pct={no} color="var(--series-cfp)" valueLabel={`${no.toFixed(1)}%`} caption="Win the national title" />
+                )}
+              </div>
+              <div className="gauge-note">
+                {!fs.inField
+                  ? `The 12-team field is set, and ${team.name} isn't in it.`
+                  : no != null
+                    ? `Title odds ≈ ${americanOdds(no)} american, blended from rank + record + SP+/FPI.`
+                    : `In the field on an automatic bid — title odds need a rank to estimate from.`}
+              </div>
+            </>
+          ) : rank == null ? (
             <p style={{ fontSize: 13, color: 'var(--ink-2)', textAlign: 'center' }}>
               {team.name} isn't currently ranked — odds need a rank to estimate from.
             </p>

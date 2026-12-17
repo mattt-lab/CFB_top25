@@ -144,6 +144,9 @@ Each run logs "reusing N of M blurbs" and, when it calls the model, the token us
     "currentPrimarySource": "cfp",        // "cfp" | "coaches" | "ap" — which poll currentWeek's ranking actually comes from;
                                            // the frontend labels things honestly off this ("Coaches Poll" pre-committee)
                                            // rather than assume it's always committee data
+    "seasonPhase": "regular",             // "regular" | "postseason" -- postseason once every regular-season game is done and CFBD
+                                           // has bowl/CFP games; allGames is then the bowls/CFP from 2 days ago to 5 days ahead
+                                           // (scripts/lib/postseason-slate.mjs), with ids like "2026-post-iowa-tennessee"
     "lastUpdated": "2026-11-25T13:04:00Z",
     "weeksAvailable": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]   // every week with ANY poll (AP/Coaches/CFP), ascending
   },
@@ -289,6 +292,8 @@ Each run logs "reusing N of M blurbs" and, when it calls the model, the token us
       "ou": 44.5,
       "network": "FOX",              // TV network or streaming outlet from CFBD's /games/media endpoint; null if CFBD has no media entry yet (common for games far in advance)
       "rivalry": true,               // from data/rivalries.json
+      "neutral": false,              // CFBD neutralSite -- bowls are neutral (UI says "vs"); CFP first-round games are on campus
+      "bowl": null,                  // postseason only: CFBD's game notes, e.g. "Valero Alamo Bowl"; null in the regular season
       "status": "scheduled",         // "scheduled" | "final" as committed here -- see "Game status lifecycle" below ("in_progress" is client-side-only; covers this entry too if it's also surfaced by rankedGamesThisWeek() into the full-slate table, not just games[]'s marquee subset)
       "awayScore": null, "homeScore": null,  // null until the game has started
       "period": null, "clock": null, // always null as committed here -- see "Game status lifecycle" below

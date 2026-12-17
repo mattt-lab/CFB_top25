@@ -7,6 +7,7 @@ import {
 import TeamMark from './TeamMark.jsx';
 import Sparkline from './Sparkline.jsx';
 import PinButton from './PinButton.jsx';
+import { fieldStatus, FIELD_IS_SET } from '../data/playoffField.js';
 
 function sparseCaption() {
   if (!HAS_TREND_HISTORY) return 'Wk Δ and Trend will start appearing once more than one week of rankings exists.';
@@ -25,7 +26,7 @@ export default function Top25Table() {
         <thead>
           <tr>
             <th></th><th>Rk</th><th>Team</th><th>Record</th><th>Wk &Delta;</th><th>Trend</th>
-            <th>Make CFP</th><th>Win it all</th>
+            <th>{FIELD_IS_SET ? 'CFP' : 'Make CFP'}</th><th>Win it all</th>
           </tr>
         </thead>
         <tbody>
@@ -38,6 +39,8 @@ export default function Top25Table() {
             const delta = deltaAt(id, WEEK_IDX_MAX);
             const po = playoffOddsFor(rank, t.record, t.sp);
             const no = nattyOddsFor(rank, t.record, t.sp, t.fpi);
+            // Settled once the real bracket is in: the seed or "Out", and no title odds when out.
+            const fs = fieldStatus(id);
             const color = delta == null ? 'var(--muted)' : trendColor(delta);
 
             return (
@@ -58,8 +61,8 @@ export default function Top25Table() {
                 <td className="tabnum">{t.record}</td>
                 <td style={{ color, fontWeight: 700 }}>{delta == null ? 'NEW' : deltaLabel(delta)}</td>
                 <td><Sparkline points={sparkPoints(id, WEEK_IDX_MAX)} /></td>
-                <td className="tabnum">{po}%</td>
-                <td className="tabnum">{americanOdds(no)}</td>
+                <td className="tabnum">{fs ? (fs.inField ? `Seed ${fs.seed}` : 'Out') : `${po}%`}</td>
+                <td className="tabnum">{fs && !fs.inField ? '—' : americanOdds(no)}</td>
               </tr>
             );
           })}

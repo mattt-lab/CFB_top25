@@ -10,6 +10,14 @@ export const WEEK_IDX_MIN = Math.min(...raw.meta.weeksAvailable) - 1; // array i
 export const WEEK_IDX_MAX = raw.meta.currentWeek - 1; // array index for the latest week
 export const SEASON = raw.meta.season;
 export const LAST_UPDATED = raw.meta.lastUpdated;
+// True once the pipeline builds the slate from bowl/CFP games (fetch-cfb-data.mjs Step 3c), so
+// pages say "Bowl season" instead of "Week 15" and the slate isn't one week's games anymore.
+export const IS_POSTSEASON = raw.meta.seasonPhase === 'postseason';
+
+// "at" for a home game, "vs" at a neutral site (bowls), where CFBD's home/away is just listing order.
+export function matchupWord(g) {
+  return g?.neutral ? 'vs' : 'at';
+}
 
 // "CFP" | "Coaches Poll" | "AP Poll" display label for a resolved primary-poll source code.
 export function primaryLabel(source) {
@@ -256,9 +264,11 @@ export function nextGameParts(nextGame) {
       status: null, awayScore: null, homeScore: null, period: null, clock: null,
     };
   }
-  const vsAt = nextGame.homeAway === 'home' ? 'vs' : 'at';
+  const vsAt = nextGame.homeAway === 'home' || nextGame.neutral ? 'vs' : 'at';
   const oppLabel = nextGame.opponentRank != null ? `#${nextGame.opponentRank} ${nextGame.opponent}` : nextGame.opponent;
-  const kickoff = [formatKickoff(nextGame.when, true), nextGame.network].filter(Boolean).join(' · ');
+  // A bowl can be weeks out, so let formatKickoff add the date; a regular-season next game is
+  // always this week's, where the bare weekday is enough.
+  const kickoff = [nextGame.bowl, formatKickoff(nextGame.when, !nextGame.bowl), nextGame.network].filter(Boolean).join(' · ');
   return {
     // Plain-text label, kept for any caller that just wants a string. Callers that want the
     // opponent's logo inline (so "#8 Michigan" gets its mark between the rank and the name, not

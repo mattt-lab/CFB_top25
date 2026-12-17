@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { usePinnedStore } from '../store/usePinnedStore.js';
 import {
-  teamById, rankAt, byRankAsc, nextGameParts, gameStatusBadge, formatKickoff, allGames, WEEK_IDX_MAX,
+  teamById, rankAt, byRankAsc, nextGameParts, gameStatusBadge, formatKickoff, allGames, WEEK_IDX_MAX, IS_POSTSEASON,
 } from '../data/teams.js';
 import { useLiveScores, toPseudoGame } from '../utils/useLiveScores.js';
 import TeamMark from './TeamMark.jsx';
@@ -130,7 +130,7 @@ export default function MyTeamsSection() {
                     )}
                   </>
                 ) : (
-                  <span style={{ color: 'var(--muted)' }}>Bye week</span>
+                  <span style={{ color: 'var(--muted)' }}>{IS_POSTSEASON ? 'No game scheduled yet' : 'Bye week'}</span>
                 )}
               </div>
               {t.nextGame && (

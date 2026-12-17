@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom';
 import {
-  WEEK_IDX_MAX, computeField, primaryLabel, PRIMARY_SOURCE_BY_WEEK, fieldStorylines,
-  confRaceInfo, confSlugFor, PLAYOFF_PICTURE_IS_EARLY, SEASON, formatKickoff, teamById,
+  WEEK_IDX_MAX, primaryLabel, PRIMARY_SOURCE_BY_WEEK, fieldStorylines,
+  confRaceInfo, confSlugFor, PLAYOFF_PICTURE_IS_EARLY, SEASON, formatKickoff,
 } from '../data/teams.js';
-import { FIRST_ROUND_DATES, FINAL_BRACKET, firstRoundGame } from '../data/playoffSchedule.js';
+import { FIRST_ROUND_DATES, firstRoundGame } from '../data/playoffSchedule.js';
+import { playoffField } from '../data/playoffField.js';
 import TeamMark from '../components/TeamMark.jsx';
 
 // "AT TENNESSEE · SAT DEC 19 · 12:00 PM · ABC/ESPN" in the viewer's local time zone (the footer
@@ -28,28 +29,8 @@ function TeamRow({ o, seedNum }) {
   );
 }
 
-// The real field from FINAL_BRACKET, in computeField's shape: { byes, seeds5to12, bubble,
-// champsByConf, allTeams }. `rank` is the team's spot in the latest ranking (null if unranked);
-// the bubble is the committee's highest-ranked teams left out.
-function finalField(final, projected) {
-  const rankOf = new Map(projected.allTeams.map((o) => [o.id, o.rank]));
-  const entry = (id) => ({ id, team: teamById(id), rank: rankOf.get(id) ?? null });
-  const seeds = final.seeds.map(entry);
-  const inField = new Set(final.seeds);
-  const champsByConf = Object.fromEntries(Object.entries(final.champions).map(([conf, id]) => [conf, entry(id)]));
-  return {
-    byes: seeds.slice(0, 4),
-    seeds5to12: seeds.slice(4, 12),
-    bubble: projected.allTeams.filter((o) => !inField.has(o.id)).slice(0, 4),
-    champsByConf,
-    allTeams: projected.allTeams,
-  };
-}
-
 export default function PlayoffWatch() {
-  const projected = computeField(WEEK_IDX_MAX);
-  const final = FINAL_BRACKET[SEASON] ?? null;
-  const field = final ? finalField(final, projected) : projected;
+  const { field, final } = playoffField(WEEK_IDX_MAX);
   const weekSource = primaryLabel(PRIMARY_SOURCE_BY_WEEK[WEEK_IDX_MAX]);
   const eyebrow = final ? `Final bracket · set ${final.setOn}` : `Week ${WEEK_IDX_MAX + 1} Projection`;
 
