@@ -1,10 +1,6 @@
 {
  "promptKey": "4b41db82c559e220",
  "items": {
-  "games:2026-wk15-navy-army": {
-   "hash": "af285e8ce1e9c701",
-   "blurb": "Army 27, Navy 24: Cale Hellums went 4-for-4 with TD strikes to Brady Anderson and Noah Dolbin. Jack Bousum's strip sack forced the game's only turnover, a Jackson Gutierrez fumble he recovered himself, and Dawson Jones' 38-yard field goal with 7:26 left put the Black Knights ahead for good. Gutierrez's three touchdown passes, including a 66-yarder to Casey Smith, matched a Midshipmen Army-Navy record, but Navy fell short as a 3-point favorite in the highest-scoring edition of the series in over two decades."
-  },
   "predictions:ucla": {
    "hash": "86b6f5605c13e9cf",
    "blurb": "UCLA slips a spot to No. 15, and the numbers aren't propping it up: SP+ has the Bruins 21st and FPI just 33rd."
@@ -25,30 +21,6 @@
    "hash": "83b2641b62c967d3",
    "blurb": "USC stays put at No. 12, and the metrics line up neatly, with SP+ at 18th and FPI at 17th. That paints the Trojans as a solid team ranked about where it belongs."
   },
-  "fieldStorylines:conf-race-big-ten": {
-   "hash": "dfd823fa79a76754",
-   "blurb": "The Big Ten auto-bid race is the tightest of the bunch: No. 9 Indiana leads, with No. 11 Iowa just two spots back."
-  },
-  "fieldStorylines:conf-race-acc": {
-   "hash": "fe21fcdeca6a3d1d",
-   "blurb": "No. 4 Wake Forest sits atop the ACC, but No. 7 Miami is only three spots behind and still very much alive for the league's automatic bid."
-  },
-  "fieldStorylines:conf-race-sec": {
-   "hash": "e0041a096c215335",
-   "blurb": "No. 1 Georgia holds the SEC driver's seat, with No. 5 Texas four spots back as the closest chaser."
-  },
-  "fieldStorylines:conf-race-big-12": {
-   "hash": "8bb48ffac75b76b6",
-   "blurb": "No. 2 Utah has the most breathing room of any conference leader, a six-spot cushion over No. 8 BYU in the Big 12 race."
-  },
-  "bubbleNotes:oklahoma": {
-   "hash": "e84af3b78121f66e",
-   "blurb": "Oklahoma is trending the right way, moving up one to the 14 seed, but it still sits two spots from the field."
-  },
-  "bubbleNotes:alabama": {
-   "hash": "93ecaa7e1cec78bd",
-   "blurb": "Alabama holds steady at the 13 seed, the first team on the outside, just one spot from crashing the field."
-  },
   "bubbleNotes:ucla": {
    "hash": "b967c117fe248b87",
    "blurb": "UCLA slides one spot to the 15 seed, now three spots outside the field and losing ground."
@@ -56,6 +28,54 @@
   "bubbleNotes:arizona": {
    "hash": "5a5c81630e51eb5b",
    "blurb": "Arizona is unchanged at the 16 seed, four spots from the field and needing some help to climb."
+  },
+  "games:2026-post-iowa-tennessee": {
+   "hash": "c711f141f9e166ae",
+   "blurb": "No. 6 Tennessee is a 4.5-point favorite over No. 11 Iowa, and ESPN gives the Vols a 61% shot. With the total sitting at just 36.5, expect a grinder where every possession counts."
+  },
+  "games:2026-post-texas-tech-miami": {
+   "hash": "b695407e31092b72",
+   "blurb": "No. 7 Miami is laying 8.5 points to No. 10 Texas Tech, with ESPN giving the Hurricanes a 73% chance to win. A 62.5 total points to fireworks, so the Red Raiders will need to keep pace in a shootout to pull the upset."
+  },
+  "games:2026-post-indiana-byu": {
+   "hash": "f755e4d9e72607aa",
+   "blurb": "This is about as close to a coin flip as it gets: No. 9 Indiana is a 1.5-point road favorite at No. 8 BYU, while ESPN slightly favors the Cougars at 51.7%. A 43.5 total suggests a tight, low-scoring top-10 fight."
+  },
+  "games:2026-post-cincinnati-alabama": {
+   "hash": "ae5321c280c5c2cd",
+   "blurb": "No. 13 Alabama hosts unranked Cincinnati as a 16.5-point favorite, and ESPN gives the Tide an 89% shot. For a Bama team hovering on the playoff bubble, anything short of a convincing win would be a problem."
+  },
+  "games:2026-post-boise-state-texas": {
+   "hash": "aec87d7766cce512",
+   "blurb": "No. 5 Texas is an 18.5-point favorite against unranked Boise State, with ESPN putting the Longhorns' odds at 86.4%. The Broncos need something special to pull this one off in Austin."
+  },
+  "games:2026-post-kennesaw-state-tulsa": {
+   "hash": "bb60d0bd483c8f00",
+   "blurb": "Tulsa won the Veterans Bowl 29-23 as Dexter Williams II found Oran Singleton Jr. for a 31-yard touchdown with 14 seconds left, capping an 88-yard drive that featured a fourth-and-1 conversion. Kennesaw State had just taken a two-point lead on Daniel Kinney's 51-yard field goal, a program record, and Williams also hit Jimmy Calloway for a 70-yard score as the 3.5-point favorites closed out an 8-5 season."
+  },
+  "fieldStorylines:conf-race-big-ten": {
+   "hash": "6043bca9b8d95277",
+   "blurb": "The Big Ten race is tight: No. 9 Indiana leads, but No. 11 Iowa sits just two spots back. Both teams play top-10 opponents this week, so the gap could change quickly."
+  },
+  "fieldStorylines:conf-race-acc": {
+   "hash": "1f4467adb7613f8a",
+   "blurb": "No. 4 Wake Forest holds the ACC's top spot, with No. 7 Miami three spots behind. The Hurricanes can make up ground with a strong showing against Texas Tech."
+  },
+  "fieldStorylines:conf-race-sec": {
+   "hash": "70ad4dfd99afdd68",
+   "blurb": "No. 1 Georgia leads the SEC pack by four spots over No. 5 Texas. The Longhorns are within range, but the Dawgs control the conference picture for now."
+  },
+  "fieldStorylines:conf-race-big-12": {
+   "hash": "64dd0a73f40e4e2b",
+   "blurb": "No. 2 Utah has a commanding six-spot cushion over No. 8 BYU in the Big 12, the widest gap among the major conference races."
+  },
+  "bubbleNotes:oklahoma": {
+   "hash": "d187c0ccfb17b3da",
+   "blurb": "Oklahoma moved up a spot to the 14 seed but remains two spots from the field. Next up is No. 25, a ranked opponent and a chance to keep climbing."
+  },
+  "bubbleNotes:alabama": {
+   "hash": "730e92bfbac4b610",
+   "blurb": "Alabama is holding steady at the 13 seed, one spot from the field. Its next opponent is unranked, so the Tide need a dominant win rather than just survival."
   }
  }
 }
