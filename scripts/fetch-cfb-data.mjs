@@ -329,7 +329,12 @@ async function main() {
       });
     }
   }
-  for (const id of Object.keys(teamGameLog)) teamGameLog[id].sort((a, b) => a.wk - b.wk);
+  // Kickoff time breaks ties within a week: CFBD files late-August "Week 0" games under week 1, so
+  // a team can have two week-1 games, and without this their order was CFBD's response order.
+  const kickoffMs = (g) => (g.when ? Date.parse(g.when) : Infinity);
+  for (const id of Object.keys(teamGameLog)) {
+    teamGameLog[id].sort((a, b) => a.wk - b.wk || kickoffMs(a) - kickoffMs(b));
+  }
 
   // ---- Step 3b: postseason results (record only) -----------------------------------------------
   // teamRecord above only ever saw seasonType='regular' games (Step 3's own fetch uses the

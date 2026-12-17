@@ -1,3 +1,5 @@
+import { gameRowKey } from '../utils/gameRowKey.js';
+
 // The schema (docs/data-schema.md) only carries `tag` ("quality" | "bad" | "") -- there's no
 // separate human-readable `note` field, so the display text is derived from `tag` + result here
 // rather than depending on a field the real fetch script never produces. (An earlier version of
@@ -36,7 +38,7 @@ export default function ResumeTable({ team }) {
         <thead><tr><th>Wk</th><th>Opponent</th><th>Result</th><th>Note</th></tr></thead>
         <tbody>
           {recentGames.map((g) => (
-            <tr key={g.wk}>
+            <tr key={gameRowKey(g)}>
               <td className="tabnum">{g.wk}</td>
               <td>
                 {g.opp}

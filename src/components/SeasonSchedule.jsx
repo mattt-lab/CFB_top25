@@ -1,5 +1,6 @@
 import { teamById, formatKickoff } from '../data/teams.js';
 import TeamMark from './TeamMark.jsx';
+import { gameRowKey } from '../utils/gameRowKey.js';
 
 // Mirrors ResumeTable.jsx's noteFor exactly -- kept local since it's a tiny, display-only
 // derivation and this table's copy needs to read identically without pulling in a shared-helper
@@ -63,7 +64,7 @@ export default function SeasonSchedule({ team }) {
             <thead><tr><th>Wk</th><th>Opponent</th><th>Result</th><th>Note</th></tr></thead>
             <tbody>
               {completedGames.map((g) => (
-                <tr key={g.wk}>
+                <tr key={gameRowKey(g)}>
                   <td className="tabnum">{g.wk}</td>
                   <td><OpponentCell g={g} /></td>
                   <td><span className={`result ${g.res}`}>{g.res}</span></td>
@@ -88,7 +89,7 @@ export default function SeasonSchedule({ team }) {
             <thead><tr><th>Wk</th><th>Opponent</th><th>Kickoff</th><th>Status</th></tr></thead>
             <tbody>
               {upcomingGames.map((g) => (
-                <tr key={g.wk}>
+                <tr key={gameRowKey(g)}>
                   <td className="tabnum">{g.wk}</td>
                   <td><OpponentCell g={g} /></td>
                   <td>{formatKickoff(g.when) ?? '—'}</td>
