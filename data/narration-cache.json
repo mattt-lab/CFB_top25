@@ -1,6 +1,10 @@
 {
  "promptKey": "4b41db82c559e220",
  "items": {
+  "games:2026-post-iowa-tennessee": {
+   "hash": "0ec5b2e7dd0fd778",
+   "blurb": "Iowa jumped out to a 16-0 lead, watched Tennessee storm back behind two George MacIntyre touchdown passes, then won it 25-24 when Hank Brown fumbled at the end of a 17-yard run and fell on the ball in the end zone with 2:35 left. The 11th-ranked Hawkeyes beat the 3.5-point spread in Knoxville and move on to face No. 3 seed Notre Dame in the Cotton Bowl on Jan. 1, keeping the Big Ten alive after Indiana's loss to BYU."
+  },
   "games:2026-post-indiana-byu": {
    "hash": "206f9d6c95acd239",
    "blurb": "BYU struck first when Faletau Satuala took an interception back 100 yards, and Bear Bachmeier threw three short touchdown passes as the Cougars beat Indiana 31-21. Bachmeier punished the Hoosiers as both a passer and a runner, ending the reigning national champions' repeat bid and sending BYU to the Peach Bowl against Georgia. Indiana's two turnovers to BYU's one proved costly."
@@ -8,6 +12,10 @@
   "games:2026-post-cincinnati-alabama": {
    "hash": "115ff6c25d9372db",
    "blurb": "Keelon Russell threw four touchdown passes, and Alabama scored touchdowns on all three of its third-quarter drives to beat Cincinnati 37-27 in the Gasparilla Bowl. Trae'shawn Brown ran for 112 yards and caught a TD. The Tide didn't cover the 14-point spread, as the Bearcats broke off three long touchdown runs, but Alabama closed its season on a winning note."
+  },
+  "games:2026-post-boise-state-texas": {
+   "hash": "d66c746a651b9f42",
+   "blurb": "Arch Manning threw three touchdown passes to Ryan Wingo and Derrek Cooper broke a 49-yard scoring run as Texas built a 24-0 halftime lead and cruised past Boise State 44-18, covering the 19.5-point spread. The Broncos lost starting QB Maddux Madsen to an injury in the second quarter, and the Longhorns now head to the Rose Bowl on Jan. 1 to face No. 4 Wake Forest."
   },
   "games:2026-post-arizona-state-washington": {
    "hash": "52a943caac71f60e",
@@ -33,6 +41,14 @@
    "hash": "83b2641b62c967d3",
    "blurb": "USC stays put at No. 12, and the metrics line up neatly, with SP+ at 18th and FPI at 17th. That paints the Trojans as a solid team ranked about where it belongs."
   },
+  "fieldStorylines:conf-race-big-ten": {
+   "hash": "8d10e498b1165630",
+   "blurb": "No. 9 Indiana leads the Big Ten picture, but No. 11 Iowa sits just two spots back. After Indiana's loss to BYU and Iowa's stunner at Tennessee, the Hawkeyes are the Big Ten's last team standing."
+  },
+  "fieldStorylines:conf-race-sec": {
+   "hash": "c3213a069d2f226d",
+   "blurb": "No. 1 Georgia holds a four-spot cushion over No. 5 Texas in the SEC, but the Longhorns are rolling again after their first-round rout of Boise State."
+  },
   "fieldStorylines:conf-race-big-12": {
    "hash": "f99648a14394dd77",
    "blurb": "No. 2 Utah has a six-spot cushion over No. 8 BYU in the Big 12, the most comfortable lead of any conference front-runner."
@@ -53,29 +69,13 @@
    "hash": "5a5c81630e51eb5b",
    "blurb": "Arizona is unchanged at the 16 seed, four spots from the field and needing some help to climb."
   },
-  "games:2026-post-iowa-tennessee": {
-   "hash": "0ec5b2e7dd0fd778",
-   "blurb": "Iowa jumped out to a 16-0 lead, watched Tennessee storm back behind two George MacIntyre touchdown passes, then won it 25-24 when Hank Brown fumbled at the end of a 17-yard run and fell on the ball in the end zone with 2:35 left. The 11th-ranked Hawkeyes beat the 3.5-point spread in Knoxville and move on to face No. 3 seed Notre Dame in the Cotton Bowl on Jan. 1, keeping the Big Ten alive after Indiana's loss to BYU."
-  },
   "games:2026-post-texas-tech-miami": {
-   "hash": "b97626cc722a64a3",
-   "blurb": "No. 7 Miami hosts No. 10 Texas Tech as an 8.5-point favorite, with a 61.5 total pointing to a shootout. It's a top-10 playoff clash, and the loser's season ends tonight."
-  },
-  "games:2026-post-boise-state-texas": {
-   "hash": "d66c746a651b9f42",
-   "blurb": "Arch Manning threw three touchdown passes to Ryan Wingo and Derrek Cooper broke a 49-yard scoring run as Texas built a 24-0 halftime lead and cruised past Boise State 44-18, covering the 19.5-point spread. The Broncos lost starting QB Maddux Madsen to an injury in the second quarter, and the Longhorns now head to the Rose Bowl on Jan. 1 to face No. 4 Wake Forest."
-  },
-  "fieldStorylines:conf-race-big-ten": {
-   "hash": "8d10e498b1165630",
-   "blurb": "No. 9 Indiana leads the Big Ten picture, but No. 11 Iowa sits just two spots back. After Indiana's loss to BYU and Iowa's stunner at Tennessee, the Hawkeyes are the Big Ten's last team standing."
+   "hash": "883879cfd92534e4",
+   "blurb": "No. 7 Miami survived No. 10 Texas Tech 35-33 in double overtime in the CFP opening round, rallying from three separate deficits after Thomas Castellanos had flipped a 14-3 halftime hole into a Red Raider lead. JJ Dunnigan's interception with 57 seconds left set up Darian Mensah's game-tying drive to Jake Weinberg's 34-yard field goal, and in the second overtime Mensah hit Cooper Barkate for a touchdown and Malachi Toney for the two-point conversion. Texas Tech's own two-point try after Terrance Carter Jr.'s second touchdown came up short, a cruel finish for a team that turned it over twice."
   },
   "fieldStorylines:conf-race-acc": {
-   "hash": "fb66b4e54f53a865",
-   "blurb": "No. 4 Wake Forest sits atop the ACC with No. 7 Miami three spots behind, and both remain alive in the playoff bracket."
-  },
-  "fieldStorylines:conf-race-sec": {
-   "hash": "c3213a069d2f226d",
-   "blurb": "No. 1 Georgia holds a four-spot cushion over No. 5 Texas in the SEC, but the Longhorns are rolling again after their first-round rout of Boise State."
+   "hash": "6ddd71a27efd4678",
+   "blurb": "No. 4 Wake Forest still holds the ACC lead, but No. 7 Miami sits just 3 back as the closest chaser, keeping the conference picture tight at the top."
   }
  }
 }
