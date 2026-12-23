@@ -1,17 +1,17 @@
 {
  "promptKey": "4b41db82c559e220",
  "items": {
-  "games:2026-post-app-state-middle-tennessee": {
-   "hash": "55391111b83f1291",
-   "blurb": "App State blew this open in the second quarter, with Malachi Singleton's 52-yard strike to Chris Lofton, a 25-yard Kevin Henderson pick-six, and a 52-yard Treyaun Webb run building a 31-0 cushion. Jaquari Lewis added three rushing touchdowns as the Mountaineers cruised 45-10 over a Middle Tennessee team that turned it over twice, easily clearing the 7-point line."
+  "games:2026-post-arizona-state-washington": {
+   "hash": "e06cc08338a251f1",
+   "blurb": "Arizona State matched Washington early and tied it at 14 on Jake Fette's 38-yard strike to Grayson Rigdon. Then the Huskies ran off 24 straight points, a stretch that included Alex McLaughlin's 13-yard fumble-return touchdown. Demond Williams Jr. threw for 275 yards and a score, and even caught a 16-yard pass from Dezmen Roebuck to set up his own 1-yard keeper, as Washington pulled away 41-23 in the Independence Bowl to reach nine wins."
   },
-  "games:2026-post-western-michigan-texas-state": {
-   "hash": "6ddcb37f0431b90f",
-   "blurb": "Texas State blew the Famous Idaho Potato Bowl wide open, routing Western Michigan 65-17 behind Torrance Burgess Jr.'s 174 rushing yards and four touchdowns, capped by a 43-yard burst early in the fourth. Brad Jackson piled up 272 total yards and two scores, including a 1-yard plunge before halftime that made it 37-7. Zechariah Sample's 77-yard punt return put the final stamp on a blowout that covered the 16.5-point number with ease and moved the Bobcats to 4-0 all-time in bowls."
+  "games:2026-post-delaware-miami-oh": {
+   "hash": "514e5418c72a10a9",
+   "blurb": "Miami (OH) entered as an underdog and left with a 28-9 Puerto Rico Bowl win, grinding Delaware down with 317 rushing yards. Rodney Nelson ran for 124 yards, and freshman QB Drew Bellisari added 104, including a 45-yard touchdown run just before halftime. Delaware turned it over three times and could only answer with a single fourth-quarter touchdown from Nick Minicucci to Da'Wain Lofton."
   },
-  "games:2026-post-louisiana-jacksonville-state": {
-   "hash": "9aac970259602ee0",
-   "blurb": "This is about as close to a coin flip as bowl season gets. Louisiana is a 3-point favorite over Jacksonville State, and ESPN gives the Ragin' Cajuns just a 52.8% edge. A 48.5 total suggests every possession will matter."
+  "games:2026-post-toledo-georgia-southern": {
+   "hash": "fbfb6f0f948904fa",
+   "blurb": "Georgia Southern beat Toledo 21-13 in the Cure Bowl to finish on an eight-game winning streak and hit 10 wins for the first time since 2018. Max Johnson found tight end River Helms for a 13-yard score, and backup Weston Bryan's 1-yard plunge provided the final margin. The Eagles' defense finished with six sacks, including two from Festus Davies on Toledo's final drive, against a Rockets team playing without starting QB John Alan Richter."
   },
   "predictions:ucla": {
    "hash": "86b6f5605c13e9cf",
@@ -65,17 +65,17 @@
    "hash": "5a5c81630e51eb5b",
    "blurb": "Arizona is unchanged at the 16 seed, four spots from the field and needing some help to climb."
   },
-  "games:2026-post-arizona-state-washington": {
-   "hash": "e06cc08338a251f1",
-   "blurb": "Arizona State matched Washington early and tied it at 14 on Jake Fette's 38-yard strike to Grayson Rigdon. Then the Huskies ran off 24 straight points, a stretch that included Alex McLaughlin's 13-yard fumble-return touchdown. Demond Williams Jr. threw for 275 yards and a score, and even caught a 16-yard pass from Dezmen Roebuck to set up his own 1-yard keeper, as Washington pulled away 41-23 in the Independence Bowl to reach nine wins."
+  "games:2026-post-louisiana-jacksonville-state": {
+   "hash": "2056d8ece50b9a23",
+   "blurb": "Louisiana comes in as a 6.5-point favorite over Jacksonville State in this postseason matchup, with the total set at a modest 48.5. Jacksonville State needs to keep it tight and grind out a low-scoring game to spring the upset."
   },
-  "games:2026-post-delaware-miami-oh": {
-   "hash": "514e5418c72a10a9",
-   "blurb": "Miami (OH) entered as an underdog and left with a 28-9 Puerto Rico Bowl win, grinding Delaware down with 317 rushing yards. Rodney Nelson ran for 124 yards, and freshman QB Drew Bellisari added 104, including a 45-yard touchdown run just before halftime. Delaware turned it over three times and could only answer with a single fourth-quarter touchdown from Nick Minicucci to Da'Wain Lofton."
+  "games:2026-post-utsa-air-force": {
+   "hash": "4608fd4cb7b974fa",
+   "blurb": "Air Force is laying 9.5 points against UTSA, but ESPN's model calls it a dead 50-50 coin flip, a striking split with the betting line. With the total at 53.5, expect more scoring than the Falcons' usual grind-it-out profile might suggest."
   },
-  "games:2026-post-toledo-georgia-southern": {
-   "hash": "fbfb6f0f948904fa",
-   "blurb": "Georgia Southern beat Toledo 21-13 in the Cure Bowl to finish on an eight-game winning streak and hit 10 wins for the first time since 2018. Max Johnson found tight end River Helms for a 13-yard score, and backup Weston Bryan's 1-yard plunge provided the final margin. The Eagles' defense finished with six sacks, including two from Festus Davies on Toledo's final drive, against a Rockets team playing without starting QB John Alan Richter."
+  "games:2026-post-stanford-oregon-state": {
+   "hash": "ca89fa2781cbf393",
+   "blurb": "Oregon State is only a 1.5-point favorite over Stanford, yet ESPN gives the Beavers a much stronger 70% win probability. A 64.5 total points to a shootout, so whoever keeps pace on the scoreboard late likely takes it."
   }
  }
 }
