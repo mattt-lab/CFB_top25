@@ -5,10 +5,6 @@
    "hash": "e06cc08338a251f1",
    "blurb": "Arizona State matched Washington early and tied it at 14 on Jake Fette's 38-yard strike to Grayson Rigdon. Then the Huskies ran off 24 straight points, a stretch that included Alex McLaughlin's 13-yard fumble-return touchdown. Demond Williams Jr. threw for 275 yards and a score, and even caught a 16-yard pass from Dezmen Roebuck to set up his own 1-yard keeper, as Washington pulled away 41-23 in the Independence Bowl to reach nine wins."
   },
-  "games:2026-post-delaware-miami-oh": {
-   "hash": "514e5418c72a10a9",
-   "blurb": "Miami (OH) entered as an underdog and left with a 28-9 Puerto Rico Bowl win, grinding Delaware down with 317 rushing yards. Rodney Nelson ran for 124 yards, and freshman QB Drew Bellisari added 104, including a 45-yard touchdown run just before halftime. Delaware turned it over three times and could only answer with a single fourth-quarter touchdown from Nick Minicucci to Da'Wain Lofton."
-  },
   "games:2026-post-toledo-georgia-southern": {
    "hash": "fbfb6f0f948904fa",
    "blurb": "Georgia Southern beat Toledo 21-13 in the Cure Bowl to finish on an eight-game winning streak and hit 10 wins for the first time since 2018. Max Johnson found tight end River Helms for a 13-yard score, and backup Weston Bryan's 1-yard plunge provided the final margin. The Eagles' defense finished with six sacks, including two from Festus Davies on Toledo's final drive, against a Rockets team playing without starting QB John Alan Richter."
@@ -61,21 +57,25 @@
    "hash": "b967c117fe248b87",
    "blurb": "UCLA slides one spot to the 15 seed, now three spots outside the field and losing ground."
   },
-  "bubbleNotes:arizona": {
-   "hash": "5a5c81630e51eb5b",
-   "blurb": "Arizona is unchanged at the 16 seed, four spots from the field and needing some help to climb."
+  "games:2026-post-duke-arizona": {
+   "hash": "94b82c038395c5e8",
+   "blurb": "No. 16 Arizona is a 5.5-point favorite over unranked Duke in this postseason matchup, and ESPN gives the Wildcats a 62% shot. The total sits at 51.5, and Arizona will want a clean finish against a Blue Devils team with nothing to lose."
   },
   "games:2026-post-louisiana-jacksonville-state": {
-   "hash": "2056d8ece50b9a23",
-   "blurb": "Louisiana comes in as a 6.5-point favorite over Jacksonville State in this postseason matchup, with the total set at a modest 48.5. Jacksonville State needs to keep it tight and grind out a low-scoring game to spring the upset."
+   "hash": "9b2a82a1a29d2b3d",
+   "blurb": "Lunch Winfield scored on runs of 5 and 1 yards and hit Trenton Chaney for a 30-yard strike as Louisiana built a 31-10 cushion in the New Orleans Bowl. Jacksonville State roared back behind Jonavan Carr's 88-yard pick-six and a Caleb Nix touchdown toss to Deondre Johnson, but the Ragin' Cajuns recovered the onside kick and survived 31-25, winning the turnover battle 3-2."
   },
   "games:2026-post-utsa-air-force": {
-   "hash": "4608fd4cb7b974fa",
-   "blurb": "Air Force is laying 9.5 points against UTSA, but ESPN's model calls it a dead 50-50 coin flip, a striking split with the betting line. With the total at 53.5, expect more scoring than the Falcons' usual grind-it-out profile might suggest."
+   "hash": "e0be4104a9aae88b",
+   "blurb": "Air Force put this one away before halftime, racing to a 31-0 lead as Evan Medders ran for two touchdowns and piled up 163 total yards in the Armed Forces Bowl. UTSA coughed it up twice and didn't find the end zone until Owen McCown's fourth-quarter scoring pass to Jamel Hardy Jr., sealing a 31-7 Falcons rout and their sixth straight bowl win."
   },
   "games:2026-post-stanford-oregon-state": {
-   "hash": "ca89fa2781cbf393",
-   "blurb": "Oregon State is only a 1.5-point favorite over Stanford, yet ESPN gives the Beavers a much stronger 70% win probability. A 64.5 total points to a shootout, so whoever keeps pace on the scoreboard late likely takes it."
+   "hash": "d1c30c3ebce497db",
+   "blurb": "Stanford capped its turnaround season with a 50-35 shootout win over Oregon State in the returning Poinsettia Bowl, as Micah Ford scored three times and Davis Warren threw for 349 yards. Emmet Kenney added a bowl-record five field goals, helping the Cardinal (8-5) outlast three Maalik Murphy touchdown passes and finish with their first winning season since 2020."
+  },
+  "bubbleNotes:arizona": {
+   "hash": "8803dbdb1de71a63",
+   "blurb": "Arizona is holding steady as the 16th and final seed, with no upward movement lately. Next up is unranked Duke, a game the Wildcats are favored to win but can't afford to drop."
   }
  }
 }
