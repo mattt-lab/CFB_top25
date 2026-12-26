@@ -1,17 +1,13 @@
 {
  "promptKey": "4b41db82c559e220",
  "items": {
-  "games:2026-post-duke-arizona": {
-   "hash": "94b82c038395c5e8",
-   "blurb": "No. 16 Arizona is a 5.5-point favorite over unranked Duke in this postseason matchup, and ESPN gives the Wildcats a 62% shot. The total sits at 51.5, and Arizona will want a clean finish against a Blue Devils team with nothing to lose."
+  "games:2026-post-houston-oregon": {
+   "hash": "b1728490be4cd96b",
+   "blurb": "A near-coin-flip of ranked teams as No. 18 Houston meets No. 17 Oregon, with the Ducks laying 3 and ESPN giving them a 64.5% shot. A 57.5 total points to plenty of fireworks, and the winner closes the year on top in a matchup of nearly identical rankings."
   },
-  "games:2026-post-utsa-air-force": {
-   "hash": "e0be4104a9aae88b",
-   "blurb": "Air Force put this one away before halftime, racing to a 31-0 lead as Evan Medders ran for two touchdowns and piled up 163 total yards in the Armed Forces Bowl. UTSA coughed it up twice and didn't find the end zone until Owen McCown's fourth-quarter scoring pass to Jamel Hardy Jr., sealing a 31-7 Falcons rout and their sixth straight bowl win."
-  },
-  "games:2026-post-stanford-oregon-state": {
-   "hash": "d1c30c3ebce497db",
-   "blurb": "Stanford capped its turnaround season with a 50-35 shootout win over Oregon State in the returning Poinsettia Bowl, as Micah Ford scored three times and Davis Warren threw for 349 yards. Emmet Kenney added a bowl-record five field goals, helping the Cardinal (8-5) outlast three Maalik Murphy touchdown passes and finish with their first winning season since 2020."
+  "games:2026-post-louisville-auburn": {
+   "hash": "91400360d5d4faf7",
+   "blurb": "No. 23 Auburn is a 7.5-point favorite over unranked Louisville, but ESPN's model sees it the other way, giving the Cardinals a 58.1% chance. With a 50.5 total, the Tigers will need to back up the number to protect their ranking."
   },
   "predictions:ucla": {
    "hash": "86b6f5605c13e9cf",
@@ -37,17 +33,9 @@
    "hash": "dfd823fa79a76754",
    "blurb": "The Big Ten auto-bid chase is tight, with No. 9 Indiana just two spots ahead of No. 11 Iowa. One stumble from the Hoosiers could flip the leader."
   },
-  "fieldStorylines:conf-race-acc": {
-   "hash": "fe21fcdeca6a3d1d",
-   "blurb": "No. 4 Wake Forest holds the ACC lead, with No. 7 Miami right behind at a gap of 3. The Hurricanes are close enough to keep the Demon Deacons from getting comfortable with the automatic bid."
-  },
   "fieldStorylines:conf-race-sec": {
    "hash": "e0041a096c215335",
    "blurb": "No. 1 Georgia sits four spots clear of No. 5 Texas in the SEC race. The Longhorns are within range, but the Bulldogs hold the upper hand."
-  },
-  "fieldStorylines:conf-race-big-12": {
-   "hash": "8bb48ffac75b76b6",
-   "blurb": "No. 2 Utah has a six-spot cushion over No. 8 BYU in the Big 12. That's the most comfortable lead among these conference races."
   },
   "bubbleNotes:oklahoma": {
    "hash": "d187c0ccfb17b3da",
@@ -61,21 +49,33 @@
    "hash": "b967c117fe248b87",
    "blurb": "UCLA slides one spot to the 15 seed, now three spots outside the field and losing ground."
   },
+  "games:2026-post-miami-utah": {
+   "hash": "9a6ca85de6ece814",
+   "blurb": "No. 7 Miami heads to No. 2 Utah as a 1-point favorite in what amounts to a coin flip, with ESPN giving the Hurricanes a 51% edge. The total sits at 59, so expect both offenses to get their chances in a top-10 postseason showdown."
+  },
+  "games:2026-post-duke-arizona": {
+   "hash": "61542aeb6b9aef58",
+   "blurb": "No. 16 Arizona lays 6.5 points against unranked Duke, and ESPN's model gives the Wildcats a 62% shot. Playing from the last bubble spot, Arizona can't afford a stumble against a team it's expected to handle."
+  },
+  "games:2026-post-florida-nebraska": {
+   "hash": "c4d9f32d58c2f3b0",
+   "blurb": "No. 19 Florida is a 3-point road favorite at Nebraska, though ESPN sees it as nearly even, giving the Gators a 52.8% chance. With the total at 46.5, this one projects as a grinder."
+  },
+  "games:2026-post-penn-state-kentucky": {
+   "hash": "fb0d9beb910bf2a1",
+   "blurb": "No. 24 Kentucky is a 3-point favorite over unranked Penn State, yet ESPN's model actually leans the Nittany Lions at 53%. Expect a tight, low-scoring affair with the total set at 45.5."
+  },
+  "fieldStorylines:conf-race-acc": {
+   "hash": "635933e3bed17ed2",
+   "blurb": "The ACC race is tight: No. 4 Wake Forest leads, but No. 7 Miami sits just three spots back in the chase for the automatic bid."
+  },
+  "fieldStorylines:conf-race-big-12": {
+   "hash": "65d6686479fd6e4d",
+   "blurb": "No. 2 Utah holds a comfortable six-spot cushion over No. 8 BYU atop the Big 12's race for the automatic playoff bid."
+  },
   "bubbleNotes:arizona": {
-   "hash": "8803dbdb1de71a63",
-   "blurb": "Arizona is holding steady as the 16th and final seed, with no upward movement lately. Next up is unranked Duke, a game the Wildcats are favored to win but can't afford to drop."
-  },
-  "games:2026-post-houston-oregon": {
-   "hash": "b1728490be4cd96b",
-   "blurb": "A near-coin-flip of ranked teams as No. 18 Houston meets No. 17 Oregon, with the Ducks laying 3 and ESPN giving them a 64.5% shot. A 57.5 total points to plenty of fireworks, and the winner closes the year on top in a matchup of nearly identical rankings."
-  },
-  "games:2026-post-louisville-auburn": {
-   "hash": "91400360d5d4faf7",
-   "blurb": "No. 23 Auburn is a 7.5-point favorite over unranked Louisville, but ESPN's model sees it the other way, giving the Cardinals a 58.1% chance. With a 50.5 total, the Tigers will need to back up the number to protect their ranking."
-  },
-  "games:2026-post-liberty-new-mexico": {
-   "hash": "21e7859f3f2e538e",
-   "blurb": "New Mexico beat Liberty 34-20 in the Frisco Bowl for a school-record 12th win, capping a Mountain West title season under interim coach Spence Nowinsky in his only game at the helm. Kiefer Sibley ran for a career-high 162 yards, and his 43-yard touchdown run in the fourth quarter put it away after Liberty had pulled within a score. Four field goals from Grant Glasgow and Nick Romero, including Glasgow's 52-yarder off the crossbar to end the half, kept the Flames chasing all night as the Lobos won as slight underdogs."
+   "hash": "92f229021e863573",
+   "blurb": "Arizona is holding steady as the 16 seed, the last team on the bubble, with no movement in its latest standing. Next up is unranked Duke, a game the Wildcats are favored to win."
   }
  }
 }
