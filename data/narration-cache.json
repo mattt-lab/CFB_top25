@@ -1,21 +1,9 @@
 {
  "promptKey": "4b41db82c559e220",
  "items": {
-  "games:2026-post-texas-wake-forest": {
-   "hash": "aea4797d517a5429",
-   "blurb": "No. 5 Texas visits No. 4 Wake Forest as a 3-point favorite, and ESPN gives the Longhorns a 59% shot despite the lower ranking. The 46.5 total points to a tight, physical game between two top-five teams."
-  },
   "games:2026-post-iowa-notre-dame": {
    "hash": "1c80593e11481744",
    "blurb": "No. 3 Notre Dame opens 2027 as a 10-point favorite over No. 11 Iowa, and ESPN's model gives the Irish a 74% shot. With a total of just 43.5, the Hawkeyes will need to drag this into a low-scoring grind to pull the upset."
-  },
-  "games:2026-post-houston-oregon": {
-   "hash": "378cbe640a65153c",
-   "blurb": "No. 17 Oregon is laying 3.5 to No. 18 Houston, with ESPN giving the Ducks a 64.5% chance at home. A 60.5 total suggests both offenses should get going in a matchup of nearly identical rankings."
-  },
-  "games:2026-post-usc-ole-miss": {
-   "hash": "9ccfcbc74db5d453",
-   "blurb": "This is a coin flip: No. 21 Ole Miss is just a 1.5-point favorite over No. 12 USC, and ESPN has it 51.5-48.4. The 66.5 total is the day's highest, so expect a track meet."
   },
   "rankedNextGames:2026-post-smu-ucla": {
    "hash": "696af35585ded0a8",
@@ -25,41 +13,17 @@
    "hash": "d93985ed67f4eecd",
    "blurb": "No. 19 Florida is a slim 2.5-point favorite at unranked Nebraska, and ESPN calls it nearly even at 52.5%. Expect a close one with a 47.5 total."
   },
-  "rankedNextGames:2026-post-penn-state-kentucky": {
-   "hash": "09dea64f03a004ff",
-   "blurb": "No. 24 Kentucky is a 4.5-point favorite over unranked Penn State, but ESPN's model actually leans Penn State at 53%. That split makes this one of the more intriguing matchups on the board."
-  },
-  "rankedNextGames:2026-post-louisville-auburn": {
-   "hash": "d0fbb1fc910d89c9",
-   "blurb": "No. 23 Auburn is a 10.5-point favorite over unranked Louisville, yet ESPN's model gives the Cardinals a 57.6% edge. Books and the computer disagree sharply here."
-  },
   "predictions:ucla": {
    "hash": "1a17f8b97f42c5ab",
    "blurb": "UCLA slid from 14 to 15 in the poll, and the metrics are split: SP+ has the Bruins 21st while FPI is cooler at 33rd."
-  },
-  "predictions:oklahoma": {
-   "hash": "954755d0a85acbcb",
-   "blurb": "Oklahoma ticked up from 15 to 14, with FPI (19th) far warmer on the Sooners than SP+ (35th)."
-  },
-  "predictions:wake-forest": {
-   "hash": "49c4e6a0a9186ac7",
-   "blurb": "Wake Forest jumped from 7 to 4, and the numbers back it up: SP+ ranks the Demon Deacons 2nd and FPI has them 7th."
   },
   "predictions:ohio-state": {
    "hash": "33714b085d268183",
    "blurb": "Ohio State holds steady at No. 20, but the advanced metrics are far higher on the Buckeyes, with both SP+ and FPI slotting them fourth nationally. That gap suggests a team much better than its ranking."
   },
-  "predictions:usc": {
-   "hash": "baa737d3a004382e",
-   "blurb": "USC held steady at 12, and the metrics agree closely, with SP+ at 18th and FPI at 17th."
-  },
   "fieldStorylines:conf-race-big-ten": {
    "hash": "c726f40faed6634d",
    "blurb": "The Big Ten's automatic-bid race is tight, with No. 9 Indiana just two spots ahead of No. 11 Iowa. The Hawkeyes' matchup with Notre Dame is a chance to close that gap."
-  },
-  "bubbleNotes:oklahoma": {
-   "hash": "c5411795975cc058",
-   "blurb": "Oklahoma climbed a spot to the 14 seed, two spots outside the field, and gets a chance to keep rising against No. 25 Wisconsin."
   },
   "bubbleNotes:alabama": {
    "hash": "93ecaa7e1cec78bd",
@@ -69,37 +33,73 @@
    "hash": "181a5434439b4c93",
    "blurb": "UCLA slipped a spot to the 15 seed, three spots from the field, and faces unranked SMU next."
   },
+  "games:2026-post-texas-wake-forest": {
+   "hash": "fc9b3c2b5b741114",
+   "blurb": "No. 5 Texas visits No. 4 Wake Forest as a 3.5-point favorite despite being the lower-ranked team, and ESPN gives the Longhorns a 60% shot. With a 43.5 total, expect a grinder between two top-five teams."
+  },
   "games:2026-post-miami-utah": {
-   "hash": "162b5892bdf23f6c",
-   "blurb": "No. 7 Miami and No. 2 Utah meet in about as even a postseason matchup as you'll find: the Hurricanes are 1.5-point favorites, and ESPN's model has it at a near-coin-flip 50.4% to 49.6%. With the total at 60.5, expect both offenses to have their say."
+   "hash": "25210d4a3c9b19b8",
+   "blurb": "This one is as close to a coin flip as it gets: No. 2 Utah is laying just 1.5 to No. 7 Miami, and ESPN's model has it at 50.1% to 49.9%. A 62.5 total suggests both offenses should have room to work."
   },
-  "games:2026-post-byu-georgia": {
-   "hash": "05b04a7f1c5bf863",
-   "blurb": "No. 1 Georgia is a 16.5-point favorite over No. 8 BYU, and ESPN gives the Bulldogs an 82% chance to win. A total of 49.5 suggests the Cougars' best shot at an upset is keeping this one low-scoring and ugly."
+  "games:2026-post-houston-oregon": {
+   "hash": "5d1fda4abb848cdc",
+   "blurb": "No. 17 Oregon is a 4.5-point favorite over No. 18 Houston, and ESPN puts the Ducks' chances at 64%. The 60.5 total points to plenty of scoring between two teams separated by a single spot in the poll."
   },
-  "rankedNextGames:2026-post-oklahoma-wisconsin": {
-   "hash": "9bedc378561767b9",
-   "blurb": "No. 14 Oklahoma is a 3-point favorite over No. 25 Wisconsin, and ESPN gives the Sooners a 60% shot. A 37.5 total points to a grinding, defense-first bowl game where a single possession could decide it."
+  "games:2026-post-usc-ole-miss": {
+   "hash": "382ef0ae086ce46b",
+   "blurb": "No. 21 Ole Miss is a 3.5-point favorite against No. 12 USC, though ESPN sees it as nearly even with the Rebels at 51.6%. The 66.5 total is the highest on the board, so buckle up for a shootout."
+  },
+  "games:2026-post-oklahoma-wisconsin": {
+   "hash": "ddcd1981b0f86448",
+   "blurb": "No. 14 Oklahoma is a 2.5-point favorite over No. 25 Wisconsin, with ESPN giving the Sooners a 60% chance. A 37.5 total says this will be won in the trenches, not on the scoreboard."
+  },
+  "rankedNextGames:2026-post-byu-georgia": {
+   "hash": "5a6543bbb49d25ad",
+   "blurb": "No. 1 Georgia is a hefty 17.5-point favorite over No. 8 BYU, and ESPN gives the Bulldogs an 82% chance. BYU needs a big upset to flip the script against the top-ranked team in the country."
   },
   "rankedNextGames:2026-post-duke-arizona": {
-   "hash": "f17e7328481b6d80",
-   "blurb": "Noah Fifita threw for 297 yards and a touchdown in his final college game as Arizona held off Duke 24-14 in the Holiday Bowl. The Wildcats built a 17-0 lead behind a Michael Salgado-Medina field goal, a Fifita-to-Chris Hunter III scoring pass and a Quincy Craig run, then Duke's Nate Sheppard ran for two 4-yard touchdowns to make it close. Arizona answered with Kedrick Reescano's 4-yard clincher with 1:51 left, sealing a 10-win season despite two turnovers."
+   "hash": "cb8c6e44a05c2704",
+   "blurb": "Noah Fifita closed his Arizona career in style, going 28 of 34 for 297 yards and a touchdown without an interception as the Wildcats beat Duke 24-14 in the Holiday Bowl. Arizona built a 17-0 lead on a Michael Salgado-Medina field goal, a Fifita scoring toss to Chris Hunter III and a Quincy Craig run, but Duke clawed back on two Nate Sheppard short touchdowns before Kedrick Reescano's 4-yard run with 1:51 left sealed it. Despite two turnovers and falling short of the 12.5-point spread, the Wildcats finished 10-3 for just the fifth 10-win season in school history and gave Brent Brennan his first bowl win as a head coach."
+  },
+  "rankedNextGames:2026-post-penn-state-kentucky": {
+   "hash": "88dbdea66f411972",
+   "blurb": "No. 24 Kentucky is a 4-point favorite over unranked Penn State, yet ESPN's model actually leans the Nittany Lions at 53%. With a 44.5 total, the markets and the model disagree on a tight, low-scoring affair."
+  },
+  "rankedNextGames:2026-post-louisville-auburn": {
+   "hash": "8a084b799af40ba4",
+   "blurb": "No. 23 Auburn is a 14-point favorite over unranked Louisville, though ESPN's model curiously tilts toward the Cardinals at 57%. That split makes this one worth watching for anyone tracking the Tigers."
+  },
+  "predictions:oklahoma": {
+   "hash": "e3236895bb54d7f3",
+   "blurb": "Oklahoma ticked up from 15 to 14, but the metrics are cooler on the Sooners, with SP+ at 35 and FPI at 19. The poll likes them more than the numbers do."
+  },
+  "predictions:wake-forest": {
+   "hash": "cc2d66e113be43d4",
+   "blurb": "Wake Forest jumped three spots to No. 4, and SP+ backs it up emphatically at No. 2, with FPI at 7. The Deacons look like the real deal by the advanced numbers."
+  },
+  "predictions:usc": {
+   "hash": "e3d0130180551c9f",
+   "blurb": "USC held steady at No. 12, while SP+ (18) and FPI (17) both rate the Trojans a bit lower. The metrics suggest the ranking is on the generous side."
   },
   "fieldStorylines:conf-race-acc": {
-   "hash": "4a207d87dedf108b",
-   "blurb": "The ACC race is the tightest of the bunch: No. 4 Wake Forest sits just three spots ahead of No. 7 Miami for the conference's automatic bid."
+   "hash": "63971b9ae58777ad",
+   "blurb": "No. 4 Wake Forest leads the ACC race with No. 7 Miami three spots back, keeping the chase for the automatic bid tight."
   },
   "fieldStorylines:conf-race-sec": {
-   "hash": "792d140979c403e4",
-   "blurb": "No. 1 Georgia leads the SEC chase with No. 5 Texas four spots behind, giving the Longhorns real work to do."
+   "hash": "f31310c333767678",
+   "blurb": "No. 1 Georgia sits atop the SEC picture, with No. 5 Texas four spots behind as the closest chaser."
   },
   "fieldStorylines:conf-race-big-12": {
-   "hash": "6805ff2015d81a50",
-   "blurb": "No. 2 Utah holds a six-spot cushion over No. 8 BYU in the Big 12, the widest gap among the conference races."
+   "hash": "c92ea003eca1114d",
+   "blurb": "No. 2 Utah holds a six-spot cushion over No. 8 BYU in the Big 12 race, the widest gap among the conference leaders."
+  },
+  "bubbleNotes:oklahoma": {
+   "hash": "baf82547f3d52b85",
+   "blurb": "Oklahoma climbed one spot to the 14 seed, two spots from the field, and gets a chance to keep rising against No. 25 Wisconsin."
   },
   "bubbleNotes:arizona": {
-   "hash": "16ad364d685e1e40",
-   "blurb": "Arizona is holding steady as the 16th seed with no movement, clinging to the last spot on the bubble. With no ranked opponent ahead, the Wildcats' standing rests on what they've already put on film."
+   "hash": "50be2b83ab3acdd3",
+   "blurb": "Arizona holds steady at the 16 seed, four spots from the field, with no next opponent listed."
   }
  }
 }
