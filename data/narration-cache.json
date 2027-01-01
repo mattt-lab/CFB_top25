@@ -1,101 +1,89 @@
 {
  "promptKey": "4b41db82c559e220",
  "items": {
-  "games:2026-post-houston-oregon": {
-   "hash": "24acb54a0ab3fbf5",
-   "blurb": "No. 17 Oregon pulled away from No. 18 Houston 38-16 in the Alamo Bowl, beating the 6.5-point spread comfortably as Dylan Raiola threw for 292 yards and a touchdown. Raiola and his father Dominic are now the first father-son pair to win this bowl. Houston coughed it up three times, and Devon Jackson's 20-yard pick-six in the fourth quarter put it away before Tradarian Ball added a late score. Makhi Hughes topped 100 yards with a touchdown in a losing effort."
-  },
-  "games:2026-post-oklahoma-wisconsin": {
-   "hash": "84693804466c52ee",
-   "blurb": "No. 14 Oklahoma is a 2.5-point favorite at No. 25 Wisconsin, and ESPN gives the Sooners a 59.6% shot. A 38.5 total says this one will be a grind."
-  },
-  "rankedNextGames:2026-post-byu-georgia": {
-   "hash": "5a6543bbb49d25ad",
-   "blurb": "No. 1 Georgia is a hefty 17.5-point favorite over No. 8 BYU, and ESPN gives the Bulldogs an 82% chance. BYU needs a big upset to flip the script against the top-ranked team in the country."
-  },
-  "predictions:oklahoma": {
-   "hash": "dccdf96a6e2a7e42",
-   "blurb": "Oklahoma climbed one spot to No. 14. FPI backs the Sooners at 19th, but SP+ is skeptical at 35th."
+  "games:2026-post-miami-utah": {
+   "hash": "9abdbda52038500f",
+   "blurb": "Devon Dampier was bottled up early as No. 2 Utah trailed Miami 10-7 at the half. He then took over after the break with touchdown passes to Noah Bennee and Creed Whittemore and a 1-yard scoring run, while Wayshawn Parker added 85- and 19-yard TD runs. The Utes beat the Hurricanes 35-18 despite entering as slight underdogs, improving to 14-0 and moving on to the Jan. 15 Sugar Bowl in their first-ever CFP trip."
   },
   "predictions:ohio-state": {
    "hash": "33714b085d268183",
    "blurb": "Ohio State holds steady at No. 20, but the advanced metrics are far higher on the Buckeyes, with both SP+ and FPI slotting them fourth nationally. That gap suggests a team much better than its ranking."
   },
-  "bubbleNotes:oklahoma": {
-   "hash": "8c5aeca22abc003b",
-   "blurb": "Oklahoma is trending up, moving up one spot to the 14 seed, two spots from the field line. Next up is No. 25 Wisconsin, a ranked opponent that offers a chance to make a statement."
-  },
   "bubbleNotes:alabama": {
    "hash": "93ecaa7e1cec78bd",
    "blurb": "Alabama holds steady at the 13 seed, sitting just one spot outside the field. The Tide haven't gained ground lately and need help to climb back in."
   },
-  "games:2026-post-texas-wake-forest": {
-   "hash": "1a99b7a837da4287",
-   "blurb": "No. 5 Texas visits No. 4 Wake Forest as a 3.5-point favorite, and ESPN gives the Longhorns a 61% shot despite the Demon Deacons' higher ranking. A 43.5 total points to a grinding, low-scoring affair between two top-five teams."
-  },
-  "games:2026-post-miami-utah": {
-   "hash": "9abdbda52038500f",
-   "blurb": "Devon Dampier was bottled up early as No. 2 Utah trailed Miami 10-7 at the half. He then took over after the break with touchdown passes to Noah Bennee and Creed Whittemore and a 1-yard scoring run, while Wayshawn Parker added 85- and 19-yard TD runs. The Utes beat the Hurricanes 35-18 despite entering as slight underdogs, improving to 14-0 and moving on to the Jan. 15 Sugar Bowl in their first-ever CFP trip."
-  },
-  "games:2026-post-iowa-notre-dame": {
-   "hash": "786c0067f9b5274b",
-   "blurb": "No. 3 Notre Dame is a 10.5-point favorite over No. 11 Iowa, and ESPN gives the Irish a 73.6% chance. The winner gets unbeaten Utah in the Sugar Bowl, and a 43.5 total suggests the Hawkeyes will try to drag this into a rock fight."
-  },
-  "games:2026-post-usc-ole-miss": {
-   "hash": "b9d61e9c6ed01efe",
-   "blurb": "No. 21 Ole Miss is laying 7.5 points to No. 12 USC, but ESPN's model sees a near coin flip, with the Rebels at just 51.2%. A 71.5 total says to expect plenty of fireworks."
-  },
-  "rankedNextGames:2026-post-smu-ucla": {
-   "hash": "c5e83754f668bd60",
-   "blurb": "No. 15 UCLA is a 10.5-point favorite over unranked SMU. That's a game the Bruins need to handle cleanly after slipping a spot in the rankings."
-  },
-  "rankedNextGames:2026-post-florida-nebraska": {
-   "hash": "fa09a044bcacec21",
-   "blurb": "No. 19 Florida is only a 1.5-point favorite at unranked Nebraska, which puts the Gators' ranking on the line in what figures to be a tight one with a 48.5 total."
-  },
-  "rankedNextGames:2026-post-penn-state-kentucky": {
-   "hash": "88471968202f292a",
-   "blurb": "Penn State gave away three turnovers that Kentucky turned into 17 points, including Ty Bryant's 42-yard fumble return, and trailed 20-14 at the half. The Nittany Lions then forced three second-half takeaways, and backup Alex Manske hit Brett Eskildsen for a 16-yard go-ahead score. Ryan Barker drilled a career-long 50-yard field goal, and Ibn McDaniels' second interception sealed a 27-20 upset of No. 24 Kentucky."
-  },
-  "rankedNextGames:2026-post-louisville-auburn": {
-   "hash": "1d77927dd73db940",
-   "blurb": "Byrum Brown piled up 383 total yards and five touchdowns in his final college game, and Rayshawn Pleasant took a kickoff 100 yards to the house as No. 23 Auburn routed Louisville 61-17, blowing well past the 14-point spread. Auburn broke open a close game with a third-quarter flurry and forced three Cardinals turnovers. The Tigers finished 9-4 on a five-game win streak and earned their first bowl win since 2018."
-  },
-  "predictions:ucla": {
-   "hash": "4301a22097e6c87f",
-   "blurb": "UCLA slipped from 14 to 15, and the metrics are even cooler on the Bruins, with SP+ at 21 and FPI at 33. Expect more downward pressure unless they dominate."
-  },
-  "predictions:wake-forest": {
-   "hash": "864b16d9ecb4d7a5",
-   "blurb": "Wake Forest jumped from 7 to 4, and SP+ backs it up with a No. 2 rating, though FPI's 7 is more skeptical. The Demon Deacons look like a legitimate contender."
-  },
-  "predictions:usc": {
-   "hash": "251e64d369d8b881",
-   "blurb": "USC holds steady at 12, with SP+ (18) and FPI (17) both pegging the Trojans a bit lower than their ranking. The Ole Miss result will decide which way they move."
-  },
-  "fieldStorylines:conf-race-big-ten": {
-   "hash": "b6c7da3f128d7dc2",
-   "blurb": "The Big Ten race is the tightest of the bunch: No. 9 Indiana sits just two spots ahead of No. 11 Iowa."
-  },
-  "fieldStorylines:conf-race-acc": {
-   "hash": "0587130249145252",
-   "blurb": "No. 4 Wake Forest leads the ACC picture, but No. 7 Miami is only three spots back."
-  },
-  "fieldStorylines:conf-race-sec": {
-   "hash": "d8acc6e258784538",
-   "blurb": "No. 1 Georgia sets the SEC pace, with No. 5 Texas four spots behind as the closest chaser."
-  },
-  "fieldStorylines:conf-race-big-12": {
-   "hash": "30be6881d079d95d",
-   "blurb": "No. 2 Utah has a comfortable cushion in the Big 12, six spots clear of No. 8 BYU."
-  },
-  "bubbleNotes:ucla": {
-   "hash": "05f542282cc8c9a0",
-   "blurb": "UCLA dropped a spot to the 15 seed and is trending the wrong way. Next up is an unranked SMU team the Bruins can't afford to stumble against."
-  },
   "bubbleNotes:arizona": {
    "hash": "5a5c81630e51eb5b",
    "blurb": "Arizona is holding at the 16 seed, the last spot on the bubble, with no movement. An unranked opponent comes next."
+  },
+  "games:2026-post-texas-wake-forest": {
+   "hash": "aabcb244cad1663b",
+   "blurb": "No. 5 Texas is a 3.5-point road favorite at No. 4 Wake Forest, and ESPN gives the Longhorns a 61% shot despite the Deacons' higher ranking. With the total at 49.5, this top-five clash could reshape the top of the field."
+  },
+  "games:2026-post-iowa-notre-dame": {
+   "hash": "d01b813dcbb37cf8",
+   "blurb": "No. 3 Notre Dame jumped out 14-0 and led 21-6, but three Irish turnovers let No. 11 Iowa claw back, with C. Buffington's 27-yard pick-six of CJ Carr tying it at 21 in the third. Carr answered with his third TD pass, a 4-yarder to E. Burress, and S. Porath's two fourth-quarter field goals sealed a 34-21 win that covered the 10.5-point spread."
+  },
+  "games:2026-post-oklahoma-wisconsin": {
+   "hash": "654dffe36b71b1e5",
+   "blurb": "No. 14 Oklahoma is a slim 1.5-point favorite at No. 25 Wisconsin, with ESPN giving the Sooners a 60% chance. A 37.5 total points to a grinding, low-scoring fight."
+  },
+  "games:2026-post-usc-ole-miss": {
+   "hash": "89d666422b4aace7",
+   "blurb": "No. 12 USC jumped out 10-0, but Joshua Dye's 67-yard touchdown run flipped the momentum and No. 21 Ole Miss pulled away for a 35-24 Las Vegas Bowl win. Trinidad Chambliss played through a back issue in his final college game, throwing for 345 yards and three scores, including a 75-yard strike to Deuce Alexander, as the Rebels covered the 7.5-point number."
+  },
+  "games:2026-post-byu-georgia": {
+   "hash": "558b8738c461916c",
+   "blurb": "No. 1 Georgia is an 18.5-point favorite over No. 8 BYU, and ESPN gives the Bulldogs an 82% chance. The Cougars need a massive upset to keep their season alive against the top team in the country."
+  },
+  "rankedNextGames:2026-post-smu-ucla": {
+   "hash": "b51e11c16199a5a8",
+   "blurb": "No. 15 UCLA blanked SMU 30-0 in the Sun Bowl, forcing three turnovers and piling up seven sacks while holding the Mustangs to 139 total yards. Ty Dieffenbach ran for a score before exiting with an apparent injury, Madden Iamaleava hit Harry Lodge for a touchdown in relief, and the Bruins set a school record with 11 wins."
+  },
+  "rankedNextGames:2026-post-florida-nebraska": {
+   "hash": "1f2339fc503afb33",
+   "blurb": "No. 19 Florida led 18-8 in the fourth quarter, but Nebraska stormed back to win the ReliaQuest Bowl 22-18. After a fourth-down stop, Anthony Colandrea hit Quinn Clark for a 35-yard go-ahead touchdown on fourth-and-3 with 1:16 left, and Caleb Benning's strip-sack of Aaron Philo produced the second of two Gator fumbles to seal it."
+  },
+  "predictions:ucla": {
+   "hash": "2263ed59ecc2077c",
+   "blurb": "UCLA slipped from 14 to 15 despite a dominant bowl shutout, with SP+ (21st) rating the Bruins far more kindly than FPI (33rd)."
+  },
+  "predictions:oklahoma": {
+   "hash": "8eb00625c009ff88",
+   "blurb": "Oklahoma ticked up from 15 to 14, though the metrics are split: FPI has the Sooners 19th while SP+ has them just 35th."
+  },
+  "predictions:wake-forest": {
+   "hash": "4acb2e9daee13ff6",
+   "blurb": "Wake Forest climbed from 7 to 4, and the numbers back it up, with SP+ ranking the Deacons 2nd and FPI 7th."
+  },
+  "predictions:usc": {
+   "hash": "3f6e3acbca6fd76e",
+   "blurb": "USC holds steady at 12, with SP+ (18th) and FPI (17th) in near-perfect agreement on where the Trojans belong."
+  },
+  "fieldStorylines:conf-race-big-ten": {
+   "hash": "953380c718f3c194",
+   "blurb": "The Big Ten race is tight: No. 9 Indiana leads, but No. 11 Iowa sits just two spots back."
+  },
+  "fieldStorylines:conf-race-acc": {
+   "hash": "d9a95c2431df3b6f",
+   "blurb": "No. 4 Wake Forest leads the ACC race with a three-spot cushion over No. 7 Miami."
+  },
+  "fieldStorylines:conf-race-sec": {
+   "hash": "aa59104c3737b9f4",
+   "blurb": "No. 1 Georgia holds the SEC edge, with No. 5 Texas four spots behind as the top chaser."
+  },
+  "fieldStorylines:conf-race-big-12": {
+   "hash": "f31c062a4dc2e29e",
+   "blurb": "No. 2 Utah has the widest conference cushion around, six spots clear of No. 8 BYU in the Big 12."
+  },
+  "bubbleNotes:oklahoma": {
+   "hash": "8ab660a303c33d97",
+   "blurb": "Oklahoma moved up a spot to the 14 seed, two spots from the field line, with a matchup against No. 25 Wisconsin next."
+  },
+  "bubbleNotes:ucla": {
+   "hash": "8b0646d27c0243ae",
+   "blurb": "UCLA slid one spot to the 15 seed, three spots from the field line, and has no ranked opponent ahead to lean on."
   }
  }
 }
